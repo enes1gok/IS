@@ -46,4 +46,23 @@ elif [ "$COURSE" = "IS507" ]; then
   esac
   echo "Assigned Reading: Pressman $CHAPTER"
   "$REPO_DIR/scripts/search_textbook.sh" IS507 "$QUERY" 2
+elif [ "$COURSE" = "IS503" ]; then
+  case "$WEEK" in
+    1)  CHAPTER="Chapter 1"; QUERY="Conceptual Modeling";;
+    2)  CHAPTER="Chapter 2"; QUERY="Database System Concepts and Architecture";;
+    3)  CHAPTER="Chapter 3"; QUERY="Entity-Relationship";;
+    4)  CHAPTER="Chapter 4"; QUERY="Relational Data Model";;
+    5)  CHAPTER="Chapter 5"; QUERY="ER-to-Relational Mapping";;
+    6)  CHAPTER="Chapter 6"; QUERY="EER-to-Relational Mapping";;
+    7)  CHAPTER="Chapter 7"; QUERY="Relational Algebra";;
+    8)  CHAPTER="Chapter 8"; QUERY="SQL";;
+    9)  CHAPTER="Chapter 9"; QUERY="SQL Programming";;
+    10) CHAPTER="Chapter 10"; QUERY="Functional Dependencies Normalization";;
+    11) CHAPTER="Chapter 11"; QUERY="Relational Database Design Algorithms";;
+    12) CHAPTER="Chapter 12"; QUERY="Transaction Processing";;
+    *)  CHAPTER="Review"; QUERY="Database Systems";;
+  esac
+  echo "Assigned Reading: Elmasri & Navathe $CHAPTER"
+  echo "See lecture slides and notes in IS503/slides/ and IS503/notes/"
 fi
+

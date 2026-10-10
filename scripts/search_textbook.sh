@@ -38,8 +38,11 @@ function run(argv) {
   } else if (course.toUpperCase() === "IS507") {
     bookTitle = "Roger S. Pressman - Software Engineering: A Practitioner's Approach (7th Ed.)";
     bookPath = repoDir + "/IS507/Roger S. Pressman - Software Engineering_ A Practitioner's Approach, 7th Edition (2010, McGraw-Hill Higher Education) - libgen.li.pdf";
+  } else if (course.toUpperCase() === "IS503") {
+    bookTitle = "IS 503 - Database Concepts and Applications (Materials & Slides)";
+    bookPath = repoDir + "/IS503/slides/Ch01.pdf";
   } else {
-    return "❌ --pages mode requires a specific course (IS501 or IS507), not 'all'.";
+    return "❌ --pages mode requires a specific course (IS501, IS503, or IS507), not 'all'.";
   }
 
   // Parse page spec
@@ -134,6 +137,24 @@ function run(argv) {
       title: "Roger S. Pressman - Software Engineering: A Practitioner's Approach (7th Ed.)",
       path: repoDir + "/IS507/Roger S. Pressman - Software Engineering_ A Practitioner's Approach, 7th Edition (2010, McGraw-Hill Higher Education) - libgen.li.pdf"
     });
+  }
+  if (course.toUpperCase() === "IS503" || course.toLowerCase() === "all") {
+    var fs = $.NSFileManager.defaultManager;
+    var slidesDir = repoDir + "/IS503/slides";
+    var error = $();
+    var files = fs.contentsOfDirectoryAtPathError(slidesDir, error);
+    if (files) {
+      for (var f = 0; f < files.count; f++) {
+        var fname = files.objectAtIndex(f).js;
+        if (fname.toLowerCase().endsWith(".pdf")) {
+          books.push({
+            course: "IS 503",
+            title: fname,
+            path: slidesDir + "/" + fname
+          });
+        }
+      }
+    }
   }
 
   var lines = [];

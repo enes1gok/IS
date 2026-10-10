@@ -46,3 +46,27 @@ This document maps every academic week of **IS 501** and **IS 507** to the exact
 | **12** | Software Design Principles & Architectures | Chapters 8 & 9 (p. 215–272) | Design principles, modularity, abstraction, information hiding, high cohesion, low coupling, architectural styles, transform & transaction mapping | Software architecture |
 | **13** | AI in Software Engineering | Research literature | Generative AI, LLM-based coding agents, automated test generation, code synthesis, impact on developer productivity & software lifecycle | ⚡ **In-Class Quiz 6** |
 | **14** | Buffer Week | Course Review | Comprehensive review of all modules for final examination (40%) | Exam preparation |
+
+---
+
+## 📕 IS 503: Database Concepts and Applications
+* **Textbook:** *Fundamentals of Database Systems* by Ramez Elmasri & Shamkant B. Navathe
+* **Evaluation:** Final Exam (30%), Assignments (25%), Quizzes & Mini Assignments (25%), Term Project (20%)
+* **Pedagogy:** Flipped learning with recorded lectures, in-class problem solving, and DataCamp training
+
+| Week / Ch. | Syllabus Topic | Elmasri & Navathe Chapter | Primary Focus & Search Terms | Deliverables / Quizzes |
+| :---: | :--- | :--- | :--- | :--- |
+| **1** | Introduction to Conceptual Modeling | Chapter 1 | Data vs metadata, mini-world, DBMS approach vs file processing, program-data independence, multiple views, when not to use DBMS | Course introduction |
+| **2** | Database System Concepts & Architecture | Chapter 2 | Three-schema architecture, data independence (logical & physical), DBMS languages (DDL, DML), centralized vs client-server | Architecture deep-dive |
+| **3** | Database Modeling using ER & EER | Chapter 3 | Entity types, weak entities, attributes, relationships, cardinality ratios, participation constraints, specialization/generalization | ⚡ **Quiz / Mini Assignment** |
+| **4** | Relational Data Model & Constraints | Chapter 4 | Relational model, domain/key/entity/referential integrity constraints, foreign keys, update operations & violations | 📝 **Assignment 1** |
+| **5** | Relational Database Design: ER-to-Relational Mapping | Chapter 5 | 7-step mapping algorithm (entities, weak entities, 1:1, 1:N, M:N, multivalued, n-ary relationships) | ⚡ **Quiz / Mini Assignment** |
+| **6** | EER-to-Relational Mapping | Chapter 6 | Specialization/generalization mapping options, multiple inheritance, shared subclasses, union types (categories) | 🏗️ **Project Phase 1** |
+| **7** | Relational Algebra | Chapter 7 | Unary operations ($\sigma, \pi, \rho$), Set operations ($\cup, \cap, -$), Binary joins ($\bowtie$), Division ($\div$), Aggregates ($\Im$) | 📝 **Assignment 2** |
+| **8** | SQL (Schema Definition, Constraints & Queries) | Chapter 8 | DDL (`CREATE`, `ALTER`, `DROP`), constraints (`CHECK`, `REFERENCES`), basic & complex queries, subqueries, grouping, joins | ⚡ **Quiz / Mini Assignment** |
+| **9** | SQL Programming & Active Databases | Chapter 9 | Stored procedures, user-defined functions, views & updatability, triggers (Event-Condition-Action model), embedded SQL | 🏗️ **Project Phase 2** |
+| **10** | Functional Dependencies & Normalization | Chapter 10 | Informal guidelines, update anomalies, functional dependencies (FDs), Armstrong's axioms, 1NF, 2NF, 3NF, BCNF | 📝 **Assignment 3** |
+| **11** | Relational Design Algorithms & Further Dependencies | Chapter 11 | Minimal covers, lossless join decomposition, dependency preservation, 3NF synthesis, BCNF decomposition, MVDs & 4NF | ⚡ **Quiz / Mini Assignment** |
+| **12** | Transaction Processing Concepts & Theory | Chapter 12 | Transaction states, system log, ACID properties, schedules, conflict serializability, precedence graph, recoverability | 🏗️ **Project Final Delivery** |
+| **—** | 🗓️ **FINAL EXAMINATION (30%)** | Chapters 1–12 | Comprehensive end-of-term database examination | Final Exam |
+

@@ -3,7 +3,10 @@
 > **Course:** IS 507 — Introduction to Software Engineering (METU Informatics Institute)  
 > **Topic:** Frederick P. Brooks Jr., *"No Silver Bullet: Essence and Accidents of Software Engineering"* (1986)  
 > **Discussion & Submission Date:** 05/10/2026 (In-Class Discussion)  
-> **Grading Impact:** Part of Assignments component (5% total course grade; late submission penalty: -1 pt/hour). Participation in the in-class discussion is actively evaluated.  
+> **Grading Impact:** Part of Assignments component (5% total course grade; late penalty: -1 pt/hour). Participation in the in-class discussion is actively evaluated.  
+> **Editable Google Docs / Word File:** [`assignment_01_summary.docx`](file:///Users/enesgok/Github/IS/IS507/assignments/assignment_01_summary.docx)  
+> **Official 1-Page Academic Summary (MD):** [`assignment_01_submission.md`](file:///Users/enesgok/Github/IS/IS507/assignments/assignment_01_submission.md)  
+> **Printable 1-Page PDF (Submission-Ready):** [`assignment_01_submission.pdf`](file:///Users/enesgok/Github/IS/IS507/assignments/assignment_01_submission.pdf)  
 > **Source Paper (Full Text):** [`assignment_01_no_silver_bullet.md`](file:///Users/enesgok/Github/IS/IS507/assignments/assignment_01_no_silver_bullet.md)
 
 ---
