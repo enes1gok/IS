@@ -4,6 +4,7 @@
 > **Lecturer:** Prof. Dr. Tuğba Taşkaya Temizel  
 > **Source:** [Ch06 part1-ERtoREL.pdf](../slides/Ch06%20part1-ERtoREL.pdf) (27 slides, based on Elmasri & Navathe 6th/7th Ed., Chapter 7/9)  
 > **Master Study Guide:** [week_06_er_and_eer_to_relational_mapping.md](week_06_er_and_eer_to_relational_mapping.md)  
+> **Lecture Video Transcript & Study Notes:** [ch06_part1_lecture_transcript.md](ch06_part1_lecture_transcript.md)  
 > **Next Part:** [ch06_part2_eer_to_relational_mapping_slides.md](ch06_part2_eer_to_relational_mapping_slides.md) (EER Mapping)  
 > **Prerequisites:** [Chapter 3 ER Model](ch03_part1_er_model_slides.md), [Chapter 5 Relational Model](ch05_relational_data_model_slides.md)
 

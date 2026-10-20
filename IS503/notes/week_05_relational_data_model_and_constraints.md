@@ -4,6 +4,7 @@
 > **Textbook Reference:** Ramez Elmasri & Shamkant B. Navathe, *Fundamentals of Database Systems*, Chapter 5 (The Relational Data Model and Relational Database Constraints)  
 > **Associated Slides:** [Ch05-The Relational Data Model and Relational Database Constraints.pdf](../slides/Ch05-The%20Relational%20Data%20Model%20and%20Relational%20Database%20Constraints.pdf) (40 slides, Prof. Dr. Tuğba Taşkaya Temizel)  
 > **Slide-by-Slide Notes:** [ch05_relational_data_model_slides.md](ch05_relational_data_model_slides.md)  
+> **Lecture Video Transcript & Study Notes:** [ch05_part1_lecture_transcript.md](ch05_part1_lecture_transcript.md)  
 > **Prerequisite Knowledge:** Conceptual Data Modeling ([Ch. 3 ER](ch03_part1_er_model_slides.md) & [Ch. 4 EER](ch04_eer_model_slides.md))
 
 ---

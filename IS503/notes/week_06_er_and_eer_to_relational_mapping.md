@@ -8,6 +8,7 @@
 > **Slide-by-Slide Notes:**  
 > - [ch06_part1_er_to_relational_mapping_slides.md](ch06_part1_er_to_relational_mapping_slides.md) (7-Step ER Mapping Algorithm)  
 > - [ch06_part2_eer_to_relational_mapping_slides.md](ch06_part2_eer_to_relational_mapping_slides.md) (EER Specialization & Category Mapping)  
+> **Lecture Video Transcript & Study Notes:** [ch06_part1_lecture_transcript.md](ch06_part1_lecture_transcript.md) (Part 1 — 7-Step Algorithm)  
 > **Prerequisite Knowledge:** [Week 3 ER Modeling](ch03_part1_er_model_slides.md), [Week 4 EER Modeling](week_04_enhanced_entity_relationship_eer_modeling.md), [Week 5 Relational Constraints](week_05_relational_data_model_and_constraints.md)
 
 ---

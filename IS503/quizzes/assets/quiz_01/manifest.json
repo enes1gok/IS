@@ -1,0 +1,168 @@
+{
+  "source": "https://odtuclass2026f.metu.edu.tr/mod/quiz/review.php?attempt=18182&cmid=58009",
+  "saved_date": "2026-10-20",
+  "image_count": 23,
+  "assets": [
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/2/182419/image.png",
+      "file": "assets/quiz_01/q02_answer_182419_6fb3cc21.png",
+      "width": 584,
+      "height": 356,
+      "sha256": "0fd4375a99adb79dd2b7342a6ec8b8d6bf7232e3d7dc3b7272c27b0e2b6659c9"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/2/182421/image.png",
+      "file": "assets/quiz_01/q02_answer_182421_25699aa5.png",
+      "width": 540,
+      "height": 288,
+      "sha256": "00dfc9ac510ef0096d400081b5e95d6cc874b39cc8dffb4331f694a940c29057"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/2/182420/image.png",
+      "file": "assets/quiz_01/q02_answer_182420_4f5f8e74.png",
+      "width": 584,
+      "height": 318,
+      "sha256": "6ba8ce4c04502810f5a4e173507313e8cdcc543daaf018423acedb4fd38478a0"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/2/182422/image.png",
+      "file": "assets/quiz_01/q02_answer_182422_0cb7f85c.png",
+      "width": 560,
+      "height": 294,
+      "sha256": "dc667a9f7dd56ae960f1eaec7af3612f64b05bade1b497fb306c19a8cc156d7f"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/2/182423/image.png",
+      "file": "assets/quiz_01/q02_answer_182423_62ac3230.png",
+      "width": 560,
+      "height": 312,
+      "sha256": "0bc54c89d52297424ef3f7194707efcd33e00dae53b74ec2d3e5769aca36b472"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/questiontext/19428/3/68992/Screenshot%202026-10-19%20at%2015.56.36.png",
+      "file": "assets/quiz_01/q03_questiontext_68992_0619d72f.png",
+      "width": 2088,
+      "height": 530,
+      "sha256": "d414fc8a70a3079612f9e1128b0099b4da872ce97e2cf64527123c014bac2da5"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/questiontext/19428/4/68993/Screenshot%202026-10-19%20at%2015.39.06.png",
+      "file": "assets/quiz_01/q04_questiontext_68993_3ad5ff8e.png",
+      "width": 2064,
+      "height": 752,
+      "sha256": "cc01365caaee55e804f4d763c2a13f35fe5fa92fe917ea58a91209f981d82a21"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/questiontext/19428/5/68818/Screenshot%202026-10-19%20at%2015.40.50.png",
+      "file": "assets/quiz_01/q05_questiontext_68818_608fc2ac.png",
+      "width": 2338,
+      "height": 574,
+      "sha256": "64eb9073a2ccd31552a1e590b6ccf783527baa9cee3fc8bdc5e34f09d600fe85"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/questiontext/19428/6/68994/Screenshot%202026-10-19%20at%2016.02.01.png",
+      "file": "assets/quiz_01/q06_questiontext_68994_4419e94f.png",
+      "width": 2204,
+      "height": 542,
+      "sha256": "b348d8ef8ac2a67d9ab9d26bf4db8ace91450e03a1f4ecfd247d6ef8f992c94b"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/questiontext/19428/8/68995/Screenshot%202026-10-19%20at%2015.12.22.png",
+      "file": "assets/quiz_01/q08_questiontext_68995_6db70642.png",
+      "width": 2232,
+      "height": 828,
+      "sha256": "5cd625ad99e020fb40ce95334c44823394d12bf429df47375b224504b8ef7d21"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/questiontext/19428/8/68995/Screenshot%202026-10-19%20at%2016.08.56.png",
+      "file": "assets/quiz_01/q08_questiontext_68995_ae09c0a9.png",
+      "width": 1558,
+      "height": 388,
+      "sha256": "f64891a52fb80f75989cc5028a4867ab03952ce17a11dfa9377f29f8107f7a4b"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/questiontext/19428/10/68997/Screenshot%202026-10-19%20at%2015.18.15.png",
+      "file": "assets/quiz_01/q10_questiontext_68997_a16e7b7d.png",
+      "width": 2250,
+      "height": 550,
+      "sha256": "cc069a4739c682a9d67890403a0fbd0bc7a31eeb9af072857439047d96cfcc5d"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/10/182946/Screenshot%202026-10-19%20at%2015.47.04.png",
+      "file": "assets/quiz_01/q10_answer_182946_9185c161.png",
+      "width": 914,
+      "height": 614,
+      "sha256": "904f0e69579d35ecc7ae93bb084b175818905630a134f8eb6e0fdaacefec7288"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/10/182947/Screenshot%202026-10-19%20at%2015.48.21.png",
+      "file": "assets/quiz_01/q10_answer_182947_442f0f43.png",
+      "width": 1310,
+      "height": 374,
+      "sha256": "c068ae7d9904b75452ccfd8e8bda76678828ab09625af58bdaeee42f00cfe364"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/10/182948/Screenshot%202026-10-19%20at%2015.48.48.png",
+      "file": "assets/quiz_01/q10_answer_182948_1112ee81.png",
+      "width": 916,
+      "height": 602,
+      "sha256": "852811bf48da8eb885754731d2c3f4f2cb8dd82f593f5bc83042af5c2b64256d"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/10/182949/Screenshot%202026-10-19%20at%2015.47.42.png",
+      "file": "assets/quiz_01/q10_answer_182949_08890ca7.png",
+      "width": 1318,
+      "height": 424,
+      "sha256": "5849074c9bdc859941c6165a243ad3ab769136f252d11fe545f9388a1f902168"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/questiontext/19428/17/68862/Screenshot%202026-10-19%20at%2015.28.24.png",
+      "file": "assets/quiz_01/q17_questiontext_68862_926e953c.png",
+      "width": 2014,
+      "height": 584,
+      "sha256": "be0b05e6e1c950a94e6b9e1224c80cb0d3e872a8ec28c3ee7eb93dd8db8be6ca"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/questiontext/19428/17/68862/Screenshot%202026-10-19%20at%2015.30.58.png",
+      "file": "assets/quiz_01/q17_questiontext_68862_2a280c6c.png",
+      "width": 1706,
+      "height": 476,
+      "sha256": "79a7de9f506a246522dc7a610df4cc457e5b7a140c8f9174a9807ba314a32761"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/17/182454/Screenshot%202026-10-19%20at%2015.31.55.png",
+      "file": "assets/quiz_01/q17_answer_182454_2f99d3e7.png",
+      "width": 1044,
+      "height": 602,
+      "sha256": "ea83b701bc223825ded31bcc5ccf108446314825be46f5da3aff77a09924aa78"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/17/182455/Screenshot%202026-10-19%20at%2015.32.43.png",
+      "file": "assets/quiz_01/q17_answer_182455_4482c635.png",
+      "width": 1272,
+      "height": 598,
+      "sha256": "923b612b8f5e71df1fc2a2d3bdda2eda5db1db9c1b4ed530e5a756a7561817bf"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/17/182456/Screenshot%202026-10-19%20at%2015.33.20.png",
+      "file": "assets/quiz_01/q17_answer_182456_a9a23bf8.png",
+      "width": 1418,
+      "height": 396,
+      "sha256": "8370d5507cfe21c68fc17f136e69761d9aeb1f10375361c92be795eec5b176c5"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/17/182457/Screenshot%202026-10-19%20at%2015.33.27.png",
+      "file": "assets/quiz_01/q17_answer_182457_c2745507.png",
+      "width": 1310,
+      "height": 438,
+      "sha256": "faa362f7ef81ff0ee33e9659d172ce4526e9e32ee3351ac026e90632c1302799"
+    },
+    {
+      "source_url": "https://odtuclass2026f.metu.edu.tr/pluginfile.php/27676/question/answer/19428/17/182458/Screenshot%202026-10-19%20at%2015.33.32.png",
+      "file": "assets/quiz_01/q17_answer_182458_20b04f27.png",
+      "width": 1084,
+      "height": 614,
+      "sha256": "262187df42da646710aab433398d0e285344bf801fb5931fe8ee5a25a2d18414"
+    }
+  ]
+}

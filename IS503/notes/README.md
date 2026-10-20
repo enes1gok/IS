@@ -34,8 +34,11 @@ This directory serves as the centralized repository for all lecture summaries, s
   * 📑 **Slide Deck:** [Ch03-part2.pdf](../slides/Ch03-part2.pdf)
 
 * **Chapter 3 (Practice): Modeling Discussion Examples & Workshop**
-  * 📝 **Discussion Guide & Case Analysis:** [ch03_er_discussion_examples.md](ch03_er_discussion_examples.md) — 5 in-depth classroom modeling scenarios: Entity vs. Attribute decisions, bioinformatics attribute placement, structural constraint assumptions, student loan contracts vs. products, and cyclic redundant path traps.
-  * 📑 **Slide Deck:** [Ch03_ER_discussion_examples -Part1.pdf](../slides/Ch03_ER_discussion_examples%20-Part1.pdf)
+  * 📝 **Discussion Guide & Case Analysis:** [ch03_er_discussion_examples.md](ch03_er_discussion_examples.md) — 7 in-depth classroom modeling scenarios and 2 comprehensive case studies: Entity vs. Attribute decisions, bioinformatics attribute placement, structural constraint assumptions, student loan contracts vs. products, cyclic redundant path traps, EER-to-ER flattening trade-offs (Vehicle Dealership), hospital event modeling, and Mini Assignment 1 instructor solutions (Lookbook & IntelligentSplit).
+  * 📑 **Slide Decks:**
+    * [Ch03_ER_discussion_examples -Part1.pdf](../slides/Ch03_ER_discussion_examples%20-Part1.pdf) (Parts 1–4, Examples 1–5: Entity vs. Attribute, Bioinformatics attribute placement, Structural constraints, Student loans)
+    * [Ch03_ER_discussion_examples -Part2.pdf](../slides/Ch03_ER_discussion_examples%20-Part2.pdf) (Parts 5–6, Examples 6–7: EER to ER flattening loss, Hospital events & hierarchy)
+    * [Ch03_ER_discussion_examples -Part3.pdf](../slides/Ch03_ER_discussion_examples%20-Part3.pdf) (Mini Assignment Case Studies 1 & 2: Lookbook & IntelligentSplit official designs, assumptions & questions)
 
 ---
 
@@ -51,6 +54,7 @@ This directory serves as the centralized repository for all lecture summaries, s
 ### Module 5: The Relational Data Model & Relational Database Constraints
 * **Chapter 5: The Relational Data Model & Relational Database Constraints**
   * 📊 **Slide Notes:** [ch05_relational_data_model_slides.md](ch05_relational_data_model_slides.md) — 40-slide transcription on Dr. E.F. Codd's relational foundations, formal vs. informal terms, domain/Cartesian product definitions, superkeys vs. minimal keys, candidate/primary keys, entity integrity, referential integrity (foreign keys), semantic constraints, and update operations (INSERT/DELETE/UPDATE) with repair policies (`RESTRICT`, `CASCADE`, `SET NULL`).
+  * 🎥 **Video Lecture Transcript & Study Notes:** [ch05_part1_lecture_transcript.md](ch05_part1_lecture_transcript.md) — Comprehensive spoken-lecture transcript and commentary analyzing the Relational Model, Cartesian products, integrity constraints (PK, FK, entity integrity), referential arcs, and update operations.
   * 📘 **Master Study Guide:** [week_05_relational_data_model_and_constraints.md](week_05_relational_data_model_and_constraints.md) — Graduate-level briefing on mathematical relations vs. SQL tables, integrity constraint proof patterns, update hazard matrices, and high-yield quiz review questions.
   * 📑 **Slide Deck:** [Ch05-The Relational Data Model and Relational Database Constraints.pdf](../slides/Ch05-The%20Relational%20Data%20Model%20and%20Relational%20Database%20Constraints.pdf)
 
@@ -59,6 +63,7 @@ This directory serves as the centralized repository for all lecture summaries, s
 ### Module 6: Relational Database Design by ER- and EER-to-Relational Mapping
 * **Chapter 6 (Part 1): ER-to-Relational Mapping**
   * 📊 **Slide Notes:** [ch06_part1_er_to_relational_mapping_slides.md](ch06_part1_er_to_relational_mapping_slides.md) — 27-slide transcription covering the 7-step ER-to-relational mapping algorithm (regular entities, weak entities, 1:1 foreign key/merge/cross-ref options, 1:N placement on $N$-side, M:N junction tables, multivalued attribute child tables, and $n$-ary relationships).
+  * 🎥 **Video Lecture Transcript & Study Notes:** [ch06_part1_lecture_transcript.md](ch06_part1_lecture_transcript.md) — Comprehensive spoken-lecture transcript and commentary analyzing the 7-step mapping algorithm, query execution costs, join penalties, and NULL avoidance heuristics.
   * 📑 **Slide Deck:** [Ch06 part1-ERtoREL.pdf](../slides/Ch06%20part1-ERtoREL.pdf)
 
 * **Chapter 6 (Part 2): EER-to-Relational Mapping**

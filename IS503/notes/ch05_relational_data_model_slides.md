@@ -4,6 +4,7 @@
 > **Lecturer:** Prof. Dr. Tuğba Taşkaya Temizel  
 > **Source:** [Ch05-The Relational Data Model and Relational Database Constraints.pdf](../slides/Ch05-The%20Relational%20Data%20Model%20and%20Relational%20Database%20Constraints.pdf) (40 slides, based on Elmasri & Navathe 6th/7th Ed.)  
 > **Related Master Guide:** [week_05_relational_data_model_and_constraints.md](week_05_relational_data_model_and_constraints.md)  
+> **Lecture Video Transcript & Study Notes:** [ch05_part1_lecture_transcript.md](ch05_part1_lecture_transcript.md)  
 > **Prerequisites:** [Chapter 3 — ER Modeling](ch03_part1_er_model_slides.md), [Chapter 4 — EER Modeling](ch04_eer_model_slides.md)
 
 ---
