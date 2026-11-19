@@ -2,6 +2,12 @@
 
 This directory contains course materials, notes, assignments, and exam preparation for **IS 507 (Introduction to Software Engineering)** at the METU Informatics Institute.
 
+## Quiz and Midterm Preparation
+
+**Lecturer guidance reported on October 21, 2026:** Expect project scenarios with risks, documentation requirements, time limits, and delivery conditions. Choose the best-fitting software process model and explain why **without repeating the question**.
+
+Future preparation covering process models should include this question style. Start with the [scenario-selection guide](exams/midterm_scenario_questions_guide.md) and [practice questions with a separate answer key](quizzes/process_model_scenario_practice.md). Persistent preparation instructions are recorded in [AGENTS.md](AGENTS.md).
+
 ## 📖 Syllabus & Grading
 
 See the complete, detailed syllabus in [syllabus.md](file:///Users/enesgok/Github/IS/IS507/syllabus.md).
@@ -15,6 +21,15 @@ See the complete, detailed syllabus in [syllabus.md](file:///Users/enesgok/Githu
 ## 📚 Course Textbook
 
 * **Primary Textbook:** [Roger S. Pressman - Software Engineering: A Practitioner's Approach (7th Ed., 2010)](file:///Users/enesgok/Github/IS/IS507/Roger%20S.%20Pressman%20-%20Software%20Engineering_%20A%20Practitioner%27s%20Approach%2C%207th%20Edition%20%282010%2C%20McGraw-Hill%20Higher%20Education%29%20-%20libgen.li.pdf)
+
+## Lecture Materials
+
+- [Week 5: Software Requirements (v2.0)](notes/week_05_software_requirements_v2.0.pdf)
+- [Week 6: Requirements Elicitation and Analysis (major revision)](notes/week_06_requirements_elicitation_and_analysis_major_revision.pdf)
+- [Week 7: Functional Analysis and Design Modelling (revised)](notes/Week%207%20-%20Functional%20Analysis%20and%20Design%20Modelling-(DFDs)_revised.pdf)
+- [Scrum Guide (2020)](notes/scrum_guide_2020.pdf)
+- [Assignment 2: Use Case](assignments/assignment_02_use_case.pdf)
+- [Assignment 3: DFD](assignments/assignment_03_dfd.pdf) and [DFD mastery notes](notes/mastery_week_07_dfd_assignment.md)
 
 ---
 

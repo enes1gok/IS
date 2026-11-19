@@ -74,6 +74,13 @@ This directory serves as the centralized repository for all lecture summaries, s
 
 ---
 
+### Module 7: Relational Algebra
+* **Chapter 7: Relational Algebra**
+  * 🎥 **Video Lecture Transcript:** [ch07_lecture_transcript.md](ch07_lecture_transcript.md) — Supplied lecture transcript covering selection, projection, renaming, set operations, joins, division, aggregate functions, and COMPANY database query examples.
+  * 📑 **Slide Deck:** [Ch07 Relational Algebra.pdf](../slides/Ch07%20Relational%20Algebra.pdf)
+
+---
+
 ## 🖼️ Extracted Visual Figures & Diagrams
 
 All slide diagrams have been extracted and optimized in the [slides/figures/](../slides/figures/) directory:

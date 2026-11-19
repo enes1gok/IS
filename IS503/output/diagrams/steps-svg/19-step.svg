@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1350" viewBox="0 0 2200 1350">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="1430" y1="535.0" x2="1500" y2="535.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1500" y1="535.0" x2="1500" y2="337.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1500" y1="337.0" x2="1580" y2="337.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="850" y1="573.0" x2="770" y2="573.0" stroke="#235D99" stroke-width="2"/>
+<line x1="770" y1="573.0" x2="770" y2="337.0" stroke="#235D99" stroke-width="2"/>
+<line x1="770" y1="337.0" x2="690" y2="337.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="690" y1="375" x2="730" y2="375" stroke="#874F25" stroke-width="2"/>
+<line x1="730" y1="375" x2="730" y2="497" stroke="#874F25" stroke-width="2"/>
+<line x1="730" y1="497" x2="850" y2="497" stroke="#874F25" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="690" y1="337" x2="740" y2="337" stroke="#874F25" stroke-width="2"/>
+<line x1="740" y1="337" x2="740" y2="205" stroke="#874F25" stroke-width="2"/>
+<line x1="740" y1="205" x2="1480" y2="205" stroke="#874F25" stroke-width="2"/>
+<line x1="1480" y1="205" x2="1480" y2="573" stroke="#874F25" stroke-width="2"/>
+<line x1="1480" y1="573" x2="1430" y2="573" stroke="#874F25" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="70" y="280" width="620" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="82" y="306" font-family="Arial,sans-serif" font-size="18" font-weight="bold">ORGANIZATION [context]</text>
+<rect x="70" y="318" width="620" height="38" fill="white" stroke="#222"/>
+<text x="82" y="344" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">OrgKey</text>
+<text x="678" y="344" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<rect x="70" y="356" width="620" height="38" fill="white" stroke="#222"/>
+<text x="82" y="382" font-family="Arial,sans-serif" font-size="18">PrimaryOwnerMembershipKey</text>
+<text x="678" y="382" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK, UQ, NOT NULL</text>
+<rect x="850" y="440" width="580" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="862" y="466" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MEMBERSHIP</text>
+<rect x="850" y="478" width="580" height="38" fill="white" stroke="#222"/>
+<text x="862" y="504" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">MembershipKey</text>
+<text x="1418" y="504" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<rect x="850" y="516" width="580" height="38" fill="white" stroke="#222"/>
+<text x="862" y="542" font-family="Arial,sans-serif" font-size="18">UserKey</text>
+<text x="1418" y="542" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK, UQ</text>
+<rect x="850" y="554" width="580" height="38" fill="white" stroke="#222"/>
+<text x="862" y="580" font-family="Arial,sans-serif" font-size="18">OrgKey</text>
+<text x="1418" y="580" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK</text>
+<rect x="850" y="592" width="580" height="38" fill="white" stroke="#222"/>
+<text x="862" y="618" font-family="Arial,sans-serif" font-size="18">Role</text>
+<text x="1418" y="618" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="850" y="630" width="580" height="38" fill="white" stroke="#222"/>
+<text x="862" y="656" font-family="Arial,sans-serif" font-size="18">SeatType</text>
+<text x="1418" y="656" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="850" y="668" width="580" height="38" fill="white" stroke="#222"/>
+<text x="862" y="694" font-family="Arial,sans-serif" font-size="18">JoinDate</text>
+<text x="1418" y="694" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1580" y="280" width="530" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="1592" y="306" font-family="Arial,sans-serif" font-size="18" font-weight="bold">USER [context]</text>
+<rect x="1580" y="318" width="530" height="38" fill="white" stroke="#222"/>
+<text x="1592" y="344" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">UserKey</text>
+<text x="2098" y="344" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">16C. Relational mapping: memberships and primary ownership</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">The primary-owner reference points to a membership in the same organization. The two directions between ORGANIZATION and MEMBERSHIP are different foreign-key constraints.</text>
+<text x="580" y="185.0" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Composite primary-owner FK</text>
+<text x="42" y="839.0" font-family="Arial,sans-serif" font-size="19">MEMBERSHIP.UserKey UNIQUE enforces at most one current organization per user.</text>
+<text x="42" y="880.22" font-family="Arial,sans-serif" font-size="19">The two brown arrows form ONE composite FK: (PrimaryOwnerMembershipKey, OrgKey) -&gt; (MembershipKey, OrgKey).</text>
+<text x="42" y="921.44" font-family="Arial,sans-serif" font-size="19">Add UNIQUE(MembershipKey, OrgKey) as the referenced unique pair.</text>
+<text x="42" y="962.6600000000001" font-family="Arial,sans-serif" font-size="19">PrimaryOwnerMembershipKey is NOT NULL and UNIQUE. Selected membership must have Role = Owner.</text>
+<text x="42" y="1003.8800000000001" font-family="Arial,sans-serif" font-size="19">The ownership FK and membership FK form a cycle: validate them together at transaction commit.</text>
+<text x="42" y="1045.1000000000001" font-family="Arial,sans-serif" font-size="19">Same-organization ownership, owner role, seat capacity, and organization minimum membership are explicit integrity rules.</text>
+</svg>

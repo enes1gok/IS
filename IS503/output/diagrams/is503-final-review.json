@@ -1,0 +1,76 @@
+{
+  "strong_entities": 6,
+  "weak_entities": 1,
+  "relationships": 9,
+  "attribute_ovals": 57,
+  "requirements_checked": 12,
+  "new_drawio_pages": 7,
+  "assumptions": 10,
+  "pdf_pages": 7,
+  "source": "IS503_Assignment_1 (1).pdf",
+  "attributes": {
+    "USER": [
+      "UserKey",
+      "UserID",
+      "FullName",
+      "EmailAddress",
+      "Password",
+      "BirthDate",
+      "RegistrationDate",
+      "Age",
+      "IndividualPlan",
+      "Theme"
+    ],
+    "CONVERSATION": [
+      "ConversationKey",
+      "ConversationID",
+      "Title",
+      "CreationDate",
+      "LastUpdatedDate",
+      "LanguageCode",
+      "IsStarred"
+    ],
+    "MESSAGE": [
+      "MessageLocalKey",
+      "SequenceNo",
+      "Content",
+      "Sender",
+      "SentAt"
+    ],
+    "MODEL": [
+      "ModelKey",
+      "ModelID",
+      "Name",
+      "ReleaseDate",
+      "ContextWindowSize",
+      "Family",
+      "Capabilities"
+    ],
+    "ORGANIZATION": [
+      "OrgKey",
+      "OrganizationID",
+      "Name",
+      "PlanType",
+      "PurchasedSeats",
+      "CreationDate",
+      "TimeZone",
+      "VerifiedDomains",
+      "MemberCount",
+      "BillingAddress"
+    ],
+    "MEMBERSHIP": [
+      "MembershipKey",
+      "Role",
+      "SeatType",
+      "JoinDate"
+    ],
+    "FEATURE": [
+      "FeatureKey",
+      "FeatureID",
+      "Name",
+      "Description",
+      "DefaultStatus",
+      "MinPlan"
+    ]
+  }
+}

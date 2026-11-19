@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1280" viewBox="0 0 2200 1280">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="1330" y1="373.0" x2="1400" y2="373.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1400" y1="373.0" x2="1400" y2="297.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1400" y1="297.0" x2="1500" y2="297.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="620" y1="297.0" x2="700" y2="297.0" stroke="#235D99" stroke-width="2"/>
+<line x1="700" y1="297.0" x2="700" y2="297.0" stroke="#235D99" stroke-width="2"/>
+<line x1="700" y1="297.0" x2="800" y2="297.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="620" y1="525.0" x2="710" y2="525.0" stroke="#235D99" stroke-width="2"/>
+<line x1="710" y1="525.0" x2="710" y2="897.0" stroke="#235D99" stroke-width="2"/>
+<line x1="710" y1="897.0" x2="800" y2="897.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1500" y="240" width="560" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="1512" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">USER</text>
+<rect x="1500" y="278" width="560" height="38" fill="white" stroke="#222"/>
+<text x="1512" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">UserKey</text>
+<text x="2048" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<rect x="1500" y="316" width="560" height="38" fill="white" stroke="#222"/>
+<text x="1512" y="342" font-family="Arial,sans-serif" font-size="18">UserID</text>
+<text x="2048" y="342" text-anchor="end" font-family="Arial,sans-serif" font-size="15">UQ</text>
+<rect x="1500" y="354" width="560" height="38" fill="white" stroke="#222"/>
+<text x="1512" y="380" font-family="Arial,sans-serif" font-size="18">FullName</text>
+<text x="2048" y="380" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1500" y="392" width="560" height="38" fill="white" stroke="#222"/>
+<text x="1512" y="418" font-family="Arial,sans-serif" font-size="18">EmailAddress</text>
+<text x="2048" y="418" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1500" y="430" width="560" height="38" fill="white" stroke="#222"/>
+<text x="1512" y="456" font-family="Arial,sans-serif" font-size="18">Password</text>
+<text x="2048" y="456" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1500" y="468" width="560" height="38" fill="white" stroke="#222"/>
+<text x="1512" y="494" font-family="Arial,sans-serif" font-size="18">BirthDate</text>
+<text x="2048" y="494" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1500" y="506" width="560" height="38" fill="white" stroke="#222"/>
+<text x="1512" y="532" font-family="Arial,sans-serif" font-size="18">RegistrationDate</text>
+<text x="2048" y="532" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1500" y="544" width="560" height="38" fill="white" stroke="#222"/>
+<text x="1512" y="570" font-family="Arial,sans-serif" font-size="18">IndividualPlan</text>
+<text x="2048" y="570" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1500" y="582" width="560" height="38" fill="white" stroke="#222"/>
+<text x="1512" y="608" font-family="Arial,sans-serif" font-size="18">Theme</text>
+<text x="2048" y="608" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="800" y="240" width="530" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="812" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">CONVERSATION</text>
+<rect x="800" y="278" width="530" height="38" fill="white" stroke="#222"/>
+<text x="812" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ConversationKey</text>
+<text x="1318" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<rect x="800" y="316" width="530" height="38" fill="white" stroke="#222"/>
+<text x="812" y="342" font-family="Arial,sans-serif" font-size="18">ConversationID</text>
+<text x="1318" y="342" text-anchor="end" font-family="Arial,sans-serif" font-size="15">UQ</text>
+<rect x="800" y="354" width="530" height="38" fill="white" stroke="#222"/>
+<text x="812" y="380" font-family="Arial,sans-serif" font-size="18">UserKey</text>
+<text x="1318" y="380" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK</text>
+<rect x="800" y="392" width="530" height="38" fill="white" stroke="#222"/>
+<text x="812" y="418" font-family="Arial,sans-serif" font-size="18">Title</text>
+<text x="1318" y="418" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="800" y="430" width="530" height="38" fill="white" stroke="#222"/>
+<text x="812" y="456" font-family="Arial,sans-serif" font-size="18">CreationDate</text>
+<text x="1318" y="456" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="800" y="468" width="530" height="38" fill="white" stroke="#222"/>
+<text x="812" y="494" font-family="Arial,sans-serif" font-size="18">LastUpdatedDate</text>
+<text x="1318" y="494" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="800" y="506" width="530" height="38" fill="white" stroke="#222"/>
+<text x="812" y="532" font-family="Arial,sans-serif" font-size="18">LanguageCode</text>
+<text x="1318" y="532" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="800" y="544" width="530" height="38" fill="white" stroke="#222"/>
+<text x="812" y="570" font-family="Arial,sans-serif" font-size="18">IsStarred</text>
+<text x="1318" y="570" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="80" y="240" width="540" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="92" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MESSAGE</text>
+<rect x="80" y="278" width="540" height="38" fill="white" stroke="#222"/>
+<text x="92" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ConversationKey</text>
+<text x="608" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</text>
+<rect x="80" y="316" width="540" height="38" fill="white" stroke="#222"/>
+<text x="92" y="342" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">MessageLocalKey</text>
+<text x="608" y="342" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<rect x="80" y="354" width="540" height="38" fill="white" stroke="#222"/>
+<text x="92" y="380" font-family="Arial,sans-serif" font-size="18">SequenceNo</text>
+<text x="608" y="380" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="80" y="392" width="540" height="38" fill="white" stroke="#222"/>
+<text x="92" y="418" font-family="Arial,sans-serif" font-size="18">Content</text>
+<text x="608" y="418" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="80" y="430" width="540" height="38" fill="white" stroke="#222"/>
+<text x="92" y="456" font-family="Arial,sans-serif" font-size="18">Sender</text>
+<text x="608" y="456" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="80" y="468" width="540" height="38" fill="white" stroke="#222"/>
+<text x="92" y="494" font-family="Arial,sans-serif" font-size="18">SentAt</text>
+<text x="608" y="494" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="80" y="506" width="540" height="38" fill="white" stroke="#222"/>
+<text x="92" y="532" font-family="Arial,sans-serif" font-size="18">ModelKey</text>
+<text x="608" y="532" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK, nullable</text>
+<rect x="800" y="840" width="530" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="812" y="866" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MODEL [same table as 16B]</text>
+<rect x="800" y="878" width="530" height="38" fill="white" stroke="#222"/>
+<text x="812" y="904" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ModelKey</text>
+<text x="1318" y="904" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">16A. Relational mapping: users, conversations, and messages</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">Arrow direction: foreign-key column(s) -&gt; referenced key column(s). PK = primary key; UQ = unique alternate key; FK = foreign key. All attributes are mandatory unless marked nullable.</text>
+<text x="42" y="1009.0" font-family="Arial,sans-serif" font-size="19">MESSAGE: UNIQUE(ConversationKey, SequenceNo); SequenceNo &gt;= 1.</text>
+<text x="42" y="1050.22" font-family="Arial,sans-serif" font-size="19">MESSAGE.ConversationKey -&gt; CONVERSATION: delete cascade. Full MESSAGE PK is the two-column pair.</text>
+<text x="42" y="1091.44" font-family="Arial,sans-serif" font-size="19">Sender=Claude iff ModelKey IS NOT NULL; Sender=User iff ModelKey IS NULL.</text>
+<text x="42" y="1132.66" font-family="Arial,sans-serif" font-size="19">Age is derived; it is omitted from USER. Chat history and incognito state are not persisted here.</text>
+</svg>

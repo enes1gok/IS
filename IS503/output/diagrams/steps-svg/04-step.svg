@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="210.0" y1="520.0" x2="305.0" y2="520.0" stroke="#222222" stroke-width="2"/>
+<line x1="485.0" y1="524.0" x2="640.0" y2="524.0" stroke="#222222" stroke-width="2"/>
+<line x1="485.0" y1="516.0" x2="640.0" y2="516.0" stroke="#222222" stroke-width="2"/>
+<line x1="779.4554455445544" y1="475.0" x2="791.238889668318" y2="355.9872143499873" stroke="#222222" stroke-width="2"/>
+<line x1="854.1666666666666" y1="475.0" x2="1002.8711148467603" y2="390.47326103447307" stroke="#222222" stroke-width="2"/>
+<line x1="910.0" y1="511.94736842105266" x2="951.6040136157898" y2="509.4657255036196" stroke="#222222" stroke-width="2"/>
+<line x1="867.9347826086956" y1="565.0" x2="996.1140298133056" y2="627.0657407517059" stroke="#222222" stroke-width="2"/>
+<line x1="775.9072580645161" y1="565.0" x2="779.2338865812321" y2="730.0007744291162" stroke="#222222" stroke-width="2"/>
+<line x1="721.4717741935484" y1="565.0" x2="522.3001780711065" y2="732.4391723334427" stroke="#222222" stroke-width="2"/>
+<line x1="707.6142131979695" y1="475.0" x2="531.4157039592687" y2="357.3352328134778" stroke="#222222" stroke-width="2"/>
+<rect x="30" y="475" width="180" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="120.0" y="526.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">USER</text>
+<polygon points="395.0,440 485,520.0 395.0,600 305,520.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="395.0" y="526.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">STARTS</text>
+<rect x="640" y="475" width="270" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="775.0" y="526.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CONVERSATION</text>
+<ellipse cx="795.0" cy="318.0" rx="145.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="795.0" y="323.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222" text-decoration="underline">ConversationKey</text>
+<ellipse cx="1060.0" cy="358.0" rx="110.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1060.0" y="363.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">ConversationID</text>
+<ellipse cx="1060.0" cy="503.0" rx="110.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1060.0" y="509.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Title</text>
+<ellipse cx="1060.0" cy="658.0" rx="110.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1060.0" y="663.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">CreationDate</text>
+<ellipse cx="780.0" cy="768.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="780.0" y="773.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">LastUpdatedDate</text>
+<ellipse cx="480.0" cy="768.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="480.0" y="773.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">LanguageCode</text>
+<ellipse cx="480.0" cy="323.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="480.0" y="329.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">IsStarred</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">3. CONVERSATION and the STARTS relationship</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">&quot;Each conversation is started by exactly one user, and a user may have several conversations or none at all.&quot; A conversation</text>
+<text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">has a unique ID, title, creation date, last updated date, and language code.</text>
+<text x="223.5" y="501.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</text>
+<text x="528.5" y="501.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</text>
+<text x="42" y="864.0" font-family="Arial,sans-serif" font-size="19">ConversationID is unique. ConversationKey is the new primary key required by the checklist.</text>
+<text x="42" y="905.22" font-family="Arial,sans-serif" font-size="19">Renaming changes Title; starring needs IsStarred; deleting removes the conversation.</text>
+<text x="42" y="946.44" font-family="Arial,sans-serif" font-size="19">Assume only saved chats persist. Chat history is a listing; incognito chats are transient.</text>
+</svg>

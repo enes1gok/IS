@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1420" viewBox="0 0 2400 1420">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="620" y1="307.0" x2="720" y2="307.0" stroke="#235D99" stroke-width="2"/>
+<line x1="720" y1="307.0" x2="720" y2="297.0" stroke="#235D99" stroke-width="2"/>
+<line x1="720" y1="297.0" x2="850" y2="297.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="620" y1="345.0" x2="1550" y2="345.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1550" y1="345.0" x2="1550" y2="307.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1550" y1="307.0" x2="1740" y2="307.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1470" y1="787.0" x2="1530" y2="787.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1530" y1="787.0" x2="1530" y2="307.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1530" y1="307.0" x2="1740" y2="307.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1470" y1="825.0" x2="1620" y2="825.0" stroke="#874F25" stroke-width="2"/>
+<line x1="1620" y1="825.0" x2="1620" y2="307.0" stroke="#874F25" stroke-width="2"/>
+<line x1="1620" y1="307.0" x2="1740" y2="307.0" stroke="#874F25" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="620" y1="947.0" x2="710" y2="947.0" stroke="#235D99" stroke-width="2"/>
+<line x1="710" y1="947.0" x2="710" y2="1107.0" stroke="#235D99" stroke-width="2"/>
+<line x1="710" y1="1107.0" x2="850" y2="1107.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="620" y1="985.0" x2="1620" y2="985.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1620" y1="985.0" x2="1620" y2="1107.0" stroke="#235D99" stroke-width="2"/>
+<line x1="1620" y1="1107.0" x2="1740" y2="1107.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="60" y="250" width="560" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="72" y="276" font-family="Arial,sans-serif" font-size="18" font-weight="bold">ORG_FEATURE_SETTING</text>
+<rect x="60" y="288" width="560" height="38" fill="white" stroke="#222"/>
+<text x="72" y="314" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">OrgKey</text>
+<text x="608" y="314" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</text>
+<rect x="60" y="326" width="560" height="38" fill="white" stroke="#222"/>
+<text x="72" y="352" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">FeatureKey</text>
+<text x="608" y="352" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</text>
+<rect x="60" y="364" width="560" height="38" fill="white" stroke="#222"/>
+<text x="72" y="390" font-family="Arial,sans-serif" font-size="18">Enabled</text>
+<text x="608" y="390" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="60" y="402" width="560" height="38" fill="white" stroke="#222"/>
+<text x="72" y="428" font-family="Arial,sans-serif" font-size="18">LastChanged</text>
+<text x="608" y="428" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="850" y="240" width="540" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="862" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">ORGANIZATION [context]</text>
+<rect x="850" y="278" width="540" height="38" fill="white" stroke="#222"/>
+<text x="862" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">OrgKey</text>
+<text x="1378" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<rect x="1740" y="250" width="570" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="1752" y="276" font-family="Arial,sans-serif" font-size="18" font-weight="bold">FEATURE</text>
+<rect x="1740" y="288" width="570" height="38" fill="white" stroke="#222"/>
+<text x="1752" y="314" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">FeatureKey</text>
+<text x="2298" y="314" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<rect x="1740" y="326" width="570" height="38" fill="white" stroke="#222"/>
+<text x="1752" y="352" font-family="Arial,sans-serif" font-size="18">FeatureID</text>
+<text x="2298" y="352" text-anchor="end" font-family="Arial,sans-serif" font-size="15">UQ</text>
+<rect x="1740" y="364" width="570" height="38" fill="white" stroke="#222"/>
+<text x="1752" y="390" font-family="Arial,sans-serif" font-size="18">Name</text>
+<text x="2298" y="390" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1740" y="402" width="570" height="38" fill="white" stroke="#222"/>
+<text x="1752" y="428" font-family="Arial,sans-serif" font-size="18">Description</text>
+<text x="2298" y="428" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1740" y="440" width="570" height="38" fill="white" stroke="#222"/>
+<text x="1752" y="466" font-family="Arial,sans-serif" font-size="18">DefaultStatus</text>
+<text x="2298" y="466" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="1740" y="478" width="570" height="38" fill="white" stroke="#222"/>
+<text x="1752" y="504" font-family="Arial,sans-serif" font-size="18">MinPlan</text>
+<text x="2298" y="504" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="850" y="730" width="620" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="862" y="756" font-family="Arial,sans-serif" font-size="18" font-weight="bold">FEATURE_DEPENDENCY</text>
+<rect x="850" y="768" width="620" height="38" fill="white" stroke="#222"/>
+<text x="862" y="794" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">RequiringFeatureKey</text>
+<text x="1458" y="794" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</text>
+<rect x="850" y="806" width="620" height="38" fill="white" stroke="#222"/>
+<text x="862" y="832" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">RequiredFeatureKey</text>
+<text x="1458" y="832" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</text>
+<rect x="60" y="890" width="560" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="72" y="916" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MEMBER_MODEL_LIMIT</text>
+<rect x="60" y="928" width="560" height="38" fill="white" stroke="#222"/>
+<text x="72" y="954" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">MembershipKey</text>
+<text x="608" y="954" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</text>
+<rect x="60" y="966" width="560" height="38" fill="white" stroke="#222"/>
+<text x="72" y="992" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ModelKey</text>
+<text x="608" y="992" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</text>
+<rect x="60" y="1004" width="560" height="38" fill="white" stroke="#222"/>
+<text x="72" y="1030" font-family="Arial,sans-serif" font-size="18">MonthlyMessageLimit</text>
+<text x="608" y="1030" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="60" y="1042" width="560" height="38" fill="white" stroke="#222"/>
+<text x="72" y="1068" font-family="Arial,sans-serif" font-size="18">SetDate</text>
+<text x="608" y="1068" text-anchor="end" font-family="Arial,sans-serif" font-size="15"></text>
+<rect x="850" y="1050" width="620" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="862" y="1076" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MEMBERSHIP [context]</text>
+<rect x="850" y="1088" width="620" height="38" fill="white" stroke="#222"/>
+<text x="862" y="1114" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">MembershipKey</text>
+<text x="1458" y="1114" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<rect x="1740" y="1050" width="570" height="38" fill="#EDF2F7" stroke="#222"/>
+<text x="1752" y="1076" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MODEL [context]</text>
+<rect x="1740" y="1088" width="570" height="38" fill="white" stroke="#222"/>
+<text x="1752" y="1114" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ModelKey</text>
+<text x="2298" y="1114" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">16D. Relational mapping: settings, dependencies, and monthly limits</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">Relationship attributes become columns of the relation for the corresponding pair. No separate synthetic entity key is needed for these relationship tables.</text>
+<text x="42" y="1269.0" font-family="Arial,sans-serif" font-size="19">All three pair relations have composite PKs: duplicate settings, dependencies, or member-model limits are prevented.</text>
+<text x="42" y="1310.22" font-family="Arial,sans-serif" font-size="19">An absent ORG_FEATURE_SETTING row means FEATURE.DefaultStatus. An absent limit means no explicit override.</text>
+<text x="42" y="1351.44" font-family="Arial,sans-serif" font-size="19">FEATURE_DEPENDENCY has two FKs to FEATURE, with different role names. Admin identity is not stored in a limit.</text>
+</svg>

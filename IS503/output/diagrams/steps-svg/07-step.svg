@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="340.0" y1="515.0" x2="490.0" y2="515.0" stroke="#222222" stroke-width="2"/>
+<line x1="730.0" y1="515.0" x2="900.0" y2="515.0" stroke="#222222" stroke-width="2"/>
+<line x1="1027.7272727272727" y1="560.0" x2="1021.918946516441" y2="675.0048589744674" stroke="#222222" stroke-width="2"/>
+<rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MODEL</text>
+<rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<rect x="910" y="480" width="240" height="70" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MESSAGE</text>
+<polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">GENERATES</text>
+<ellipse cx="1020.0" cy="713.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1020.0" y="719.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Sender</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">6. Each Claude message records its generating model</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">&quot;Users can switch between models even within the same conversation.&quot; &quot;Each message sent by Claude records exactly one</text>
+<text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">model that generated it, whereas messages sent by users are not associated with any model.&quot;</text>
+<text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</text>
+<text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</text>
+<text x="42" y="844.0" font-family="Arial,sans-serif" font-size="19">Sender = Claude: exactly one generating MODEL. Sender = User: no generating MODEL.</text>
+<text x="42" y="885.22" font-family="Arial,sans-serif" font-size="19">The (0,1) bound is for MESSAGE overall; the conditional rule tightens it for Claude messages.</text>
+<text x="42" y="926.44" font-family="Arial,sans-serif" font-size="19">A model can generate zero or many messages. Do not put one selected model on CONVERSATION.</text>
+</svg>

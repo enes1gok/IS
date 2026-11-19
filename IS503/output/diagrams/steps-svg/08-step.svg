@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="340.0" y1="519.0" x2="490.0" y2="519.0" stroke="#222222" stroke-width="2"/>
+<line x1="340.0" y1="511.0" x2="490.0" y2="511.0" stroke="#222222" stroke-width="2"/>
+<line x1="730.0" y1="519.0" x2="900.0" y2="519.0" stroke="#222222" stroke-width="2"/>
+<line x1="730.0" y1="511.0" x2="900.0" y2="511.0" stroke="#222222" stroke-width="2"/>
+<line x1="197.28426395939087" y1="470.0" x2="203.07124905438243" y2="355.99639362866577" stroke="#222222" stroke-width="2"/>
+<line x1="1026.5736040609138" y1="470.0" x2="1017.8927832823412" y2="355.99188710808005" stroke="#222222" stroke-width="2"/>
+<line x1="1027.7272727272727" y1="560.0" x2="1021.918946516441" y2="675.0048589744674" stroke="#222222" stroke-width="2"/>
+<rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CONVERSATION</text>
+<rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<rect x="910" y="480" width="240" height="70" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MESSAGE</text>
+<polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2"/>
+<polygon points="610.0,445 720,515.0 610.0,585 500,515.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">CONTAINS</text>
+<ellipse cx="205.0" cy="318.0" rx="140.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="205.0" y="323.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222" text-decoration="underline">ConversationKey</text>
+<ellipse cx="1015.0" cy="318.0" rx="140.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1015.0" y="323.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">MessageLocalKey</text>
+<line x1="945.5550000000001" y1="327.78" x2="1084.445" y2="327.78" stroke="#222" stroke-dasharray="4 3"/>
+<ellipse cx="1020.0" cy="713.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1020.0" y="719.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">SequenceNo</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">7. MESSAGE identification and the local sequence number</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">&quot;Messages are distinguished by a local sequence number that starts from 1 in each conversation.&quot; The checklist additionally</text>
+<text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">asks for newly introduced primary or partial key attributes.</text>
+<text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</text>
+<text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</text>
+<text x="42" y="819.0" font-family="Arial,sans-serif" font-size="19">Dashed underline = partial key. MessageLocalKey is unique only within its conversation.</text>
+<text x="42" y="860.22" font-family="Arial,sans-serif" font-size="19">MESSAGE primary key = (ConversationKey, MessageLocalKey).</text>
+<text x="42" y="901.44" font-family="Arial,sans-serif" font-size="19">Also UNIQUE(ConversationKey, SequenceNo), SequenceNo &gt;= 1; numbering initially starts at 1.</text>
+<text x="42" y="942.6600000000001" font-family="Arial,sans-serif" font-size="19">The extra local key follows the checklist literally. Otherwise SequenceNo could be the partial key.</text>
+</svg>

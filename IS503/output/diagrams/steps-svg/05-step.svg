@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="340.0" y1="519.0" x2="490.0" y2="519.0" stroke="#222222" stroke-width="2"/>
+<line x1="340.0" y1="511.0" x2="490.0" y2="511.0" stroke="#222222" stroke-width="2"/>
+<line x1="730.0" y1="519.0" x2="900.0" y2="519.0" stroke="#222222" stroke-width="2"/>
+<line x1="730.0" y1="511.0" x2="900.0" y2="511.0" stroke="#222222" stroke-width="2"/>
+<line x1="1027.5935828877004" y1="470.0" x2="1022.0317942617618" y2="365.99455269494456" stroke="#222222" stroke-width="2"/>
+<line x1="1027.7832512315272" y1="560.0" x2="1021.8716934676346" y2="680.0046226070185" stroke="#222222" stroke-width="2"/>
+<line x1="956.8472906403941" y1="560.0" x2="754.923322102113" y2="684.2138351917305" stroke="#222222" stroke-width="2"/>
+<rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CONVERSATION</text>
+<rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<rect x="910" y="480" width="240" height="70" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MESSAGE</text>
+<polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2"/>
+<polygon points="610.0,445 720,515.0 610.0,585 500,515.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">CONTAINS</text>
+<ellipse cx="1020.0" cy="328.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1020.0" y="334.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Content</text>
+<ellipse cx="1020.0" cy="718.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1020.0" y="724.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Sender</text>
+<ellipse cx="700.0" cy="718.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="700.0" y="724.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">SentAt</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">4. MESSAGE: weak entity and identifying relationship</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">&quot;For each message, the system records its content, its sender (User or Claude), and the date and time it was sent.&quot;</text>
+<text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">&quot;Messages cannot exist without the conversation they belong to ...&quot;</text>
+<text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</text>
+<text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</text>
+<text x="42" y="844.0" font-family="Arial,sans-serif" font-size="19">Double rectangle = weak entity; double diamond = identifying relationship.</text>
+<text x="42" y="885.22" font-family="Arial,sans-serif" font-size="19">Assumption: saved conversations are nonempty. Deleting a conversation deletes its messages.</text>
+<text x="42" y="926.44" font-family="Arial,sans-serif" font-size="19">Copy, edit, and retry are operations. Step 7 completes the partial key.</text>
+</svg>

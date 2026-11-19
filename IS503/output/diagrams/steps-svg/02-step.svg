@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="610.0" y1="465.0" x2="610.0" y2="356.0" stroke="#222222" stroke-width="2"/>
+<line x1="480.0" y1="473.1162790697674" x2="269.374576777509" y2="413.357438062456" stroke="#222222" stroke-width="2"/>
+<line x1="480.0" y1="518.4651162790698" x2="297.54069201659024" y2="530.3461874965941" stroke="#222222" stroke-width="2"/>
+<line x1="501.29213483146066" y1="555.0" x2="252.9105741563422" y2="657.8184134887699" stroke="#222222" stroke-width="2"/>
+<line x1="740.0" y1="471.3170731707317" x2="932.5501153061525" y2="414.0216730064619" stroke="#222222" stroke-width="2"/>
+<line x1="740.0" y1="518.8780487804878" x2="902.696866221437" y2="529.9890542785372" stroke="#222222" stroke-width="2"/>
+<line x1="713.6516853932584" y1="555.0" x2="949.2845253563769" y2="657.2991353986222" stroke="#222222" stroke-width="2"/>
+<line x1="610.0" y1="555.0" x2="610.0" y2="680.0" stroke="#222222" stroke-width="2"/>
+<rect x="480" y="465" width="260" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="516.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">USER</text>
+<ellipse cx="610.0" cy="318.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="324.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222" text-decoration="underline">UserKey</text>
+<ellipse cx="180.0" cy="388.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="180.0" y="394.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">UserID</text>
+<ellipse cx="180.0" cy="538.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="180.0" y="544.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">FullName</text>
+<ellipse cx="180.0" cy="688.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="180.0" y="694.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">EmailAddress</text>
+<ellipse cx="1020.0" cy="388.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1020.0" y="394.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Password</text>
+<ellipse cx="1020.0" cy="538.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1020.0" y="544.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">BirthDate</text>
+<ellipse cx="1020.0" cy="688.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1020.0" y="693.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">RegistrationDate</text>
+<ellipse cx="610.0" cy="718.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="610.0" y="724.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Age</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">1. USER: attributes and derived age</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">&quot;During registration, users must provide their full name, email address, password, and birth date.&quot; The requirement also gives</text>
+<text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">a unique identifier and registration date; age is calculated from birth date.</text>
+<text x="42" y="844.0" font-family="Arial,sans-serif" font-size="19">Underline = primary key. UserKey is added to follow the checklist; UserID remains unique.</text>
+<text x="42" y="885.22" font-family="Arial,sans-serif" font-size="19">Dashed oval = derived attribute. Age is not stored. Registration requires age &gt;= 18.</text>
+</svg>

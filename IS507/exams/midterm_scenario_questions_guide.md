@@ -27,11 +27,11 @@
 
 ## 1. The Midterm Scenario Evaluation Framework
 
-In graduate software engineering exams, simply naming a process model (e.g., *"Use Scrum"*) earns minimal credit. Full-credit responses require:
-1. **Attribute Extraction:** Explicitly pulling out the key project constraints embedded in the scenario text.
-2. **Tradeoff Analysis:** Explaining *why* popular alternative models fail or present unacceptable risks under those conditions.
-3. **Rigorous Justification:** Explaining *how* the selected model's structural mechanics mitigate the scenario's primary risks.
-4. **Hybrid Nuance:** Recognizing when real-world systems require distinct process models for different subsystems.
+**Lecturer guidance reported by the student on October 21, 2026:** Scenarios describe risks, documentation requirements, time limits, and delivery conditions. Select the best-fitting software process model and explain your reason **without repeating the question**. Use this format in future quizzes, practice sessions, and midterm preparation whenever process models are in scope.
+
+Analyze the decisive constraints privately, then write the model choice and its causal justification. Explain what the model does and why that addresses the project's needs. Do not open with a summary of the scenario. Discuss an alternative or hybrid only when it helps resolve competing constraints or the question requests it.
+
+The examples below are extended study analyses, not the required exam-answer length. Their attribute lists are analysis aids; do not copy that structure into a short answer. The suggested answer style and practice feedback here are not an official marking scheme.
 
 ---
 
@@ -80,22 +80,29 @@ flowchart TD
 
 ## 4. Master Answer Template (How to Score Full Marks)
 
-Use this 4-step template when writing your exam answers:
+### Concise Answer Pattern
 
-### Step 1: Diagnose Scenario Attributes
-> *"Based on the scenario description, the project exhibits the following key constraints: (1) Requirements are [stable / volatile / poorly understood], (2) Technical risk is [low / medium / severe], (3) Customer availability is [daily / milestone-only / absent], and (4) Regulatory/safety demands are [stringent / standard]."*
+> **[Model name].** Its **[specific mechanism]** addresses **[decisive constraint]** by **[explain the effect]**. **[A second mechanism or relevant tradeoff, if needed].**
 
-### Step 2: Disqualify Inappropriate Models (Demonstrates Critical Thinking)
-> *"Classic Waterfall is inappropriate here because [e.g., locking requirements upfront is impossible given high volatility / customer cannot specify needs]. Conversely, pure Agile/Scrum is insufficient because [e.g., safety-critical certification requires formal traceability and sign-offs before implementation]."*
+Aim for 2–4 focused sentences in practice unless the question specifies another length. This is a study recommendation, not a reported lecturer word limit or a guarantee of full marks.
 
-### Step 3: Recommend the Primary Model (or Hybrid Approach)
-> *"The most appropriate software development process model for this scenario is **[Model Name]** (or **[Hybrid: Model A + Model B]**)."*
+**Example — early working delivery, with remaining features allowed later:**
 
-### Step 4: Justify Against Scenario Risks
-> *"This model directly addresses the scenario constraints by:*
-> * *1. [Explain how it manages requirements / changes]*
-> * *2. [Explain how it mitigates technical or schedule risks]*
-> * *3. [Explain how it delivers value or satisfies external compliance]."*
+> **Incremental model.** Prioritizing a usable core release lets the team deliver essential functions by the first deadline while scheduling optional features in later increments. Each increment still includes the necessary testing and documentation.
+
+**Example — costly uncertainty about technical feasibility:**
+
+> **Spiral model.** Each cycle evaluates the highest-impact risks and uses experiments or prototypes to reduce uncertainty before further investment. Review points support changing direction or stopping if feasibility cannot be demonstrated.
+
+### Reasoning Checklist
+
+- **Risk:** Is the main issue technical feasibility, uncertain requirements, or delivery planning? Explain how the chosen model addresses that particular risk.
+- **Documentation:** Are specifications, traceability, or signed approvals required? Explain how these work products fit the process; documentation alone does not determine the model.
+- **Time limit:** Can scope be prioritized, or must the complete system be delivered at once? No process model makes an infeasible deadline feasible by itself.
+- **Delivery conditions:** Distinguish a disposable prototype, usable functional increments, and one complete accepted handover. A prototype is not automatically a production release.
+- **Competing constraints:** Choose the best fit across the conditions, rather than treating one keyword as a rule. Agile can include required documentation; risk management and verification can be combined with iterative delivery.
+
+For questions to attempt before seeing solutions, use the [scenario practice set](../quizzes/process_model_scenario_practice.md).
 
 ---
 

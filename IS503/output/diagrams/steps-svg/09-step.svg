@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1180" viewBox="0 0 1200 1180">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="610.0" y1="490.0" x2="610.0" y2="351.0" stroke="#222222" stroke-width="2"/>
+<line x1="507.20812182741116" y1="490.0" x2="230.33092755361324" y2="368.7893171734707" stroke="#222222" stroke-width="2"/>
+<line x1="470.0" y1="517.2666666666667" x2="271.4172029062311" y2="492.11284570145597" stroke="#222222" stroke-width="2"/>
+<line x1="470.0" y1="560.8222222222222" x2="263.6930341776217" y2="598.8743959183498" stroke="#222222" stroke-width="2"/>
+<line x1="519.1928251121076" y1="580.0" x2="224.6156576327398" y2="725.97935188422" stroke="#222222" stroke-width="2"/>
+<line x1="705.9390862944163" y1="490.0" x2="962.8545869339896" y2="369.49439612858106" stroke="#222222" stroke-width="2"/>
+<line x1="750.0" y1="516.0" x2="919.7025963978331" y2="492.9689333460084" stroke="#222222" stroke-width="2"/>
+<line x1="750.0" y1="562.6666666666666" x2="928.1972248468264" y2="597.8818325292538" stroke="#222222" stroke-width="2"/>
+<line x1="694.7533632286995" y1="580.0" x2="968.53258424868" y2="725.3637292558467" stroke="#222222" stroke-width="2"/>
+<line x1="610.0" y1="580.0" x2="610.0" y2="740.0" stroke="#222222" stroke-width="2"/>
+<line x1="533.5104801434255" y1="807.2798592139145" x2="217.8010297457974" y2="928.1320789360174" stroke="#222222" stroke-width="2"/>
+<line x1="576.2013332342549" y1="814.4615920260766" x2="477.04872569613366" y2="921.4262231884134" stroke="#222222" stroke-width="2"/>
+<line x1="638.0233484078569" y1="814.9493038266559" x2="718.4350785715807" y2="920.9736591536398" stroke="#222222" stroke-width="2"/>
+<line x1="683.4419634940607" y1="808.0521137975696" x2="975.1250207935075" y2="927.4074797729755" stroke="#222222" stroke-width="2"/>
+<rect x="470" y="490" width="280" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="541.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ORGANIZATION</text>
+<ellipse cx="610.0" cy="313.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="319.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222" text-decoration="underline">OrgKey</text>
+<ellipse cx="160.0" cy="338.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="160.0" y="343.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">OrganizationID</text>
+<ellipse cx="160.0" cy="478.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="160.0" y="484.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Name</text>
+<ellipse cx="160.0" cy="618.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="160.0" y="624.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">PlanType</text>
+<ellipse cx="160.0" cy="758.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="160.0" y="763.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">PurchasedSeats</text>
+<ellipse cx="1030.0" cy="338.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1030.0" y="344.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CreationDate</text>
+<ellipse cx="1030.0" cy="478.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1030.0" y="484.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">TimeZone</text>
+<ellipse cx="1030.0" cy="618.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<ellipse cx="1030.0" cy="618.0" rx="110.0" ry="28.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1030.0" y="623.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">VerifiedDomains</text>
+<ellipse cx="1030.0" cy="758.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="1030.0" y="764.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MemberCount</text>
+<ellipse cx="610.0" cy="778.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="783.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">BillingAddress</text>
+<ellipse cx="145.0" cy="956.0" rx="115.0" ry="36.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="145.0" y="962.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Street</text>
+<ellipse cx="445.0" cy="956.0" rx="115.0" ry="36.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="445.0" y="962.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">City</text>
+<ellipse cx="745.0" cy="956.0" rx="115.0" ry="36.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="745.0" y="962.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">PostalCode</text>
+<ellipse cx="1045.0" cy="956.0" rx="115.0" ry="36.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1045.0" y="962.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Country</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">8. ORGANIZATION: composite, multivalued, and derived attributes</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">&quot;Each organization has a unique ID, a name, a plan type ... the number of purchased seats, a billing address (street, city,</text>
+<text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">postal code, and country), and a creation date.&quot; It also stores its time zone.</text>
+<text x="42" y="1039.0" font-family="Arial,sans-serif" font-size="19">OrganizationID is unique. OrgKey is the added primary key. VerifiedDomains may be empty.</text>
+<text x="42" y="1080.22" font-family="Arial,sans-serif" font-size="19">Team organizations: 2 &lt;= PurchasedSeats &lt;= 150. All plans: 1 &lt;= MemberCount &lt;= PurchasedSeats.</text>
+<text x="42" y="1121.44" font-family="Arial,sans-serif" font-size="19">MemberCount is derived by counting memberships; BillingAddress is flattened into four columns.</text>
+</svg>

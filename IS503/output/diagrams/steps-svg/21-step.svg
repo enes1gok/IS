@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1800" viewBox="0 0 1600 1800">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">17. Assumptions and integrity rules</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">These accompany the diagrams. Some rules require application validation or database assertions/triggers in addition to ordinary PK/FK/UQ constraints.</text>
+<text x="44" y="223.0" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Scope and persistence</text>
+<text x="44" y="258.74" font-family="Arial,sans-serif" font-size="19">The detailed requirements define USER, CONVERSATION, MESSAGE, MODEL, ORGANIZATION, MEMBERSHIP, and FEATURE. Projects and artifacts are mentioned only in</text>
+<text x="44" y="284.96000000000004" font-family="Arial,sans-serif" font-size="19">the introduction, without enough detail to model; they are outside this design. Chat history is the saved-conversation listing. Incognito chats are transient.</text>
+<text x="44" y="341.18" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Keys and the unusual checklist instruction</text>
+<text x="44" y="376.92" font-family="Arial,sans-serif" font-size="19">The stated IDs remain unique alternate keys. Added keys are UserKey, ConversationKey, ModelKey, OrgKey, MembershipKey, and FeatureKey. MESSAGE gets added</text>
+<text x="44" y="403.14" font-family="Arial,sans-serif" font-size="19">MessageLocalKey as a partial key; its full PK includes ConversationKey. SequenceNo is also unique within a conversation.</text>
+<text x="44" y="459.36" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Messages and conversations</text>
+<text x="44" y="495.1" font-family="Arial,sans-serif" font-size="19">Saved conversations are assumed nonempty. User messages are assumed to be sent by the conversation owner. Sender is User or Claude. Claude messages have exactly one</text>
+<text x="44" y="521.32" font-family="Arial,sans-serif" font-size="19">model; user messages have none. Duplicate message content is allowed. Conversation deletion cascades to MESSAGE. Sequence numbering begins at 1; no gap-free numbering</text>
+<text x="44" y="547.54" font-family="Arial,sans-serif" font-size="19">after edits/deletions is assumed.</text>
+<text x="44" y="603.76" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Single-valued domains</text>
+<text x="44" y="639.5" font-family="Arial,sans-serif" font-size="19">IndividualPlan is exactly one of Free, Pro, Max. Theme is Light or Dark. Organization PlanType is Team or Enterprise. Role is Owner, Admin, or Member. SeatType is Standard or</text>
+<text x="44" y="665.72" font-family="Arial,sans-serif" font-size="19">Premium. DefaultStatus and Enabled are Boolean. MinPlan is Team or Enterprise. Family is a mandatory simple value; model capabilities are multivalued and nonempty.</text>
+<text x="44" y="721.94" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Membership and primary owner</text>
+<text x="44" y="757.6800000000001" font-family="Arial,sans-serif" font-size="19">MEMBERSHIP represents current membership, not a history of departures and rejoining. Each user has zero or one membership. Every organization has at least one membership</text>
+<text x="44" y="783.9000000000001" font-family="Arial,sans-serif" font-size="19">and exactly one primary-owner membership. That membership belongs to the same organization and is assumed to have Role = Owner. Other owner/admin memberships may</text>
+<text x="44" y="810.1200000000001" font-family="Arial,sans-serif" font-size="19">also exist.</text>
+<text x="44" y="866.34" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Seats, derived data, and age</text>
+<text x="44" y="902.08" font-family="Arial,sans-serif" font-size="19">PurchasedSeats is a positive integer; Team plans allow 2 through 150. MemberCount is derived and must not exceed PurchasedSeats. Age is derived from BirthDate and is not</text>
+<text x="44" y="928.3000000000001" font-family="Arial,sans-serif" font-size="19">stored; age is checked to be at least 18 at registration. Neither derived value is an ordinary stored column.</text>
+<text x="44" y="984.52" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Overrides and dependencies</text>
+<text x="44" y="1020.26" font-family="Arial,sans-serif" font-size="19">At most one configuration exists per organization-feature pair. Missing configuration uses the global default. Feature use must meet MinPlan; owners/admins can configure</text>
+<text x="44" y="1046.48" font-family="Arial,sans-serif" font-size="19">features. Enabling a dependent feature requires enabled prerequisites. Disabling a prerequisite shows a UI warning; no automatic disabling or stored warning history is specified.</text>
+<text x="44" y="1102.7" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Monthly message limits</text>
+<text x="44" y="1138.44" font-family="Arial,sans-serif" font-size="19">At most one limit exists per current membership-model pair. Limits are assumed nonnegative integers. A missing limit means no explicit override; unspecified plan-wide limits are</text>
+<text x="44" y="1164.66" font-family="Arial,sans-serif" font-size="19">not invented. The limit is a recurring monthly allowance, not a separate record per calendar month. SetDate is stored, but the administrator identity is not.</text>
+<text x="44" y="1220.88" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Operations versus stored data</text>
+<text x="44" y="1256.6200000000001" font-family="Arial,sans-serif" font-size="19">Renaming updates Title; starring stores IsStarred. Copy, edit, retry, invite, analytics, export, and warnings describe behavior. No additional history, invitation, export, or analytics</text>
+<text x="44" y="1282.8400000000001" font-family="Arial,sans-serif" font-size="19">entities are introduced without a persistence requirement.</text>
+<text x="44" y="1339.0600000000002" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Chen notation and mapping</text>
+<text x="44" y="1374.8000000000002" font-family="Arial,sans-serif" font-size="19">Rectangles = entities; diamonds = relationships; ovals = attributes. Double rectangle = weak entity; double diamond = identifying relationship; double oval = multivalued attribute;</text>
+<text x="44" y="1401.0200000000002" font-family="Arial,sans-serif" font-size="19">dashed oval = derived attribute. Solid underline = primary key, dashed underline = partial key. Min-max labels describe participation of the adjacent entity. Double connecting line =</text>
+<text x="44" y="1427.2400000000002" font-family="Arial,sans-serif" font-size="19">total participation. FK arrows point to referenced keys.</text>
+</svg>

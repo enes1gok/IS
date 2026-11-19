@@ -1,0 +1,980 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="5200" height="8720" viewBox="0 0 5200 8720">
+<rect width="100%" height="100%" fill="#E8EAED"/>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0" height="1123.75" viewBox="0 0 1600 1450" x="40" y="40">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">IS503: sentence-to-drawing walkthrough</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">Read the requirement sentence, inspect the Chen drawing, then read the rule beneath it. Steps 1-8 mirror the Figma teaching board; the remaining steps complete the</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">model. This is a study walkthrough, not a submission-ready PDF.</ns0:text>
+<ns0:text x="44" y="245.0" font-family="Arial,sans-serif" font-size="25" font-weight="bold">Follow the numbered pages</ns0:text>
+<ns0:text x="60" y="300.0" font-family="Arial,sans-serif" font-size="20">1. USER: attributes and derived age - page 2</ns0:text>
+<ns0:text x="60" y="344.0" font-family="Arial,sans-serif" font-size="20">2. Individual plan, theme, and organization membership - page 3</ns0:text>
+<ns0:text x="60" y="388.0" font-family="Arial,sans-serif" font-size="20">3. CONVERSATION and the STARTS relationship - page 4</ns0:text>
+<ns0:text x="60" y="432.0" font-family="Arial,sans-serif" font-size="20">4. MESSAGE: weak entity and identifying relationship - page 5</ns0:text>
+<ns0:text x="60" y="476.0" font-family="Arial,sans-serif" font-size="20">5. MODEL and its capabilities - page 6</ns0:text>
+<ns0:text x="60" y="520.0" font-family="Arial,sans-serif" font-size="20">6. Each Claude message records its generating model - page 7</ns0:text>
+<ns0:text x="60" y="564.0" font-family="Arial,sans-serif" font-size="20">7. MESSAGE identification and the local sequence number - page 8</ns0:text>
+<ns0:text x="60" y="608.0" font-family="Arial,sans-serif" font-size="20">8. ORGANIZATION: composite, multivalued, and derived attributes - page 9</ns0:text>
+<ns0:text x="60" y="652.0" font-family="Arial,sans-serif" font-size="20">9. MEMBERSHIP becomes an entity - page 10</ns0:text>
+<ns0:text x="60" y="696.0" font-family="Arial,sans-serif" font-size="20">10. Exactly one primary owner per organization - page 11</ns0:text>
+<ns0:text x="60" y="740.0" font-family="Arial,sans-serif" font-size="20">11. FEATURE and its default status - page 12</ns0:text>
+<ns0:text x="60" y="784.0" font-family="Arial,sans-serif" font-size="20">12. Recursive feature dependencies - page 13</ns0:text>
+<ns0:text x="60" y="828.0" font-family="Arial,sans-serif" font-size="20">13. Organization-specific feature configuration - page 14</ns0:text>
+<ns0:text x="60" y="872.0" font-family="Arial,sans-serif" font-size="20">14. Monthly limits belong to a membership and a model - page 15</ns0:text>
+<ns0:text x="60" y="916.0" font-family="Arial,sans-serif" font-size="20">15. Final combined relationship overview - page 16</ns0:text>
+<ns0:text x="60" y="960.0" font-family="Arial,sans-serif" font-size="20">16A. Relational mapping: users, conversations, and messages - page 17</ns0:text>
+<ns0:text x="60" y="1004.0" font-family="Arial,sans-serif" font-size="20">16B. Relational mapping: model capabilities and verified domains - page 18</ns0:text>
+<ns0:text x="60" y="1048.0" font-family="Arial,sans-serif" font-size="20">16C. Relational mapping: memberships and primary ownership - page 19</ns0:text>
+<ns0:text x="60" y="1092.0" font-family="Arial,sans-serif" font-size="20">16D. Relational mapping: settings, dependencies, and monthly limits - page 20</ns0:text>
+<ns0:text x="60" y="1136.0" font-family="Arial,sans-serif" font-size="20">17. Assumptions and integrity rules - page 21</ns0:text>
+<ns0:text x="44" y="1225.0" font-family="Arial,sans-serif" font-size="25" font-weight="bold">Important design progression</ns0:text>
+<ns0:text x="44" y="1275.0" font-family="Arial,sans-serif" font-size="20">Step 2 is intentionally intermediate: step 9 reifies membership. Step 4 defers the message partial key to step 7. The final model uses MEMBERSHIP, not both membership</ns0:text>
+<ns0:text x="44" y="1302.6" font-family="Arial,sans-serif" font-size="20">representations. The final overview omits attributes for legibility; their complete definitions are on the referenced steps.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="1340" y="40">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="610.0" y1="465.0" x2="610.0" y2="356.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="480.0" y1="473.1162790697674" x2="269.374576777509" y2="413.357438062456" stroke="#222222" stroke-width="2" />
+<ns0:line x1="480.0" y1="518.4651162790698" x2="297.54069201659024" y2="530.3461874965941" stroke="#222222" stroke-width="2" />
+<ns0:line x1="501.29213483146066" y1="555.0" x2="252.9105741563422" y2="657.8184134887699" stroke="#222222" stroke-width="2" />
+<ns0:line x1="740.0" y1="471.3170731707317" x2="932.5501153061525" y2="414.0216730064619" stroke="#222222" stroke-width="2" />
+<ns0:line x1="740.0" y1="518.8780487804878" x2="902.696866221437" y2="529.9890542785372" stroke="#222222" stroke-width="2" />
+<ns0:line x1="713.6516853932584" y1="555.0" x2="949.2845253563769" y2="657.2991353986222" stroke="#222222" stroke-width="2" />
+<ns0:line x1="610.0" y1="555.0" x2="610.0" y2="680.0" stroke="#222222" stroke-width="2" />
+<ns0:rect x="480" y="465" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="516.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">USER</ns0:text>
+<ns0:ellipse cx="610.0" cy="318.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="324.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222" text-decoration="underline">UserKey</ns0:text>
+<ns0:ellipse cx="180.0" cy="388.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="180.0" y="394.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">UserID</ns0:text>
+<ns0:ellipse cx="180.0" cy="538.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="180.0" y="544.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">FullName</ns0:text>
+<ns0:ellipse cx="180.0" cy="688.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="180.0" y="694.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">EmailAddress</ns0:text>
+<ns0:ellipse cx="1020.0" cy="388.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="394.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Password</ns0:text>
+<ns0:ellipse cx="1020.0" cy="538.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="544.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">BirthDate</ns0:text>
+<ns0:ellipse cx="1020.0" cy="688.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="693.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">RegistrationDate</ns0:text>
+<ns0:ellipse cx="610.0" cy="718.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" stroke-dasharray="8 5" />
+<ns0:text x="610.0" y="724.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Age</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">1. USER: attributes and derived age</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"During registration, users must provide their full name, email address, password, and birth date." The requirement also gives</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">a unique identifier and registration date; age is calculated from birth date.</ns0:text>
+<ns0:text x="42" y="844.0" font-family="Arial,sans-serif" font-size="19">Underline = primary key. UserKey is added to follow the checklist; UserID remains unique.</ns0:text>
+<ns0:text x="42" y="885.22" font-family="Arial,sans-serif" font-size="19">Dashed oval = derived attribute. Age is not stored. Registration requires age &gt;= 18.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="2640" y="40">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="340.0" y1="515.0" x2="490.0" y2="515.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="519.0" x2="900.0" y2="519.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="511.0" x2="900.0" y2="511.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="192.45762711864407" y1="470.0" x2="187.14654914941912" y2="375.99391994471847" stroke="#222222" stroke-width="2" />
+<ns0:line x1="192.54098360655738" y1="560.0" x2="187.07619191327248" y2="660.0056879871134" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1030.0" y1="470.0" x2="1030.0" y2="376.0" stroke="#222222" stroke-width="2" />
+<ns0:rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">USER</ns0:text>
+<ns0:rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ORGANIZATION</ns0:text>
+<ns0:polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">MEMBER_OF</ns0:text>
+<ns0:ellipse cx="185.0" cy="338.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="185.0" y="344.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">IndividualPlan</ns0:text>
+<ns0:ellipse cx="185.0" cy="698.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="185.0" y="704.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Theme</ns0:text>
+<ns0:ellipse cx="1030.0" cy="338.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="344.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">PlanType</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">2. Individual plan, theme, and organization membership</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"A user may be a member of at most one organization, or none at all, and an organization must have at least one member."</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">Individual plans are Free, Pro, or Max; organization plans are Team or Enterprise.</ns0:text>
+<ns0:text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</ns0:text>
+<ns0:text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</ns0:text>
+<ns0:text x="42" y="844.0" font-family="Arial,sans-serif" font-size="19">The individual plan and organization plan are separate attributes with separate value sets.</ns0:text>
+<ns0:text x="42" y="885.22" font-family="Arial,sans-serif" font-size="19">Theme = Light or Dark. Double line = total participation of ORGANIZATION.</ns0:text>
+<ns0:text x="42" y="926.44" font-family="Arial,sans-serif" font-size="19">This is an intermediate relationship. Step 9 replaces MEMBER_OF with a MEMBERSHIP entity.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="3940" y="40">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="210.0" y1="520.0" x2="305.0" y2="520.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="485.0" y1="524.0" x2="640.0" y2="524.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="485.0" y1="516.0" x2="640.0" y2="516.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="779.4554455445544" y1="475.0" x2="791.238889668318" y2="355.9872143499873" stroke="#222222" stroke-width="2" />
+<ns0:line x1="854.1666666666666" y1="475.0" x2="1002.8711148467603" y2="390.47326103447307" stroke="#222222" stroke-width="2" />
+<ns0:line x1="910.0" y1="511.94736842105266" x2="951.6040136157898" y2="509.4657255036196" stroke="#222222" stroke-width="2" />
+<ns0:line x1="867.9347826086956" y1="565.0" x2="996.1140298133056" y2="627.0657407517059" stroke="#222222" stroke-width="2" />
+<ns0:line x1="775.9072580645161" y1="565.0" x2="779.2338865812321" y2="730.0007744291162" stroke="#222222" stroke-width="2" />
+<ns0:line x1="721.4717741935484" y1="565.0" x2="522.3001780711065" y2="732.4391723334427" stroke="#222222" stroke-width="2" />
+<ns0:line x1="707.6142131979695" y1="475.0" x2="531.4157039592687" y2="357.3352328134778" stroke="#222222" stroke-width="2" />
+<ns0:rect x="30" y="475" width="180" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="120.0" y="526.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">USER</ns0:text>
+<ns0:polygon points="395.0,440 485,520.0 395.0,600 305,520.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="395.0" y="526.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">STARTS</ns0:text>
+<ns0:rect x="640" y="475" width="270" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="775.0" y="526.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CONVERSATION</ns0:text>
+<ns0:ellipse cx="795.0" cy="318.0" rx="145.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="795.0" y="323.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222" text-decoration="underline">ConversationKey</ns0:text>
+<ns0:ellipse cx="1060.0" cy="358.0" rx="110.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1060.0" y="363.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">ConversationID</ns0:text>
+<ns0:ellipse cx="1060.0" cy="503.0" rx="110.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1060.0" y="509.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Title</ns0:text>
+<ns0:ellipse cx="1060.0" cy="658.0" rx="110.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1060.0" y="663.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">CreationDate</ns0:text>
+<ns0:ellipse cx="780.0" cy="768.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="780.0" y="773.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">LastUpdatedDate</ns0:text>
+<ns0:ellipse cx="480.0" cy="768.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="480.0" y="773.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">LanguageCode</ns0:text>
+<ns0:ellipse cx="480.0" cy="323.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="480.0" y="329.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">IsStarred</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">3. CONVERSATION and the STARTS relationship</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"Each conversation is started by exactly one user, and a user may have several conversations or none at all." A conversation</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">has a unique ID, title, creation date, last updated date, and language code.</ns0:text>
+<ns0:text x="223.5" y="501.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="528.5" y="501.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="42" y="864.0" font-family="Arial,sans-serif" font-size="19">ConversationID is unique. ConversationKey is the new primary key required by the checklist.</ns0:text>
+<ns0:text x="42" y="905.22" font-family="Arial,sans-serif" font-size="19">Renaming changes Title; starring needs IsStarred; deleting removes the conversation.</ns0:text>
+<ns0:text x="42" y="946.44" font-family="Arial,sans-serif" font-size="19">Assume only saved chats persist. Chat history is a listing; incognito chats are transient.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="40" y="1480">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="340.0" y1="519.0" x2="490.0" y2="519.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="340.0" y1="511.0" x2="490.0" y2="511.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="519.0" x2="900.0" y2="519.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="511.0" x2="900.0" y2="511.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1027.5935828877004" y1="470.0" x2="1022.0317942617618" y2="365.99455269494456" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1027.7832512315272" y1="560.0" x2="1021.8716934676346" y2="680.0046226070185" stroke="#222222" stroke-width="2" />
+<ns0:line x1="956.8472906403941" y1="560.0" x2="754.923322102113" y2="684.2138351917305" stroke="#222222" stroke-width="2" />
+<ns0:rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CONVERSATION</ns0:text>
+<ns0:rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:rect x="910" y="480" width="240" height="70" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MESSAGE</ns0:text>
+<ns0:polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:polygon points="610.0,445 720,515.0 610.0,585 500,515.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">CONTAINS</ns0:text>
+<ns0:ellipse cx="1020.0" cy="328.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="334.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Content</ns0:text>
+<ns0:ellipse cx="1020.0" cy="718.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="724.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Sender</ns0:text>
+<ns0:ellipse cx="700.0" cy="718.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="700.0" y="724.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">SentAt</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">4. MESSAGE: weak entity and identifying relationship</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"For each message, the system records its content, its sender (User or Claude), and the date and time it was sent."</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">"Messages cannot exist without the conversation they belong to ..."</ns0:text>
+<ns0:text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</ns0:text>
+<ns0:text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="42" y="844.0" font-family="Arial,sans-serif" font-size="19">Double rectangle = weak entity; double diamond = identifying relationship.</ns0:text>
+<ns0:text x="42" y="885.22" font-family="Arial,sans-serif" font-size="19">Assumption: saved conversations are nonempty. Deleting a conversation deletes its messages.</ns0:text>
+<ns0:text x="42" y="926.44" font-family="Arial,sans-serif" font-size="19">Copy, edit, and retry are operations. Step 7 completes the partial key.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="1340" y="1480">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="610.0" y1="470.0" x2="610.0" y2="356.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="480.0" y1="476.6046511627907" x2="267.7552018796748" y2="413.91839683422955" stroke="#222222" stroke-width="2" />
+<ns0:line x1="480.0" y1="521.953488372093" x2="298.3239321657546" y2="531.6710454888084" stroke="#222222" stroke-width="2" />
+<ns0:line x1="498.15028901734104" y1="560.0" x2="254.21879937329763" y2="658.1398783916733" stroke="#222222" stroke-width="2" />
+<ns0:line x1="740.0" y1="474.7317073170732" x2="934.2163269977897" y2="414.5720157836115" stroke="#222222" stroke-width="2" />
+<ns0:line x1="740.0" y1="522.2926829268292" x2="901.8397416001379" y2="531.37149769952" stroke="#222222" stroke-width="2" />
+<ns0:line x1="716.6473988439307" y1="560.0" x2="947.9704148868113" y2="657.6070287205326" stroke="#222222" stroke-width="2" />
+<ns0:rect x="480" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MODEL</ns0:text>
+<ns0:ellipse cx="610.0" cy="318.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="324.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222" text-decoration="underline">ModelKey</ns0:text>
+<ns0:ellipse cx="180.0" cy="388.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="180.0" y="394.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ModelID</ns0:text>
+<ns0:ellipse cx="180.0" cy="538.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="180.0" y="544.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Name</ns0:text>
+<ns0:ellipse cx="180.0" cy="688.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="180.0" y="694.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ReleaseDate</ns0:text>
+<ns0:ellipse cx="1020.0" cy="388.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="393.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#222">ContextWindowSize</ns0:text>
+<ns0:ellipse cx="1020.0" cy="538.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="544.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Family</ns0:text>
+<ns0:ellipse cx="1020.0" cy="688.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:ellipse cx="1020.0" cy="688.0" rx="110.0" ry="28.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="694.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Capabilities</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">5. MODEL and its capabilities</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"Each model has a unique ID, a name that is unique on the platform ... a release date, a context window size, and one or</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">more capabilities." "Each model belongs to exactly one model family ..."</ns0:text>
+<ns0:text x="42" y="844.0" font-family="Arial,sans-serif" font-size="19">ModelID and Name are unique. ModelKey is the added primary key.</ns0:text>
+<ns0:text x="42" y="885.22" font-family="Arial,sans-serif" font-size="19">Double oval = multivalued attribute. Each model has at least one capability.</ns0:text>
+<ns0:text x="42" y="926.44" font-family="Arial,sans-serif" font-size="19">Family is a mandatory single value, not another entity: no family-specific data is required.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="2640" y="1480">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="340.0" y1="515.0" x2="490.0" y2="515.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="515.0" x2="900.0" y2="515.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1027.7272727272727" y1="560.0" x2="1021.918946516441" y2="675.0048589744674" stroke="#222222" stroke-width="2" />
+<ns0:rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MODEL</ns0:text>
+<ns0:rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:rect x="910" y="480" width="240" height="70" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MESSAGE</ns0:text>
+<ns0:polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">GENERATES</ns0:text>
+<ns0:ellipse cx="1020.0" cy="713.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="719.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Sender</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">6. Each Claude message records its generating model</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"Users can switch between models even within the same conversation." "Each message sent by Claude records exactly one</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">model that generated it, whereas messages sent by users are not associated with any model."</ns0:text>
+<ns0:text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</ns0:text>
+<ns0:text x="42" y="844.0" font-family="Arial,sans-serif" font-size="19">Sender = Claude: exactly one generating MODEL. Sender = User: no generating MODEL.</ns0:text>
+<ns0:text x="42" y="885.22" font-family="Arial,sans-serif" font-size="19">The (0,1) bound is for MESSAGE overall; the conditional rule tightens it for Claude messages.</ns0:text>
+<ns0:text x="42" y="926.44" font-family="Arial,sans-serif" font-size="19">A model can generate zero or many messages. Do not put one selected model on CONVERSATION.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="3940" y="1480">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="340.0" y1="519.0" x2="490.0" y2="519.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="340.0" y1="511.0" x2="490.0" y2="511.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="519.0" x2="900.0" y2="519.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="511.0" x2="900.0" y2="511.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="197.28426395939087" y1="470.0" x2="203.07124905438243" y2="355.99639362866577" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1026.5736040609138" y1="470.0" x2="1017.8927832823412" y2="355.99188710808005" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1027.7272727272727" y1="560.0" x2="1021.918946516441" y2="675.0048589744674" stroke="#222222" stroke-width="2" />
+<ns0:rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CONVERSATION</ns0:text>
+<ns0:rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:rect x="910" y="480" width="240" height="70" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MESSAGE</ns0:text>
+<ns0:polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:polygon points="610.0,445 720,515.0 610.0,585 500,515.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">CONTAINS</ns0:text>
+<ns0:ellipse cx="205.0" cy="318.0" rx="140.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="205.0" y="323.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222" text-decoration="underline">ConversationKey</ns0:text>
+<ns0:ellipse cx="1015.0" cy="318.0" rx="140.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1015.0" y="323.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">MessageLocalKey</ns0:text>
+<ns0:line x1="945.5550000000001" y1="327.78" x2="1084.445" y2="327.78" stroke="#222" stroke-dasharray="4 3" />
+<ns0:ellipse cx="1020.0" cy="713.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="719.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">SequenceNo</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">7. MESSAGE identification and the local sequence number</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"Messages are distinguished by a local sequence number that starts from 1 in each conversation." The checklist additionally</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">asks for newly introduced primary or partial key attributes.</ns0:text>
+<ns0:text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</ns0:text>
+<ns0:text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="42" y="819.0" font-family="Arial,sans-serif" font-size="19">Dashed underline = partial key. MessageLocalKey is unique only within its conversation.</ns0:text>
+<ns0:text x="42" y="860.22" font-family="Arial,sans-serif" font-size="19">MESSAGE primary key = (ConversationKey, MessageLocalKey).</ns0:text>
+<ns0:text x="42" y="901.44" font-family="Arial,sans-serif" font-size="19">Also UNIQUE(ConversationKey, SequenceNo), SequenceNo &gt;= 1; numbering initially starts at 1.</ns0:text>
+<ns0:text x="42" y="942.6600000000001" font-family="Arial,sans-serif" font-size="19">The extra local key follows the checklist literally. Otherwise SequenceNo could be the partial key.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1219.3333333333335" viewBox="0 0 1200 1180" x="40" y="2920">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="610.0" y1="490.0" x2="610.0" y2="351.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="507.20812182741116" y1="490.0" x2="230.33092755361324" y2="368.7893171734707" stroke="#222222" stroke-width="2" />
+<ns0:line x1="470.0" y1="517.2666666666667" x2="271.4172029062311" y2="492.11284570145597" stroke="#222222" stroke-width="2" />
+<ns0:line x1="470.0" y1="560.8222222222222" x2="263.6930341776217" y2="598.8743959183498" stroke="#222222" stroke-width="2" />
+<ns0:line x1="519.1928251121076" y1="580.0" x2="224.6156576327398" y2="725.97935188422" stroke="#222222" stroke-width="2" />
+<ns0:line x1="705.9390862944163" y1="490.0" x2="962.8545869339896" y2="369.49439612858106" stroke="#222222" stroke-width="2" />
+<ns0:line x1="750.0" y1="516.0" x2="919.7025963978331" y2="492.9689333460084" stroke="#222222" stroke-width="2" />
+<ns0:line x1="750.0" y1="562.6666666666666" x2="928.1972248468264" y2="597.8818325292538" stroke="#222222" stroke-width="2" />
+<ns0:line x1="694.7533632286995" y1="580.0" x2="968.53258424868" y2="725.3637292558467" stroke="#222222" stroke-width="2" />
+<ns0:line x1="610.0" y1="580.0" x2="610.0" y2="740.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="533.5104801434255" y1="807.2798592139145" x2="217.8010297457974" y2="928.1320789360174" stroke="#222222" stroke-width="2" />
+<ns0:line x1="576.2013332342549" y1="814.4615920260766" x2="477.04872569613366" y2="921.4262231884134" stroke="#222222" stroke-width="2" />
+<ns0:line x1="638.0233484078569" y1="814.9493038266559" x2="718.4350785715807" y2="920.9736591536398" stroke="#222222" stroke-width="2" />
+<ns0:line x1="683.4419634940607" y1="808.0521137975696" x2="975.1250207935075" y2="927.4074797729755" stroke="#222222" stroke-width="2" />
+<ns0:rect x="470" y="490" width="280" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="541.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ORGANIZATION</ns0:text>
+<ns0:ellipse cx="610.0" cy="313.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="319.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222" text-decoration="underline">OrgKey</ns0:text>
+<ns0:ellipse cx="160.0" cy="338.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="160.0" y="343.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">OrganizationID</ns0:text>
+<ns0:ellipse cx="160.0" cy="478.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="160.0" y="484.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Name</ns0:text>
+<ns0:ellipse cx="160.0" cy="618.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="160.0" y="624.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">PlanType</ns0:text>
+<ns0:ellipse cx="160.0" cy="758.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="160.0" y="763.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">PurchasedSeats</ns0:text>
+<ns0:ellipse cx="1030.0" cy="338.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="344.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CreationDate</ns0:text>
+<ns0:ellipse cx="1030.0" cy="478.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="484.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">TimeZone</ns0:text>
+<ns0:ellipse cx="1030.0" cy="618.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:ellipse cx="1030.0" cy="618.0" rx="110.0" ry="28.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="623.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">VerifiedDomains</ns0:text>
+<ns0:ellipse cx="1030.0" cy="758.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" stroke-dasharray="8 5" />
+<ns0:text x="1030.0" y="764.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MemberCount</ns0:text>
+<ns0:ellipse cx="610.0" cy="778.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="783.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">BillingAddress</ns0:text>
+<ns0:ellipse cx="145.0" cy="956.0" rx="115.0" ry="36.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="145.0" y="962.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Street</ns0:text>
+<ns0:ellipse cx="445.0" cy="956.0" rx="115.0" ry="36.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="445.0" y="962.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">City</ns0:text>
+<ns0:ellipse cx="745.0" cy="956.0" rx="115.0" ry="36.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="745.0" y="962.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">PostalCode</ns0:text>
+<ns0:ellipse cx="1045.0" cy="956.0" rx="115.0" ry="36.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1045.0" y="962.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Country</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">8. ORGANIZATION: composite, multivalued, and derived attributes</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"Each organization has a unique ID, a name, a plan type ... the number of purchased seats, a billing address (street, city,</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">postal code, and country), and a creation date." It also stores its time zone.</ns0:text>
+<ns0:text x="42" y="1039.0" font-family="Arial,sans-serif" font-size="19">OrganizationID is unique. OrgKey is the added primary key. VerifiedDomains may be empty.</ns0:text>
+<ns0:text x="42" y="1080.22" font-family="Arial,sans-serif" font-size="19">Team organizations: 2 &lt;= PurchasedSeats &lt;= 150. All plans: 1 &lt;= MemberCount &lt;= PurchasedSeats.</ns0:text>
+<ns0:text x="42" y="1121.44" font-family="Arial,sans-serif" font-size="19">MemberCount is derived by counting memberships; BillingAddress is flattened into four columns.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1157.3333333333335" viewBox="0 0 1200 1120" x="1340" y="2920">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="265.0" y1="485.0" x2="345.0" y2="485.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="525.0" y1="489.0" x2="630.0" y2="489.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="525.0" y1="481.0" x2="630.0" y2="481.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="766.2032085561498" y1="440.0" x2="768.9839839759644" y2="335.9989992989328" stroke="#222222" stroke-width="2" />
+<ns0:line x1="853.0102040816327" y1="440.0" x2="990.4897314430566" y2="369.70611992302844" stroke="#222222" stroke-width="2" />
+<ns0:line x1="900.0" y1="495.8" x2="943.028467657374" y2="499.24227741258994" stroke="#222222" stroke-width="2" />
+<ns0:line x1="832.0336787564767" y1="530.0" x2="1001.9340661702007" y2="644.0548687681695" stroke="#222222" stroke-width="2" />
+<ns0:line x1="761.0" y1="530.0" x2="761.0" y2="690.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="769.0" y1="530.0" x2="769.0" y2="690.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="761.0" y1="850.0" x2="761.0" y2="955.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="769.0" y1="850.0" x2="769.0" y2="955.0" stroke="#222222" stroke-width="2" />
+<ns0:rect x="35" y="440" width="230" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="150.0" y="491.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">USER</ns0:text>
+<ns0:polygon points="435.0,405 525,485.0 435.0,565 345,485.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="435.0" y="491.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">HOLDS</ns0:text>
+<ns0:rect x="630" y="440" width="270" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="765.0" y="491.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MEMBERSHIP</ns0:text>
+<ns0:ellipse cx="770.0" cy="298.0" rx="140.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="770.0" y="303.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222" text-decoration="underline">MembershipKey</ns0:text>
+<ns0:ellipse cx="1052.5" cy="338.0" rx="112.5" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1052.5" y="344.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Role</ns0:text>
+<ns0:ellipse cx="1052.5" cy="508.0" rx="112.5" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1052.5" y="514.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">SeatType</ns0:text>
+<ns0:ellipse cx="1052.5" cy="678.0" rx="112.5" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1052.5" y="684.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">JoinDate</ns0:text>
+<ns0:polygon points="765.0,690 885,770.0 765.0,850 645,770.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="765.0" y="775.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#222">HAS_MEMBER</ns0:text>
+<ns0:rect x="625" y="955" width="280" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="765.0" y="1006.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ORGANIZATION</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">9. MEMBERSHIP becomes an entity</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"For each membership, the system records the member's role (Owner, Admin, or Member), seat type (Standard or Premium),</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">and join date." Later requirements also place monthly model limits on memberships.</ns0:text>
+<ns0:text x="270" y="474.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</ns0:text>
+<ns0:text x="535" y="474.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="785" y="619.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="785" y="899.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</ns0:text>
+<ns0:text x="40" y="739.0" font-family="Arial,sans-serif" font-size="19">Each MEMBERSHIP belongs to one USER and one</ns0:text>
+<ns0:text x="40" y="765.22" font-family="Arial,sans-serif" font-size="19">ORGANIZATION. USER has at most one current</ns0:text>
+<ns0:text x="40" y="791.44" font-family="Arial,sans-serif" font-size="19">membership.</ns0:text>
+<ns0:text x="40" y="854.0" font-family="Arial,sans-serif" font-size="19">This replaces step 2's MEMBER_OF diamond. Do not</ns0:text>
+<ns0:text x="40" y="880.22" font-family="Arial,sans-serif" font-size="19">keep both representations in the final model.</ns0:text>
+<ns0:text x="40" y="959.0" font-family="Arial,sans-serif" font-size="19">Reification lets limits and primary ownership refer to an</ns0:text>
+<ns0:text x="40" y="985.22" font-family="Arial,sans-serif" font-size="19">entity rather than to a relationship diamond.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="2640" y="2920">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="340.0" y1="519.0" x2="490.0" y2="519.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="340.0" y1="511.0" x2="490.0" y2="511.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="515.0" x2="900.0" y2="515.0" stroke="#222222" stroke-width="2" />
+<ns0:rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ORGANIZATION</ns0:text>
+<ns0:rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MEMBERSHIP</ns0:text>
+<ns0:polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">PRIMARY_OWNER</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">10. Exactly one primary owner per organization</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"An organization may have several owners and admins, but it has exactly one primary owner, who must also be a member of</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">that organization." "A user can be the primary owner of at most one organization."</ns0:text>
+<ns0:text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</ns0:text>
+<ns0:text x="42" y="779.0" font-family="Arial,sans-serif" font-size="19">PRIMARY_OWNER selects a MEMBERSHIP. Constraint: it must belong to the same organization.</ns0:text>
+<ns0:text x="42" y="820.22" font-family="Arial,sans-serif" font-size="19">Assumption: the selected membership has Role = Owner. Several other memberships may be owners.</ns0:text>
+<ns0:text x="42" y="861.44" font-family="Arial,sans-serif" font-size="19">Exactly one membership is selected as primary; at most one organization selects any membership.</ns0:text>
+<ns0:text x="42" y="902.6600000000001" font-family="Arial,sans-serif" font-size="19">Invites, analytics, and export are operations; no invitation or analytics persistence is specified.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="3940" y="2920">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="610.0" y1="465.0" x2="610.0" y2="351.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="480.0" y1="473.1162790697674" x2="269.374576777509" y2="413.357438062456" stroke="#222222" stroke-width="2" />
+<ns0:line x1="480.0" y1="519.9767441860465" x2="296.62399326890875" y2="534.0497865630838" stroke="#222222" stroke-width="2" />
+<ns0:line x1="507.0744680851064" y1="555.0" x2="250.39092194134628" y2="667.2244341279695" stroke="#222222" stroke-width="2" />
+<ns0:line x1="740.0" y1="471.3170731707317" x2="932.5501153061525" y2="414.0216730064619" stroke="#222222" stroke-width="2" />
+<ns0:line x1="740.0" y1="520.4634146341464" x2="903.6979636578518" y2="533.6391043919734" stroke="#222222" stroke-width="2" />
+<ns0:rect x="480" y="465" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="516.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">FEATURE</ns0:text>
+<ns0:ellipse cx="610.0" cy="313.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="319.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222" text-decoration="underline">FeatureKey</ns0:text>
+<ns0:ellipse cx="180.0" cy="388.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="180.0" y="394.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">FeatureID</ns0:text>
+<ns0:ellipse cx="180.0" cy="543.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="180.0" y="549.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Name</ns0:text>
+<ns0:ellipse cx="180.0" cy="698.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="180.0" y="704.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Description</ns0:text>
+<ns0:ellipse cx="1020.0" cy="388.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="394.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">DefaultStatus</ns0:text>
+<ns0:ellipse cx="1020.0" cy="543.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1020.0" y="549.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MinPlan</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">11. FEATURE and its default status</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"Each feature has a unique ID, a name, a description, a default status (on or off), and the minimum plan required to use it</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">(Team or Enterprise)."</ns0:text>
+<ns0:text x="42" y="844.0" font-family="Arial,sans-serif" font-size="19">FeatureKey is the added primary key. FeatureID is unique.</ns0:text>
+<ns0:text x="42" y="885.22" font-family="Arial,sans-serif" font-size="19">DefaultStatus = On or Off. MinPlan = Team or Enterprise.</ns0:text>
+<ns0:text x="42" y="926.44" font-family="Arial,sans-serif" font-size="19">Web search, Skills, connectors, and sharing are FEATURE records, not separate organization columns.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="40" y="4360">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="280" y1="425" x2="280" y2="310" stroke="#222222" stroke-width="2" />
+<ns0:line x1="280" y1="310" x2="945" y2="310" stroke="#222222" stroke-width="2" />
+<ns0:line x1="945" y1="310" x2="945" y2="400" stroke="#222222" stroke-width="2" />
+<ns0:line x1="945" y1="560" x2="945" y2="710" stroke="#222222" stroke-width="2" />
+<ns0:line x1="945" y1="710" x2="280" y2="710" stroke="#222222" stroke-width="2" />
+<ns0:line x1="280" y1="710" x2="280" y2="515" stroke="#222222" stroke-width="2" />
+<ns0:rect x="140" y="425" width="280" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="280.0" y="476.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">FEATURE</ns0:text>
+<ns0:polygon points="945.0,400 1075,480.0 945.0,560 815,480.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="945.0" y="486.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#222">REQUIRES</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">12. Recursive feature dependencies</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"A feature may require several other features or none, and a feature may be required by several features or none."</ns0:text>
+<ns0:text x="420" y="286.0" font-family="Arial,sans-serif" font-size="21" font-weight="bold">Requiring feature (0,N)</ns0:text>
+<ns0:text x="420" y="756.0" font-family="Arial,sans-serif" font-size="21" font-weight="bold">Required feature (0,N)</ns0:text>
+<ns0:text x="42" y="839.0" font-family="Arial,sans-serif" font-size="19">FEATURE participates twice, with explicit role names. Dependency direction matters.</ns0:text>
+<ns0:text x="42" y="880.22" font-family="Arial,sans-serif" font-size="19">Example ordered pair: (Skills, Code execution and file creation).</ns0:text>
+<ns0:text x="42" y="921.44" font-family="Arial,sans-serif" font-size="19">Enabling a dependent feature requires its prerequisites to be enabled.</ns0:text>
+<ns0:text x="42" y="962.6600000000001" font-family="Arial,sans-serif" font-size="19">Turning a prerequisite off shows a UI warning. No warning-message storage or auto-disable is specified.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="1340" y="4360">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="340.0" y1="515.0" x2="490.0" y2="515.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="515.0" x2="900.0" y2="515.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="610.0" y1="435.0" x2="610.0" y2="351.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="610.0" y1="595.0" x2="610.0" y2="680.0" stroke="#222222" stroke-width="2" />
+<ns0:rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ORGANIZATION</ns0:text>
+<ns0:rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">FEATURE</ns0:text>
+<ns0:polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">CONFIGURES</ns0:text>
+<ns0:ellipse cx="610.0" cy="313.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="319.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">Enabled</ns0:text>
+<ns0:ellipse cx="610.0" cy="718.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="724.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">LastChanged</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">13. Organization-specific feature configuration</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"For each organization, the system records whether a feature is enabled and the date of the last change." "An organization</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">may configure many features or none, and a feature may be configured by many organizations ..."</ns0:text>
+<ns0:text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="42" y="829.0" font-family="Arial,sans-serif" font-size="19">Enabled and LastChanged describe the organization-feature pair, so they attach to the diamond.</ns0:text>
+<ns0:text x="42" y="870.22" font-family="Arial,sans-serif" font-size="19">At most one configuration per (OrgKey, FeatureKey). No row means use FEATURE.DefaultStatus.</ns0:text>
+<ns0:text x="42" y="911.44" font-family="Arial,sans-serif" font-size="19">Changing one organization's configuration does not change the feature's global default.</ns0:text>
+<ns0:text x="42" y="952.6600000000001" font-family="Arial,sans-serif" font-size="19">Only owners/admins may change settings; plan eligibility and dependency checks are additional rules.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="1074.6666666666667" viewBox="0 0 1200 1040" x="2640" y="4360">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="340.0" y1="515.0" x2="490.0" y2="515.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="730.0" y1="515.0" x2="900.0" y2="515.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="610.0" y1="435.0" x2="610.0" y2="351.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="610.0" y1="595.0" x2="610.0" y2="680.0" stroke="#222222" stroke-width="2" />
+<ns0:rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MEMBERSHIP</ns0:text>
+<ns0:rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MODEL</ns0:text>
+<ns0:polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">LIMIT_ON</ns0:text>
+<ns0:ellipse cx="610.0" cy="313.0" rx="160.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="318.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">MonthlyMessageLimit</ns0:text>
+<ns0:ellipse cx="610.0" cy="718.0" rx="120.0" ry="38.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="610.0" y="724.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">SetDate</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">14. Monthly limits belong to a membership and a model</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">"Owners and admins can also set a monthly message limit for each member of their organization on a specific model." "Only</ns0:text>
+<ns0:text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">one limit can be defined for the same member on the same model."</ns0:text>
+<ns0:text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="42" y="829.0" font-family="Arial,sans-serif" font-size="19">Relationship key: (MembershipKey, ModelKey). This permits one limit per member-model pair.</ns0:text>
+<ns0:text x="42" y="870.22" font-family="Arial,sans-serif" font-size="19">SetDate records when the limit was set. Do not add an AdminID: the requirement excludes it.</ns0:text>
+<ns0:text x="42" y="911.44" font-family="Arial,sans-serif" font-size="19">Assumption: absence of a row means no explicit member-model override; plan defaults are unspecified.</ns0:text>
+<ns0:text x="42" y="952.6600000000001" font-family="Arial,sans-serif" font-size="19">Assume MonthlyMessageLimit is a nonnegative integer. Role authorization is enforced separately.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="950.6666666666667" viewBox="0 0 2400 1840" x="3940" y="4360">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="980.0" y1="375.0" x2="1095.0" y2="375.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1295.0" y1="379.0" x2="1370.0" y2="379.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1295.0" y1="371.0" x2="1370.0" y2="371.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1670.0" y1="379.0" x2="1745.0" y2="379.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1670.0" y1="371.0" x2="1745.0" y2="371.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1941.3101262942093" y1="375.94455078667767" x2="2020.126920187339" y2="373.44243034562595" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1941.0562859195313" y1="367.9485789843147" x2="2019.873079812661" y2="365.44645854326296" stroke="#222222" stroke-width="2" />
+<ns0:line x1="850.0" y1="420.0" x2="850.0" y2="620.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="846.0" y1="780.0" x2="846.0" y2="1000.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="854.0" y1="780.0" x2="854.0" y2="1000.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="360.0" y1="1049.0" x2="430.0" y2="1049.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="360.0" y1="1041.0" x2="430.0" y2="1041.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="650.0" y1="1049.0" x2="710.0" y2="1049.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="650.0" y1="1041.0" x2="710.0" y2="1041.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="264.842978959657" y1="1003.0304347618468" x2="484.33214757792393" y2="813.9320741061091" stroke="#222222" stroke-width="2" />
+<ns0:line x1="259.6213067546288" y1="996.9695652381532" x2="479.11047537289573" y2="807.8712045824155" stroke="#222222" stroke-width="2" />
+<ns0:line x1="587.3255813953489" y1="811.5116279069767" x2="799.375" y2="1000.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="2160.0" y1="410.0" x2="2160.0" y2="620.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="2160.0" y1="780.0" x2="2160.0" y2="1000.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="990.0" y1="1045.0" x2="1370.0" y2="1045.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="1630.0" y1="1045.0" x2="2020.0" y2="1045.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="210.0" y1="1090.0" x2="210.0" y2="1260.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="210.0" y1="1420.0" x2="210.0" y2="1570.0" stroke="#222222" stroke-width="2" />
+<ns0:line x1="210" y1="1570" x2="210" y2="1500" stroke="#222222" stroke-width="2" />
+<ns0:line x1="210" y1="1500" x2="840" y2="1500" stroke="#222222" stroke-width="2" />
+<ns0:line x1="840" y1="1500" x2="840" y2="1535" stroke="#222222" stroke-width="2" />
+<ns0:line x1="840" y1="1695" x2="840" y2="1730" stroke="#222222" stroke-width="2" />
+<ns0:line x1="840" y1="1730" x2="210" y2="1730" stroke="#222222" stroke-width="2" />
+<ns0:line x1="210" y1="1730" x2="210" y2="1660" stroke="#222222" stroke-width="2" />
+<ns0:rect x="720" y="330" width="260" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="850.0" y="381.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">USER</ns0:text>
+<ns0:rect x="1370" y="330" width="300" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1520.0" y="381.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CONVERSATION</ns0:text>
+<ns0:rect x="2020" y="320" width="280" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:rect x="2030" y="330" width="260" height="70" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="2160.0" y="371.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MESSAGE</ns0:text>
+<ns0:polygon points="1195.0,295 1295,375.0 1195.0,455 1095,375.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1195.0" y="381.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">STARTS</ns0:text>
+<ns0:polygon points="1845.0,295 1945,375.0 1845.0,455 1745,375.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:polygon points="1845.0,305 1935,375.0 1845.0,445 1755,375.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1845.0" y="380.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#222">CONTAINS</ns0:text>
+<ns0:rect x="710" y="1000" width="280" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="850.0" y="1051.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MEMBERSHIP</ns0:text>
+<ns0:rect x="60" y="1000" width="300" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="210.0" y="1051.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ORGANIZATION</ns0:text>
+<ns0:rect x="2020" y="1000" width="280" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="2160.0" y="1051.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MODEL</ns0:text>
+<ns0:polygon points="850.0,620 950,700.0 850.0,780 750,700.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="850.0" y="706.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">HOLDS</ns0:text>
+<ns0:polygon points="540.0,965 650,1045.0 540.0,1125 430,1045.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="540.0" y="1050.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#222">HAS_MEMBER</ns0:text>
+<ns0:polygon points="535.0,685 660,765.0 535.0,845 410,765.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="535.0" y="769.76" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#222">PRIMARY_OWNER</ns0:text>
+<ns0:polygon points="2160.0,620 2270,700.0 2160.0,780 2050,700.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="2160.0" y="705.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#222">GENERATES</ns0:text>
+<ns0:polygon points="1500.0,965 1630,1045.0 1500.0,1125 1370,1045.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="1500.0" y="1051.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#222">LIMIT_ON</ns0:text>
+<ns0:rect x="60" y="1570" width="300" height="90" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="210.0" y="1621.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">FEATURE</ns0:text>
+<ns0:polygon points="210.0,1260 330,1340.0 210.0,1420 90,1340.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="210.0" y="1345.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#222">CONFIGURES</ns0:text>
+<ns0:polygon points="840.0,1535 970,1615.0 840.0,1695 710,1615.0" fill="white" stroke="#222" stroke-width="2" />
+<ns0:text x="840.0" y="1621.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#222">REQUIRES</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">15. Final combined relationship overview</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">This is one model: repeated entity names in earlier steps refer to these same entities. Attribute details are on steps 1, 3, 5, 7-9, 11, 13, and 14. The intermediate MEMBER_OF diamond is replaced by MEMBERSHIP.</ns0:text>
+<ns0:text x="995" y="354.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="1290" y="354.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="1680" y="354.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</ns0:text>
+<ns0:text x="1940" y="354.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="870" y="529.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</ns0:text>
+<ns0:text x="870" y="869.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="365" y="1019.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</ns0:text>
+<ns0:text x="640" y="1019.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="225" y="894.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</ns0:text>
+<ns0:text x="625" y="894.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</ns0:text>
+<ns0:text x="2175" y="529.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</ns0:text>
+<ns0:text x="2175" y="869.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="1130" y="1019.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="1790" y="1019.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="225" y="1174.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="225" y="1489.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</ns0:text>
+<ns0:text x="400" y="1474.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">Requiring (0,N)</ns0:text>
+<ns0:text x="400" y="1769.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">Required (0,N)</ns0:text>
+<ns0:text x="1150" y="1336.0" font-family="Arial,sans-serif" font-size="26" font-weight="bold">Additional constraints</ns0:text>
+<ns0:text x="1150" y="1391.0" font-family="Arial,sans-serif" font-size="21">MESSAGE: Sender=Claude iff exactly one generating model.</ns0:text>
+<ns0:text x="1150" y="1448.0" font-family="Arial,sans-serif" font-size="21">PRIMARY_OWNER: selected membership belongs to the same organization.</ns0:text>
+<ns0:text x="1150" y="1505.0" font-family="Arial,sans-serif" font-size="21">MEMBERSHIP: UserKey is unique; one current organization per user.</ns0:text>
+<ns0:text x="1150" y="1562.0" font-family="Arial,sans-serif" font-size="21">CONTAINS: saved conversations are assumed nonempty.</ns0:text>
+<ns0:text x="1150" y="1619.0" font-family="Arial,sans-serif" font-size="21">CONFIGURES: Enabled and LastChanged are relationship attributes.</ns0:text>
+<ns0:text x="1150" y="1676.0" font-family="Arial,sans-serif" font-size="21">LIMIT_ON: MonthlyMessageLimit and SetDate are relationship attributes.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0" height="721.4545454545454" viewBox="0 0 2200 1280" x="40" y="5800">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="1330" y1="373.0" x2="1400" y2="373.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1400" y1="373.0" x2="1400" y2="297.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1400" y1="297.0" x2="1500" y2="297.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="620" y1="297.0" x2="700" y2="297.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="700" y1="297.0" x2="700" y2="297.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="700" y1="297.0" x2="800" y2="297.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="620" y1="525.0" x2="710" y2="525.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="710" y1="525.0" x2="710" y2="897.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="710" y1="897.0" x2="800" y2="897.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:rect x="1500" y="240" width="560" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="1512" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">USER</ns0:text>
+<ns0:rect x="1500" y="278" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">UserKey</ns0:text>
+<ns0:text x="2048" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="1500" y="316" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="342" font-family="Arial,sans-serif" font-size="18">UserID</ns0:text>
+<ns0:text x="2048" y="342" text-anchor="end" font-family="Arial,sans-serif" font-size="15">UQ</ns0:text>
+<ns0:rect x="1500" y="354" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="380" font-family="Arial,sans-serif" font-size="18">FullName</ns0:text>
+<ns0:text x="2048" y="380" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="392" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="418" font-family="Arial,sans-serif" font-size="18">EmailAddress</ns0:text>
+<ns0:text x="2048" y="418" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="430" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="456" font-family="Arial,sans-serif" font-size="18">Password</ns0:text>
+<ns0:text x="2048" y="456" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="468" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="494" font-family="Arial,sans-serif" font-size="18">BirthDate</ns0:text>
+<ns0:text x="2048" y="494" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="506" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="532" font-family="Arial,sans-serif" font-size="18">RegistrationDate</ns0:text>
+<ns0:text x="2048" y="532" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="544" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="570" font-family="Arial,sans-serif" font-size="18">IndividualPlan</ns0:text>
+<ns0:text x="2048" y="570" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="582" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="608" font-family="Arial,sans-serif" font-size="18">Theme</ns0:text>
+<ns0:text x="2048" y="608" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="800" y="240" width="530" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="812" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">CONVERSATION</ns0:text>
+<ns0:rect x="800" y="278" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ConversationKey</ns0:text>
+<ns0:text x="1318" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="800" y="316" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="342" font-family="Arial,sans-serif" font-size="18">ConversationID</ns0:text>
+<ns0:text x="1318" y="342" text-anchor="end" font-family="Arial,sans-serif" font-size="15">UQ</ns0:text>
+<ns0:rect x="800" y="354" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="380" font-family="Arial,sans-serif" font-size="18">UserKey</ns0:text>
+<ns0:text x="1318" y="380" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK</ns0:text>
+<ns0:rect x="800" y="392" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="418" font-family="Arial,sans-serif" font-size="18">Title</ns0:text>
+<ns0:text x="1318" y="418" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="800" y="430" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="456" font-family="Arial,sans-serif" font-size="18">CreationDate</ns0:text>
+<ns0:text x="1318" y="456" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="800" y="468" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="494" font-family="Arial,sans-serif" font-size="18">LastUpdatedDate</ns0:text>
+<ns0:text x="1318" y="494" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="800" y="506" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="532" font-family="Arial,sans-serif" font-size="18">LanguageCode</ns0:text>
+<ns0:text x="1318" y="532" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="800" y="544" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="570" font-family="Arial,sans-serif" font-size="18">IsStarred</ns0:text>
+<ns0:text x="1318" y="570" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="80" y="240" width="540" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="92" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MESSAGE</ns0:text>
+<ns0:rect x="80" y="278" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="92" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ConversationKey</ns0:text>
+<ns0:text x="608" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</ns0:text>
+<ns0:rect x="80" y="316" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="92" y="342" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">MessageLocalKey</ns0:text>
+<ns0:text x="608" y="342" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="80" y="354" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="92" y="380" font-family="Arial,sans-serif" font-size="18">SequenceNo</ns0:text>
+<ns0:text x="608" y="380" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="80" y="392" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="92" y="418" font-family="Arial,sans-serif" font-size="18">Content</ns0:text>
+<ns0:text x="608" y="418" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="80" y="430" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="92" y="456" font-family="Arial,sans-serif" font-size="18">Sender</ns0:text>
+<ns0:text x="608" y="456" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="80" y="468" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="92" y="494" font-family="Arial,sans-serif" font-size="18">SentAt</ns0:text>
+<ns0:text x="608" y="494" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="80" y="506" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="92" y="532" font-family="Arial,sans-serif" font-size="18">ModelKey</ns0:text>
+<ns0:text x="608" y="532" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK, nullable</ns0:text>
+<ns0:rect x="800" y="840" width="530" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="812" y="866" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MODEL [same table as 16B]</ns0:text>
+<ns0:rect x="800" y="878" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="904" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ModelKey</ns0:text>
+<ns0:text x="1318" y="904" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">16A. Relational mapping: users, conversations, and messages</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">Arrow direction: foreign-key column(s) -&gt; referenced key column(s). PK = primary key; UQ = unique alternate key; FK = foreign key. All attributes are mandatory unless marked nullable.</ns0:text>
+<ns0:text x="42" y="1009.0" font-family="Arial,sans-serif" font-size="19">MESSAGE: UNIQUE(ConversationKey, SequenceNo); SequenceNo &gt;= 1.</ns0:text>
+<ns0:text x="42" y="1050.22" font-family="Arial,sans-serif" font-size="19">MESSAGE.ConversationKey -&gt; CONVERSATION: delete cascade. Full MESSAGE PK is the two-column pair.</ns0:text>
+<ns0:text x="42" y="1091.44" font-family="Arial,sans-serif" font-size="19">Sender=Claude iff ModelKey IS NOT NULL; Sender=User iff ModelKey IS NULL.</ns0:text>
+<ns0:text x="42" y="1132.66" font-family="Arial,sans-serif" font-size="19">Age is derived; it is omitted from USER. Chat history and incognito state are not persisted here.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0" height="749.6363636363636" viewBox="0 0 2200 1330" x="1340" y="5800">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="610" y1="317.0" x2="700" y2="317.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="700" y1="317.0" x2="700" y2="297.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="700" y1="297.0" x2="800" y2="297.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="610" y1="907.0" x2="1410" y2="907.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1410" y1="907.0" x2="1410" y2="297.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1410" y1="297.0" x2="1500" y2="297.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:rect x="70" y="260" width="540" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="82" y="286" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MODEL_CAPABILITY</ns0:text>
+<ns0:rect x="70" y="298" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="82" y="324" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ModelKey</ns0:text>
+<ns0:text x="598" y="324" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</ns0:text>
+<ns0:rect x="70" y="336" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="82" y="362" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">Capability</ns0:text>
+<ns0:text x="598" y="362" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="800" y="240" width="540" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="812" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MODEL</ns0:text>
+<ns0:rect x="800" y="278" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ModelKey</ns0:text>
+<ns0:text x="1328" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="800" y="316" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="342" font-family="Arial,sans-serif" font-size="18">ModelID</ns0:text>
+<ns0:text x="1328" y="342" text-anchor="end" font-family="Arial,sans-serif" font-size="15">UQ</ns0:text>
+<ns0:rect x="800" y="354" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="380" font-family="Arial,sans-serif" font-size="18">Name</ns0:text>
+<ns0:text x="1328" y="380" text-anchor="end" font-family="Arial,sans-serif" font-size="15">UQ</ns0:text>
+<ns0:rect x="800" y="392" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="418" font-family="Arial,sans-serif" font-size="18">ReleaseDate</ns0:text>
+<ns0:text x="1328" y="418" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="800" y="430" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="456" font-family="Arial,sans-serif" font-size="18">ContextWindowSize</ns0:text>
+<ns0:text x="1328" y="456" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="800" y="468" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="812" y="494" font-family="Arial,sans-serif" font-size="18">Family</ns0:text>
+<ns0:text x="1328" y="494" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="70" y="850" width="540" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="82" y="876" font-family="Arial,sans-serif" font-size="18" font-weight="bold">ORG_VERIFIED_DOMAIN</ns0:text>
+<ns0:rect x="70" y="888" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="82" y="914" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">OrgKey</ns0:text>
+<ns0:text x="598" y="914" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</ns0:text>
+<ns0:rect x="70" y="926" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="82" y="952" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">Domain</ns0:text>
+<ns0:text x="598" y="952" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="1500" y="240" width="600" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="1512" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">ORGANIZATION</ns0:text>
+<ns0:rect x="1500" y="278" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">OrgKey</ns0:text>
+<ns0:text x="2088" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="1500" y="316" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="342" font-family="Arial,sans-serif" font-size="18">OrganizationID</ns0:text>
+<ns0:text x="2088" y="342" text-anchor="end" font-family="Arial,sans-serif" font-size="15">UQ</ns0:text>
+<ns0:rect x="1500" y="354" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="380" font-family="Arial,sans-serif" font-size="18">Name</ns0:text>
+<ns0:text x="2088" y="380" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="392" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="418" font-family="Arial,sans-serif" font-size="18">PlanType</ns0:text>
+<ns0:text x="2088" y="418" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="430" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="456" font-family="Arial,sans-serif" font-size="18">PurchasedSeats</ns0:text>
+<ns0:text x="2088" y="456" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="468" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="494" font-family="Arial,sans-serif" font-size="18">Street</ns0:text>
+<ns0:text x="2088" y="494" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="506" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="532" font-family="Arial,sans-serif" font-size="18">City</ns0:text>
+<ns0:text x="2088" y="532" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="544" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="570" font-family="Arial,sans-serif" font-size="18">PostalCode</ns0:text>
+<ns0:text x="2088" y="570" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="582" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="608" font-family="Arial,sans-serif" font-size="18">Country</ns0:text>
+<ns0:text x="2088" y="608" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="620" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="646" font-family="Arial,sans-serif" font-size="18">CreationDate</ns0:text>
+<ns0:text x="2088" y="646" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="658" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="684" font-family="Arial,sans-serif" font-size="18">TimeZone</ns0:text>
+<ns0:text x="2088" y="684" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1500" y="696" width="600" height="38" fill="white" stroke="#222" />
+<ns0:text x="1512" y="722" font-family="Arial,sans-serif" font-size="18">PrimaryOwnerMembershipKey</ns0:text>
+<ns0:text x="2088" y="722" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK, UQ</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">16B. Relational mapping: model capabilities and verified domains</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">Multivalued attributes map to separate relations. Their parent keys become foreign keys and part of their composite primary keys. Composite billing address components become ordinary ORGANIZATION columns.</ns0:text>
+<ns0:text x="42" y="1119.0" font-family="Arial,sans-serif" font-size="19">Each MODEL must have one or more MODEL_CAPABILITY rows; this needs an additional constraint.</ns0:text>
+<ns0:text x="42" y="1160.22" font-family="Arial,sans-serif" font-size="19">Verified domains may be absent. Global domain uniqueness is not imposed by the requirements.</ns0:text>
+<ns0:text x="42" y="1201.44" font-family="Arial,sans-serif" font-size="19">MemberCount is derived from MEMBERSHIP and is omitted from ORGANIZATION.</ns0:text>
+<ns0:text x="42" y="1242.66" font-family="Arial,sans-serif" font-size="19">PrimaryOwnerMembershipKey participates in a composite FK, detailed in 16C.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0" height="760.9090909090909" viewBox="0 0 2200 1350" x="2640" y="5800">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="1430" y1="535.0" x2="1500" y2="535.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1500" y1="535.0" x2="1500" y2="337.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1500" y1="337.0" x2="1580" y2="337.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="850" y1="573.0" x2="770" y2="573.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="770" y1="573.0" x2="770" y2="337.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="770" y1="337.0" x2="690" y2="337.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="690" y1="375" x2="730" y2="375" stroke="#874F25" stroke-width="2" />
+<ns0:line x1="730" y1="375" x2="730" y2="497" stroke="#874F25" stroke-width="2" />
+<ns0:line x1="730" y1="497" x2="850" y2="497" stroke="#874F25" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="690" y1="337" x2="740" y2="337" stroke="#874F25" stroke-width="2" />
+<ns0:line x1="740" y1="337" x2="740" y2="205" stroke="#874F25" stroke-width="2" />
+<ns0:line x1="740" y1="205" x2="1480" y2="205" stroke="#874F25" stroke-width="2" />
+<ns0:line x1="1480" y1="205" x2="1480" y2="573" stroke="#874F25" stroke-width="2" />
+<ns0:line x1="1480" y1="573" x2="1430" y2="573" stroke="#874F25" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:rect x="70" y="280" width="620" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="82" y="306" font-family="Arial,sans-serif" font-size="18" font-weight="bold">ORGANIZATION [context]</ns0:text>
+<ns0:rect x="70" y="318" width="620" height="38" fill="white" stroke="#222" />
+<ns0:text x="82" y="344" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">OrgKey</ns0:text>
+<ns0:text x="678" y="344" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="70" y="356" width="620" height="38" fill="white" stroke="#222" />
+<ns0:text x="82" y="382" font-family="Arial,sans-serif" font-size="18">PrimaryOwnerMembershipKey</ns0:text>
+<ns0:text x="678" y="382" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK, UQ, NOT NULL</ns0:text>
+<ns0:rect x="850" y="440" width="580" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="862" y="466" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MEMBERSHIP</ns0:text>
+<ns0:rect x="850" y="478" width="580" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="504" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">MembershipKey</ns0:text>
+<ns0:text x="1418" y="504" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="850" y="516" width="580" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="542" font-family="Arial,sans-serif" font-size="18">UserKey</ns0:text>
+<ns0:text x="1418" y="542" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK, UQ</ns0:text>
+<ns0:rect x="850" y="554" width="580" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="580" font-family="Arial,sans-serif" font-size="18">OrgKey</ns0:text>
+<ns0:text x="1418" y="580" text-anchor="end" font-family="Arial,sans-serif" font-size="15">FK</ns0:text>
+<ns0:rect x="850" y="592" width="580" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="618" font-family="Arial,sans-serif" font-size="18">Role</ns0:text>
+<ns0:text x="1418" y="618" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="850" y="630" width="580" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="656" font-family="Arial,sans-serif" font-size="18">SeatType</ns0:text>
+<ns0:text x="1418" y="656" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="850" y="668" width="580" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="694" font-family="Arial,sans-serif" font-size="18">JoinDate</ns0:text>
+<ns0:text x="1418" y="694" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1580" y="280" width="530" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="1592" y="306" font-family="Arial,sans-serif" font-size="18" font-weight="bold">USER [context]</ns0:text>
+<ns0:rect x="1580" y="318" width="530" height="38" fill="white" stroke="#222" />
+<ns0:text x="1592" y="344" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">UserKey</ns0:text>
+<ns0:text x="2098" y="344" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">16C. Relational mapping: memberships and primary ownership</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">The primary-owner reference points to a membership in the same organization. The two directions between ORGANIZATION and MEMBERSHIP are different foreign-key constraints.</ns0:text>
+<ns0:text x="580" y="185.0" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Composite primary-owner FK</ns0:text>
+<ns0:text x="42" y="839.0" font-family="Arial,sans-serif" font-size="19">MEMBERSHIP.UserKey UNIQUE enforces at most one current organization per user.</ns0:text>
+<ns0:text x="42" y="880.22" font-family="Arial,sans-serif" font-size="19">The two brown arrows form ONE composite FK: (PrimaryOwnerMembershipKey, OrgKey) -&gt; (MembershipKey, OrgKey).</ns0:text>
+<ns0:text x="42" y="921.44" font-family="Arial,sans-serif" font-size="19">Add UNIQUE(MembershipKey, OrgKey) as the referenced unique pair.</ns0:text>
+<ns0:text x="42" y="962.6600000000001" font-family="Arial,sans-serif" font-size="19">PrimaryOwnerMembershipKey is NOT NULL and UNIQUE. Selected membership must have Role = Owner.</ns0:text>
+<ns0:text x="42" y="1003.8800000000001" font-family="Arial,sans-serif" font-size="19">The ownership FK and membership FK form a cycle: validate them together at transaction commit.</ns0:text>
+<ns0:text x="42" y="1045.1000000000001" font-family="Arial,sans-serif" font-size="19">Same-organization ownership, owner role, seat capacity, and organization minimum membership are explicit integrity rules.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1240.0000000000002" height="733.6666666666667" viewBox="0 0 2400 1420" x="3940" y="5800">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:line x1="620" y1="307.0" x2="720" y2="307.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="720" y1="307.0" x2="720" y2="297.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="720" y1="297.0" x2="850" y2="297.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="620" y1="345.0" x2="1550" y2="345.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1550" y1="345.0" x2="1550" y2="307.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1550" y1="307.0" x2="1740" y2="307.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="1470" y1="787.0" x2="1530" y2="787.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1530" y1="787.0" x2="1530" y2="307.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1530" y1="307.0" x2="1740" y2="307.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="1470" y1="825.0" x2="1620" y2="825.0" stroke="#874F25" stroke-width="2" />
+<ns0:line x1="1620" y1="825.0" x2="1620" y2="307.0" stroke="#874F25" stroke-width="2" />
+<ns0:line x1="1620" y1="307.0" x2="1740" y2="307.0" stroke="#874F25" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="620" y1="947.0" x2="710" y2="947.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="710" y1="947.0" x2="710" y2="1107.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="710" y1="1107.0" x2="850" y2="1107.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:line x1="620" y1="985.0" x2="1620" y2="985.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1620" y1="985.0" x2="1620" y2="1107.0" stroke="#235D99" stroke-width="2" />
+<ns0:line x1="1620" y1="1107.0" x2="1740" y2="1107.0" stroke="#235D99" stroke-width="2" marker-end="url(#arrow)" />
+<ns0:rect x="60" y="250" width="560" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="72" y="276" font-family="Arial,sans-serif" font-size="18" font-weight="bold">ORG_FEATURE_SETTING</ns0:text>
+<ns0:rect x="60" y="288" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="72" y="314" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">OrgKey</ns0:text>
+<ns0:text x="608" y="314" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</ns0:text>
+<ns0:rect x="60" y="326" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="72" y="352" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">FeatureKey</ns0:text>
+<ns0:text x="608" y="352" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</ns0:text>
+<ns0:rect x="60" y="364" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="72" y="390" font-family="Arial,sans-serif" font-size="18">Enabled</ns0:text>
+<ns0:text x="608" y="390" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="60" y="402" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="72" y="428" font-family="Arial,sans-serif" font-size="18">LastChanged</ns0:text>
+<ns0:text x="608" y="428" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="850" y="240" width="540" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="862" y="266" font-family="Arial,sans-serif" font-size="18" font-weight="bold">ORGANIZATION [context]</ns0:text>
+<ns0:rect x="850" y="278" width="540" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="304" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">OrgKey</ns0:text>
+<ns0:text x="1378" y="304" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="1740" y="250" width="570" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="1752" y="276" font-family="Arial,sans-serif" font-size="18" font-weight="bold">FEATURE</ns0:text>
+<ns0:rect x="1740" y="288" width="570" height="38" fill="white" stroke="#222" />
+<ns0:text x="1752" y="314" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">FeatureKey</ns0:text>
+<ns0:text x="2298" y="314" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="1740" y="326" width="570" height="38" fill="white" stroke="#222" />
+<ns0:text x="1752" y="352" font-family="Arial,sans-serif" font-size="18">FeatureID</ns0:text>
+<ns0:text x="2298" y="352" text-anchor="end" font-family="Arial,sans-serif" font-size="15">UQ</ns0:text>
+<ns0:rect x="1740" y="364" width="570" height="38" fill="white" stroke="#222" />
+<ns0:text x="1752" y="390" font-family="Arial,sans-serif" font-size="18">Name</ns0:text>
+<ns0:text x="2298" y="390" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1740" y="402" width="570" height="38" fill="white" stroke="#222" />
+<ns0:text x="1752" y="428" font-family="Arial,sans-serif" font-size="18">Description</ns0:text>
+<ns0:text x="2298" y="428" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1740" y="440" width="570" height="38" fill="white" stroke="#222" />
+<ns0:text x="1752" y="466" font-family="Arial,sans-serif" font-size="18">DefaultStatus</ns0:text>
+<ns0:text x="2298" y="466" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="1740" y="478" width="570" height="38" fill="white" stroke="#222" />
+<ns0:text x="1752" y="504" font-family="Arial,sans-serif" font-size="18">MinPlan</ns0:text>
+<ns0:text x="2298" y="504" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="850" y="730" width="620" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="862" y="756" font-family="Arial,sans-serif" font-size="18" font-weight="bold">FEATURE_DEPENDENCY</ns0:text>
+<ns0:rect x="850" y="768" width="620" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="794" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">RequiringFeatureKey</ns0:text>
+<ns0:text x="1458" y="794" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</ns0:text>
+<ns0:rect x="850" y="806" width="620" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="832" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">RequiredFeatureKey</ns0:text>
+<ns0:text x="1458" y="832" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</ns0:text>
+<ns0:rect x="60" y="890" width="560" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="72" y="916" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MEMBER_MODEL_LIMIT</ns0:text>
+<ns0:rect x="60" y="928" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="72" y="954" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">MembershipKey</ns0:text>
+<ns0:text x="608" y="954" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</ns0:text>
+<ns0:rect x="60" y="966" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="72" y="992" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ModelKey</ns0:text>
+<ns0:text x="608" y="992" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK, FK</ns0:text>
+<ns0:rect x="60" y="1004" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="72" y="1030" font-family="Arial,sans-serif" font-size="18">MonthlyMessageLimit</ns0:text>
+<ns0:text x="608" y="1030" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="60" y="1042" width="560" height="38" fill="white" stroke="#222" />
+<ns0:text x="72" y="1068" font-family="Arial,sans-serif" font-size="18">SetDate</ns0:text>
+<ns0:text x="608" y="1068" text-anchor="end" font-family="Arial,sans-serif" font-size="15" />
+<ns0:rect x="850" y="1050" width="620" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="862" y="1076" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MEMBERSHIP [context]</ns0:text>
+<ns0:rect x="850" y="1088" width="620" height="38" fill="white" stroke="#222" />
+<ns0:text x="862" y="1114" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">MembershipKey</ns0:text>
+<ns0:text x="1458" y="1114" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:rect x="1740" y="1050" width="570" height="38" fill="#EDF2F7" stroke="#222" />
+<ns0:text x="1752" y="1076" font-family="Arial,sans-serif" font-size="18" font-weight="bold">MODEL [context]</ns0:text>
+<ns0:rect x="1740" y="1088" width="570" height="38" fill="white" stroke="#222" />
+<ns0:text x="1752" y="1114" font-family="Arial,sans-serif" font-size="18" text-decoration="underline">ModelKey</ns0:text>
+<ns0:text x="2298" y="1114" text-anchor="end" font-family="Arial,sans-serif" font-size="15">PK</ns0:text>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">16D. Relational mapping: settings, dependencies, and monthly limits</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">Relationship attributes become columns of the relation for the corresponding pair. No separate synthetic entity key is needed for these relationship tables.</ns0:text>
+<ns0:text x="42" y="1269.0" font-family="Arial,sans-serif" font-size="19">All three pair relations have composite PKs: duplicate settings, dependencies, or member-model limits are prevented.</ns0:text>
+<ns0:text x="42" y="1310.22" font-family="Arial,sans-serif" font-size="19">An absent ORG_FEATURE_SETTING row means FEATURE.DefaultStatus. An absent limit means no explicit override.</ns0:text>
+<ns0:text x="42" y="1351.44" font-family="Arial,sans-serif" font-size="19">FEATURE_DEPENDENCY has two FKs to FEATURE, with different role names. Admin identity is not stored in a limit.</ns0:text>
+</ns0:svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1208.888888888889" height="1360.0" viewBox="0 0 1600 1800" x="40" y="7240">
+<ns0:rect width="100%" height="100%" fill="white" />
+<ns0:defs><ns0:marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><ns0:path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99" /></ns0:marker></ns0:defs>
+<ns0:text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">17. Assumptions and integrity rules</ns0:text>
+<ns0:text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">These accompany the diagrams. Some rules require application validation or database assertions/triggers in addition to ordinary PK/FK/UQ constraints.</ns0:text>
+<ns0:text x="44" y="223.0" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Scope and persistence</ns0:text>
+<ns0:text x="44" y="258.74" font-family="Arial,sans-serif" font-size="19">The detailed requirements define USER, CONVERSATION, MESSAGE, MODEL, ORGANIZATION, MEMBERSHIP, and FEATURE. Projects and artifacts are mentioned only in</ns0:text>
+<ns0:text x="44" y="284.96000000000004" font-family="Arial,sans-serif" font-size="19">the introduction, without enough detail to model; they are outside this design. Chat history is the saved-conversation listing. Incognito chats are transient.</ns0:text>
+<ns0:text x="44" y="341.18" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Keys and the unusual checklist instruction</ns0:text>
+<ns0:text x="44" y="376.92" font-family="Arial,sans-serif" font-size="19">The stated IDs remain unique alternate keys. Added keys are UserKey, ConversationKey, ModelKey, OrgKey, MembershipKey, and FeatureKey. MESSAGE gets added</ns0:text>
+<ns0:text x="44" y="403.14" font-family="Arial,sans-serif" font-size="19">MessageLocalKey as a partial key; its full PK includes ConversationKey. SequenceNo is also unique within a conversation.</ns0:text>
+<ns0:text x="44" y="459.36" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Messages and conversations</ns0:text>
+<ns0:text x="44" y="495.1" font-family="Arial,sans-serif" font-size="19">Saved conversations are assumed nonempty. User messages are assumed to be sent by the conversation owner. Sender is User or Claude. Claude messages have exactly one</ns0:text>
+<ns0:text x="44" y="521.32" font-family="Arial,sans-serif" font-size="19">model; user messages have none. Duplicate message content is allowed. Conversation deletion cascades to MESSAGE. Sequence numbering begins at 1; no gap-free numbering</ns0:text>
+<ns0:text x="44" y="547.54" font-family="Arial,sans-serif" font-size="19">after edits/deletions is assumed.</ns0:text>
+<ns0:text x="44" y="603.76" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Single-valued domains</ns0:text>
+<ns0:text x="44" y="639.5" font-family="Arial,sans-serif" font-size="19">IndividualPlan is exactly one of Free, Pro, Max. Theme is Light or Dark. Organization PlanType is Team or Enterprise. Role is Owner, Admin, or Member. SeatType is Standard or</ns0:text>
+<ns0:text x="44" y="665.72" font-family="Arial,sans-serif" font-size="19">Premium. DefaultStatus and Enabled are Boolean. MinPlan is Team or Enterprise. Family is a mandatory simple value; model capabilities are multivalued and nonempty.</ns0:text>
+<ns0:text x="44" y="721.94" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Membership and primary owner</ns0:text>
+<ns0:text x="44" y="757.6800000000001" font-family="Arial,sans-serif" font-size="19">MEMBERSHIP represents current membership, not a history of departures and rejoining. Each user has zero or one membership. Every organization has at least one membership</ns0:text>
+<ns0:text x="44" y="783.9000000000001" font-family="Arial,sans-serif" font-size="19">and exactly one primary-owner membership. That membership belongs to the same organization and is assumed to have Role = Owner. Other owner/admin memberships may</ns0:text>
+<ns0:text x="44" y="810.1200000000001" font-family="Arial,sans-serif" font-size="19">also exist.</ns0:text>
+<ns0:text x="44" y="866.34" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Seats, derived data, and age</ns0:text>
+<ns0:text x="44" y="902.08" font-family="Arial,sans-serif" font-size="19">PurchasedSeats is a positive integer; Team plans allow 2 through 150. MemberCount is derived and must not exceed PurchasedSeats. Age is derived from BirthDate and is not</ns0:text>
+<ns0:text x="44" y="928.3000000000001" font-family="Arial,sans-serif" font-size="19">stored; age is checked to be at least 18 at registration. Neither derived value is an ordinary stored column.</ns0:text>
+<ns0:text x="44" y="984.52" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Overrides and dependencies</ns0:text>
+<ns0:text x="44" y="1020.26" font-family="Arial,sans-serif" font-size="19">At most one configuration exists per organization-feature pair. Missing configuration uses the global default. Feature use must meet MinPlan; owners/admins can configure</ns0:text>
+<ns0:text x="44" y="1046.48" font-family="Arial,sans-serif" font-size="19">features. Enabling a dependent feature requires enabled prerequisites. Disabling a prerequisite shows a UI warning; no automatic disabling or stored warning history is specified.</ns0:text>
+<ns0:text x="44" y="1102.7" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Monthly message limits</ns0:text>
+<ns0:text x="44" y="1138.44" font-family="Arial,sans-serif" font-size="19">At most one limit exists per current membership-model pair. Limits are assumed nonnegative integers. A missing limit means no explicit override; unspecified plan-wide limits are</ns0:text>
+<ns0:text x="44" y="1164.66" font-family="Arial,sans-serif" font-size="19">not invented. The limit is a recurring monthly allowance, not a separate record per calendar month. SetDate is stored, but the administrator identity is not.</ns0:text>
+<ns0:text x="44" y="1220.88" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Operations versus stored data</ns0:text>
+<ns0:text x="44" y="1256.6200000000001" font-family="Arial,sans-serif" font-size="19">Renaming updates Title; starring stores IsStarred. Copy, edit, retry, invite, analytics, export, and warnings describe behavior. No additional history, invitation, export, or analytics</ns0:text>
+<ns0:text x="44" y="1282.8400000000001" font-family="Arial,sans-serif" font-size="19">entities are introduced without a persistence requirement.</ns0:text>
+<ns0:text x="44" y="1339.0600000000002" font-family="Arial,sans-serif" font-size="23" font-weight="bold">Chen notation and mapping</ns0:text>
+<ns0:text x="44" y="1374.8000000000002" font-family="Arial,sans-serif" font-size="19">Rectangles = entities; diamonds = relationships; ovals = attributes. Double rectangle = weak entity; double diamond = identifying relationship; double oval = multivalued attribute;</ns0:text>
+<ns0:text x="44" y="1401.0200000000002" font-family="Arial,sans-serif" font-size="19">dashed oval = derived attribute. Solid underline = primary key, dashed underline = partial key. Min-max labels describe participation of the adjacent entity. Double connecting line =</ns0:text>
+<ns0:text x="44" y="1427.2400000000002" font-family="Arial,sans-serif" font-size="19">total participation. FK arrows point to referenced keys.</ns0:text>
+</ns0:svg>
+</svg>

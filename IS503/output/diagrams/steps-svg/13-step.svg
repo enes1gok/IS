@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="280" y1="425" x2="280" y2="310" stroke="#222222" stroke-width="2"/>
+<line x1="280" y1="310" x2="945" y2="310" stroke="#222222" stroke-width="2"/>
+<line x1="945" y1="310" x2="945" y2="400" stroke="#222222" stroke-width="2"/>
+<line x1="945" y1="560" x2="945" y2="710" stroke="#222222" stroke-width="2"/>
+<line x1="945" y1="710" x2="280" y2="710" stroke="#222222" stroke-width="2"/>
+<line x1="280" y1="710" x2="280" y2="515" stroke="#222222" stroke-width="2"/>
+<rect x="140" y="425" width="280" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="280.0" y="476.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">FEATURE</text>
+<polygon points="945.0,400 1075,480.0 945.0,560 815,480.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="945.0" y="486.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#222">REQUIRES</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">12. Recursive feature dependencies</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">&quot;A feature may require several other features or none, and a feature may be required by several features or none.&quot;</text>
+<text x="420" y="286.0" font-family="Arial,sans-serif" font-size="21" font-weight="bold">Requiring feature (0,N)</text>
+<text x="420" y="756.0" font-family="Arial,sans-serif" font-size="21" font-weight="bold">Required feature (0,N)</text>
+<text x="42" y="839.0" font-family="Arial,sans-serif" font-size="19">FEATURE participates twice, with explicit role names. Dependency direction matters.</text>
+<text x="42" y="880.22" font-family="Arial,sans-serif" font-size="19">Example ordered pair: (Skills, Code execution and file creation).</text>
+<text x="42" y="921.44" font-family="Arial,sans-serif" font-size="19">Enabling a dependent feature requires its prerequisites to be enabled.</text>
+<text x="42" y="962.6600000000001" font-family="Arial,sans-serif" font-size="19">Turning a prerequisite off shows a UI warning. No warning-message storage or auto-disable is specified.</text>
+</svg>

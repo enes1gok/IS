@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1840" viewBox="0 0 2400 1840">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="980.0" y1="375.0" x2="1095.0" y2="375.0" stroke="#222222" stroke-width="2"/>
+<line x1="1295.0" y1="379.0" x2="1370.0" y2="379.0" stroke="#222222" stroke-width="2"/>
+<line x1="1295.0" y1="371.0" x2="1370.0" y2="371.0" stroke="#222222" stroke-width="2"/>
+<line x1="1670.0" y1="379.0" x2="1745.0" y2="379.0" stroke="#222222" stroke-width="2"/>
+<line x1="1670.0" y1="371.0" x2="1745.0" y2="371.0" stroke="#222222" stroke-width="2"/>
+<line x1="1941.3101262942093" y1="375.94455078667767" x2="2020.126920187339" y2="373.44243034562595" stroke="#222222" stroke-width="2"/>
+<line x1="1941.0562859195313" y1="367.9485789843147" x2="2019.873079812661" y2="365.44645854326296" stroke="#222222" stroke-width="2"/>
+<line x1="850.0" y1="420.0" x2="850.0" y2="620.0" stroke="#222222" stroke-width="2"/>
+<line x1="846.0" y1="780.0" x2="846.0" y2="1000.0" stroke="#222222" stroke-width="2"/>
+<line x1="854.0" y1="780.0" x2="854.0" y2="1000.0" stroke="#222222" stroke-width="2"/>
+<line x1="360.0" y1="1049.0" x2="430.0" y2="1049.0" stroke="#222222" stroke-width="2"/>
+<line x1="360.0" y1="1041.0" x2="430.0" y2="1041.0" stroke="#222222" stroke-width="2"/>
+<line x1="650.0" y1="1049.0" x2="710.0" y2="1049.0" stroke="#222222" stroke-width="2"/>
+<line x1="650.0" y1="1041.0" x2="710.0" y2="1041.0" stroke="#222222" stroke-width="2"/>
+<line x1="264.842978959657" y1="1003.0304347618468" x2="484.33214757792393" y2="813.9320741061091" stroke="#222222" stroke-width="2"/>
+<line x1="259.6213067546288" y1="996.9695652381532" x2="479.11047537289573" y2="807.8712045824155" stroke="#222222" stroke-width="2"/>
+<line x1="587.3255813953489" y1="811.5116279069767" x2="799.375" y2="1000.0" stroke="#222222" stroke-width="2"/>
+<line x1="2160.0" y1="410.0" x2="2160.0" y2="620.0" stroke="#222222" stroke-width="2"/>
+<line x1="2160.0" y1="780.0" x2="2160.0" y2="1000.0" stroke="#222222" stroke-width="2"/>
+<line x1="990.0" y1="1045.0" x2="1370.0" y2="1045.0" stroke="#222222" stroke-width="2"/>
+<line x1="1630.0" y1="1045.0" x2="2020.0" y2="1045.0" stroke="#222222" stroke-width="2"/>
+<line x1="210.0" y1="1090.0" x2="210.0" y2="1260.0" stroke="#222222" stroke-width="2"/>
+<line x1="210.0" y1="1420.0" x2="210.0" y2="1570.0" stroke="#222222" stroke-width="2"/>
+<line x1="210" y1="1570" x2="210" y2="1500" stroke="#222222" stroke-width="2"/>
+<line x1="210" y1="1500" x2="840" y2="1500" stroke="#222222" stroke-width="2"/>
+<line x1="840" y1="1500" x2="840" y2="1535" stroke="#222222" stroke-width="2"/>
+<line x1="840" y1="1695" x2="840" y2="1730" stroke="#222222" stroke-width="2"/>
+<line x1="840" y1="1730" x2="210" y2="1730" stroke="#222222" stroke-width="2"/>
+<line x1="210" y1="1730" x2="210" y2="1660" stroke="#222222" stroke-width="2"/>
+<rect x="720" y="330" width="260" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="850.0" y="381.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">USER</text>
+<rect x="1370" y="330" width="300" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1520.0" y="381.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">CONVERSATION</text>
+<rect x="2020" y="320" width="280" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<rect x="2030" y="330" width="260" height="70" fill="white" stroke="#222" stroke-width="2"/>
+<text x="2160.0" y="371.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MESSAGE</text>
+<polygon points="1195.0,295 1295,375.0 1195.0,455 1095,375.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1195.0" y="381.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">STARTS</text>
+<polygon points="1845.0,295 1945,375.0 1845.0,455 1745,375.0" fill="white" stroke="#222" stroke-width="2"/>
+<polygon points="1845.0,305 1935,375.0 1845.0,445 1755,375.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1845.0" y="380.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#222">CONTAINS</text>
+<rect x="710" y="1000" width="280" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="850.0" y="1051.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MEMBERSHIP</text>
+<rect x="60" y="1000" width="300" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="210.0" y="1051.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ORGANIZATION</text>
+<rect x="2020" y="1000" width="280" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="2160.0" y="1051.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MODEL</text>
+<polygon points="850.0,620 950,700.0 850.0,780 750,700.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="850.0" y="706.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">HOLDS</text>
+<polygon points="540.0,965 650,1045.0 540.0,1125 430,1045.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="540.0" y="1050.1" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#222">HAS_MEMBER</text>
+<polygon points="535.0,685 660,765.0 535.0,845 410,765.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="535.0" y="769.76" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#222">PRIMARY_OWNER</text>
+<polygon points="2160.0,620 2270,700.0 2160.0,780 2050,700.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="2160.0" y="705.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#222">GENERATES</text>
+<polygon points="1500.0,965 1630,1045.0 1500.0,1125 1370,1045.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1500.0" y="1051.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#222">LIMIT_ON</text>
+<rect x="60" y="1570" width="300" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="210.0" y="1621.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">FEATURE</text>
+<polygon points="210.0,1260 330,1340.0 210.0,1420 90,1340.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="210.0" y="1345.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#222">CONFIGURES</text>
+<polygon points="840.0,1535 970,1615.0 840.0,1695 710,1615.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="840.0" y="1621.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#222">REQUIRES</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">15. Final combined relationship overview</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">This is one model: repeated entity names in earlier steps refer to these same entities. Attribute details are on steps 1, 3, 5, 7-9, 11, 13, and 14. The intermediate MEMBER_OF diamond is replaced by MEMBERSHIP.</text>
+<text x="995" y="354.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</text>
+<text x="1290" y="354.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</text>
+<text x="1680" y="354.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</text>
+<text x="1940" y="354.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</text>
+<text x="870" y="529.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</text>
+<text x="870" y="869.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</text>
+<text x="365" y="1019.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,N)</text>
+<text x="640" y="1019.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</text>
+<text x="225" y="894.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</text>
+<text x="625" y="894.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</text>
+<text x="2175" y="529.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</text>
+<text x="2175" y="869.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</text>
+<text x="1130" y="1019.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</text>
+<text x="1790" y="1019.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</text>
+<text x="225" y="1174.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</text>
+<text x="225" y="1489.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,N)</text>
+<text x="400" y="1474.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">Requiring (0,N)</text>
+<text x="400" y="1769.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">Required (0,N)</text>
+<text x="1150" y="1336.0" font-family="Arial,sans-serif" font-size="26" font-weight="bold">Additional constraints</text>
+<text x="1150" y="1391.0" font-family="Arial,sans-serif" font-size="21">MESSAGE: Sender=Claude iff exactly one generating model.</text>
+<text x="1150" y="1448.0" font-family="Arial,sans-serif" font-size="21">PRIMARY_OWNER: selected membership belongs to the same organization.</text>
+<text x="1150" y="1505.0" font-family="Arial,sans-serif" font-size="21">MEMBERSHIP: UserKey is unique; one current organization per user.</text>
+<text x="1150" y="1562.0" font-family="Arial,sans-serif" font-size="21">CONTAINS: saved conversations are assumed nonempty.</text>
+<text x="1150" y="1619.0" font-family="Arial,sans-serif" font-size="21">CONFIGURES: Enabled and LastChanged are relationship attributes.</text>
+<text x="1150" y="1676.0" font-family="Arial,sans-serif" font-size="21">LIMIT_ON: MonthlyMessageLimit and SetDate are relationship attributes.</text>
+</svg>

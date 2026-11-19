@@ -1,0 +1,170 @@
+[
+  {
+    "page": 1,
+    "title": "IS503: sentence-to-drawing walkthrough",
+    "width": 1600,
+    "height": 1450,
+    "nodes": 0,
+    "tables": 0
+  },
+  {
+    "page": 2,
+    "title": "1. USER: attributes and derived age",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 9,
+    "tables": 0
+  },
+  {
+    "page": 3,
+    "title": "2. Individual plan, theme, and organization membership",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 6,
+    "tables": 0
+  },
+  {
+    "page": 4,
+    "title": "3. CONVERSATION and the STARTS relationship",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 10,
+    "tables": 0
+  },
+  {
+    "page": 5,
+    "title": "4. MESSAGE: weak entity and identifying relationship",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 6,
+    "tables": 0
+  },
+  {
+    "page": 6,
+    "title": "5. MODEL and its capabilities",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 8,
+    "tables": 0
+  },
+  {
+    "page": 7,
+    "title": "6. Each Claude message records its generating model",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 4,
+    "tables": 0
+  },
+  {
+    "page": 8,
+    "title": "7. MESSAGE identification and the local sequence number",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 6,
+    "tables": 0
+  },
+  {
+    "page": 9,
+    "title": "8. ORGANIZATION: composite, multivalued, and derived attributes",
+    "width": 1200,
+    "height": 1180,
+    "nodes": 15,
+    "tables": 0
+  },
+  {
+    "page": 10,
+    "title": "9. MEMBERSHIP becomes an entity",
+    "width": 1200,
+    "height": 1120,
+    "nodes": 9,
+    "tables": 0
+  },
+  {
+    "page": 11,
+    "title": "10. Exactly one primary owner per organization",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 3,
+    "tables": 0
+  },
+  {
+    "page": 12,
+    "title": "11. FEATURE and its default status",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 7,
+    "tables": 0
+  },
+  {
+    "page": 13,
+    "title": "12. Recursive feature dependencies",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 2,
+    "tables": 0
+  },
+  {
+    "page": 14,
+    "title": "13. Organization-specific feature configuration",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 5,
+    "tables": 0
+  },
+  {
+    "page": 15,
+    "title": "14. Monthly limits belong to a membership and a model",
+    "width": 1200,
+    "height": 1040,
+    "nodes": 5,
+    "tables": 0
+  },
+  {
+    "page": 16,
+    "title": "15. Final combined relationship overview",
+    "width": 2400,
+    "height": 1840,
+    "nodes": 16,
+    "tables": 0
+  },
+  {
+    "page": 17,
+    "title": "16A. Relational mapping: users, conversations, and messages",
+    "width": 2200,
+    "height": 1280,
+    "nodes": 0,
+    "tables": 4
+  },
+  {
+    "page": 18,
+    "title": "16B. Relational mapping: model capabilities and verified domains",
+    "width": 2200,
+    "height": 1330,
+    "nodes": 0,
+    "tables": 4
+  },
+  {
+    "page": 19,
+    "title": "16C. Relational mapping: memberships and primary ownership",
+    "width": 2200,
+    "height": 1350,
+    "nodes": 0,
+    "tables": 3
+  },
+  {
+    "page": 20,
+    "title": "16D. Relational mapping: settings, dependencies, and monthly limits",
+    "width": 2400,
+    "height": 1420,
+    "nodes": 0,
+    "tables": 7
+  },
+  {
+    "page": 21,
+    "title": "17. Assumptions and integrity rules",
+    "width": 1600,
+    "height": 1800,
+    "nodes": 0,
+    "tables": 0
+  }
+]

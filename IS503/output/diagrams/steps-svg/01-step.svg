@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1450" viewBox="0 0 1600 1450">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">IS503: sentence-to-drawing walkthrough</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">Read the requirement sentence, inspect the Chen drawing, then read the rule beneath it. Steps 1-8 mirror the Figma teaching board; the remaining steps complete the</text>
+<text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">model. This is a study walkthrough, not a submission-ready PDF.</text>
+<text x="44" y="245.0" font-family="Arial,sans-serif" font-size="25" font-weight="bold">Follow the numbered pages</text>
+<text x="60" y="300.0" font-family="Arial,sans-serif" font-size="20">1. USER: attributes and derived age - page 2</text>
+<text x="60" y="344.0" font-family="Arial,sans-serif" font-size="20">2. Individual plan, theme, and organization membership - page 3</text>
+<text x="60" y="388.0" font-family="Arial,sans-serif" font-size="20">3. CONVERSATION and the STARTS relationship - page 4</text>
+<text x="60" y="432.0" font-family="Arial,sans-serif" font-size="20">4. MESSAGE: weak entity and identifying relationship - page 5</text>
+<text x="60" y="476.0" font-family="Arial,sans-serif" font-size="20">5. MODEL and its capabilities - page 6</text>
+<text x="60" y="520.0" font-family="Arial,sans-serif" font-size="20">6. Each Claude message records its generating model - page 7</text>
+<text x="60" y="564.0" font-family="Arial,sans-serif" font-size="20">7. MESSAGE identification and the local sequence number - page 8</text>
+<text x="60" y="608.0" font-family="Arial,sans-serif" font-size="20">8. ORGANIZATION: composite, multivalued, and derived attributes - page 9</text>
+<text x="60" y="652.0" font-family="Arial,sans-serif" font-size="20">9. MEMBERSHIP becomes an entity - page 10</text>
+<text x="60" y="696.0" font-family="Arial,sans-serif" font-size="20">10. Exactly one primary owner per organization - page 11</text>
+<text x="60" y="740.0" font-family="Arial,sans-serif" font-size="20">11. FEATURE and its default status - page 12</text>
+<text x="60" y="784.0" font-family="Arial,sans-serif" font-size="20">12. Recursive feature dependencies - page 13</text>
+<text x="60" y="828.0" font-family="Arial,sans-serif" font-size="20">13. Organization-specific feature configuration - page 14</text>
+<text x="60" y="872.0" font-family="Arial,sans-serif" font-size="20">14. Monthly limits belong to a membership and a model - page 15</text>
+<text x="60" y="916.0" font-family="Arial,sans-serif" font-size="20">15. Final combined relationship overview - page 16</text>
+<text x="60" y="960.0" font-family="Arial,sans-serif" font-size="20">16A. Relational mapping: users, conversations, and messages - page 17</text>
+<text x="60" y="1004.0" font-family="Arial,sans-serif" font-size="20">16B. Relational mapping: model capabilities and verified domains - page 18</text>
+<text x="60" y="1048.0" font-family="Arial,sans-serif" font-size="20">16C. Relational mapping: memberships and primary ownership - page 19</text>
+<text x="60" y="1092.0" font-family="Arial,sans-serif" font-size="20">16D. Relational mapping: settings, dependencies, and monthly limits - page 20</text>
+<text x="60" y="1136.0" font-family="Arial,sans-serif" font-size="20">17. Assumptions and integrity rules - page 21</text>
+<text x="44" y="1225.0" font-family="Arial,sans-serif" font-size="25" font-weight="bold">Important design progression</text>
+<text x="44" y="1275.0" font-family="Arial,sans-serif" font-size="20">Step 2 is intentionally intermediate: step 9 reifies membership. Step 4 defers the message partial key to step 7. The final model uses MEMBERSHIP, not both membership</text>
+<text x="44" y="1302.6" font-family="Arial,sans-serif" font-size="20">representations. The final overview omits attributes for legibility; their complete definitions are on the referenced steps.</text>
+</svg>

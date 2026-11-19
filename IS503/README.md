@@ -56,6 +56,7 @@ Detailed notes, slide transcriptions, diagrams, and video study guides are locat
 | **Ch. 5: Relational Data Model** | [ch05_relational_data_model_slides.md](file:///Users/enesgok/Github/IS/IS503/notes/ch05_relational_data_model_slides.md) | [week_05_relational_data_model_and_constraints.md](file:///Users/enesgok/Github/IS/IS503/notes/week_05_relational_data_model_and_constraints.md) · [Transcript](file:///Users/enesgok/Github/IS/IS503/notes/ch05_part1_lecture_transcript.md) | Relational Schema & Integrity Arcs |
 | **Ch. 6 (Part 1): ER Mapping** | [ch06_part1_er_to_relational_mapping_slides.md](file:///Users/enesgok/Github/IS/IS503/notes/ch06_part1_er_to_relational_mapping_slides.md) | [week_06_er_and_eer_to_relational_mapping.md](file:///Users/enesgok/Github/IS/IS503/notes/week_06_er_and_eer_to_relational_mapping.md) · [Transcript](file:///Users/enesgok/Github/IS/IS503/notes/ch06_part1_lecture_transcript.md) | 7-Step Algorithm & COMPANY Relational |
 | **Ch. 6 (Part 2): EER Mapping** | [ch06_part2_eer_to_relational_mapping_slides.md](file:///Users/enesgok/Github/IS/IS503/notes/ch06_part2_eer_to_relational_mapping_slides.md) | [week_06_er_and_eer_to_relational_mapping.md](file:///Users/enesgok/Github/IS/IS503/notes/week_06_er_and_eer_to_relational_mapping.md) | 4 Specialization Rules & Categories |
+| **Ch. 7: Relational Algebra** | [Slide Deck](slides/Ch07%20Relational%20Algebra.pdf) | [Lecture Transcript](notes/ch07_lecture_transcript.md) | COMPANY Database Query Examples |
 
 ---
 

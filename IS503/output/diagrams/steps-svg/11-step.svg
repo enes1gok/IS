@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#235D99"/></marker></defs>
+<line x1="340.0" y1="519.0" x2="490.0" y2="519.0" stroke="#222222" stroke-width="2"/>
+<line x1="340.0" y1="511.0" x2="490.0" y2="511.0" stroke="#222222" stroke-width="2"/>
+<line x1="730.0" y1="515.0" x2="900.0" y2="515.0" stroke="#222222" stroke-width="2"/>
+<rect x="50" y="470" width="290" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="195.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">ORGANIZATION</text>
+<rect x="900" y="470" width="260" height="90" fill="white" stroke="#222" stroke-width="2"/>
+<text x="1030.0" y="521.46" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#222">MEMBERSHIP</text>
+<polygon points="610.0,435 730,515.0 610.0,595 490,515.0" fill="white" stroke="#222" stroke-width="2"/>
+<text x="610.0" y="520.78" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#222">PRIMARY_OWNER</text>
+<text x="42" y="68.0" font-family="Arial,sans-serif" font-size="30" font-weight="bold">10. Exactly one primary owner per organization</text>
+<text x="42" y="124.0" font-family="Arial,sans-serif" font-size="20">&quot;An organization may have several owners and admins, but it has exactly one primary owner, who must also be a member of</text>
+<text x="42" y="151.6" font-family="Arial,sans-serif" font-size="20">that organization.&quot; &quot;A user can be the primary owner of at most one organization.&quot;</text>
+<text x="381.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(1,1)</text>
+<text x="781.0" y="496.0" font-family="Arial,sans-serif" font-size="19" font-weight="bold">(0,1)</text>
+<text x="42" y="779.0" font-family="Arial,sans-serif" font-size="19">PRIMARY_OWNER selects a MEMBERSHIP. Constraint: it must belong to the same organization.</text>
+<text x="42" y="820.22" font-family="Arial,sans-serif" font-size="19">Assumption: the selected membership has Role = Owner. Several other memberships may be owners.</text>
+<text x="42" y="861.44" font-family="Arial,sans-serif" font-size="19">Exactly one membership is selected as primary; at most one organization selects any membership.</text>
+<text x="42" y="902.6600000000001" font-family="Arial,sans-serif" font-size="19">Invites, analytics, and export are operations; no invitation or analytics persistence is specified.</text>
+</svg>
