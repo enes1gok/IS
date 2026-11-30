@@ -58,6 +58,7 @@ Detailed notes, slide transcriptions, diagrams, and video study guides are locat
 | **Ch. 6 (Part 2): EER Mapping** | [ch06_part2_eer_to_relational_mapping_slides.md](file:///Users/enesgok/Github/IS/IS503/notes/ch06_part2_eer_to_relational_mapping_slides.md) | [week_06_er_and_eer_to_relational_mapping.md](file:///Users/enesgok/Github/IS/IS503/notes/week_06_er_and_eer_to_relational_mapping.md) | 4 Specialization Rules & Categories |
 | **Ch. 7: Relational Algebra** | [Slide Deck](slides/Ch07%20Relational%20Algebra.pdf) | [Lecture Transcript](notes/ch07_lecture_transcript.md) | COMPANY Database Query Examples |
 | **Ch. 10: Functional Dependencies and Normalization** | — | [Lecture 7, Part 1 Transcript](notes/ch10_part1_lecture_transcript.md) · [Part 2 Transcript](notes/ch10_part2_lecture_transcript.md) | Relational Design Guidelines, Functional Dependencies, Attribute Closure & Normal Forms |
+| **Ch. 11: Relational Database Design Algorithms & Further Dependencies** | — | [Lecture 7, Part 3 Transcript](notes/ch11_part3_lecture_transcript.md) | Lossless Joins, Dependency Preservation, 3NF Synthesis & BCNF Decomposition |
 
 ---
 

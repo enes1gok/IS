@@ -87,6 +87,11 @@ This directory serves as the centralized repository for all lecture summaries, s
 
 ---
 
+### Chapter 11: Relational Database Design Algorithms & Further Dependencies
+* 🎥 **Lecture 7, Part 3 Transcript:** [ch11_part3_lecture_transcript.md](ch11_part3_lecture_transcript.md) — Lossless joins, dependency preservation, 3NF synthesis, and BCNF decomposition.
+
+---
+
 ## 🖼️ Extracted Visual Figures & Diagrams
 
 All slide diagrams have been extracted and optimized in the [slides/figures/](../slides/figures/) directory:
