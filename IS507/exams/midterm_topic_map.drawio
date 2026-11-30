@@ -1,0 +1,517 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="overview" name="IS 507 Midterm">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="3414" background="#FFFFFF" pageHeight="3149">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="modelling-to-behavior-heading" parent="1" edge="1" source="modelling" target="behavior-heading" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#944A19;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2552" y="253" />
+              <mxPoint x="2552" y="315" />
+              <mxPoint x="2575" y="315" />
+              <mxPoint x="2575" y="2271" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="modelling-to-structure-heading" parent="1" edge="1" source="modelling" target="structure-heading" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#944A19;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2552" y="253" />
+              <mxPoint x="2552" y="315" />
+              <mxPoint x="2575" y="315" />
+              <mxPoint x="2575" y="1248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="modelling-to-dfd-heading" parent="1" edge="1" source="modelling" target="dfd-heading" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#944A19;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2552" y="253" />
+              <mxPoint x="2552" y="315" />
+              <mxPoint x="2575" y="315" />
+              <mxPoint x="2575" y="373" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hub-to-modelling" parent="1" edge="1" source="hub" target="modelling" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#96A9BB;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1707" y="169" />
+              <mxPoint x="2967" y="169" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="requirements-to-usecases-heading" parent="1" edge="1" source="requirements" target="usecases-heading" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#087568;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1712" y="253" />
+              <mxPoint x="1712" y="315" />
+              <mxPoint x="1735" y="315" />
+              <mxPoint x="1735" y="2356" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="requirements-to-elicitation-heading" parent="1" edge="1" source="requirements" target="elicitation-heading" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#087568;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1712" y="253" />
+              <mxPoint x="1712" y="315" />
+              <mxPoint x="1735" y="315" />
+              <mxPoint x="1735" y="1375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="requirements-to-spec-heading" parent="1" edge="1" source="requirements" target="spec-heading" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#087568;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1712" y="253" />
+              <mxPoint x="1712" y="315" />
+              <mxPoint x="1735" y="315" />
+              <mxPoint x="1735" y="373" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hub-to-requirements" parent="1" edge="1" source="hub" target="requirements" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#96A9BB;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1707" y="169" />
+              <mxPoint x="2127" y="169" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="process-to-agile-heading" parent="1" edge="1" source="process" target="agile-heading" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#4F45A0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="872" y="253" />
+              <mxPoint x="872" y="315" />
+              <mxPoint x="895" y="315" />
+              <mxPoint x="895" y="1729" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="process-to-models-heading" parent="1" edge="1" source="process" target="models-heading" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#4F45A0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="872" y="253" />
+              <mxPoint x="872" y="315" />
+              <mxPoint x="895" y="315" />
+              <mxPoint x="895" y="373" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hub-to-process" parent="1" edge="1" source="hub" target="process" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#96A9BB;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1707" y="169" />
+              <mxPoint x="1287" y="169" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="foundation-to-foundations-heading" parent="1" edge="1" source="foundation" target="foundations-heading" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#24598A;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="32" y="253" />
+              <mxPoint x="32" y="315" />
+              <mxPoint x="55" y="315" />
+              <mxPoint x="55" y="373" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hub-to-foundation" parent="1" edge="1" source="hub" target="foundation" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=none;strokeWidth=2.4;strokeColor=#96A9BB;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1707" y="169" />
+              <mxPoint x="447" y="169" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hub" value="&lt;div style=&quot;font-size:44px;line-height:1.27;color:#FFFFFF;font-weight:bold;margin:0px 0 0;&quot;&gt;IS 507 Midterm Topic Map&lt;/div&gt;&lt;div style=&quot;font-size:22px;line-height:1.27;color:#E2EDF8;font-weight:normal;margin:5px 0 0;&quot;&gt;28 November 2026 · Introduction to Software Engineering&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=13;fontFamily=Arial;fillColor=#182D43;strokeColor=none;">
+          <mxGeometry x="1302" y="30" width="810" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="foundation" value="&lt;div style=&quot;font-size:32px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Software Engineering&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;Software products and professional responsibility&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=13;fontFamily=Arial;fillColor=#EAF3FB;strokeColor=#24598A;">
+          <mxGeometry x="44" y="201" width="806" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Foundations of Software Engineering&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;What makes software development an engineering problem?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#EAF3FB;strokeColor=#24598A;">
+          <mxGeometry x="80" y="327" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Nature of software&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="82" y="430" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Program and product&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A software product can include programs, data, configuration, and documentation. Generic or off-the-shelf products serve a market. Bespoke products serve a particular customer.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="80" y="470" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Software evolution&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Software does not wear out physically. Defects introduced by changes can affect reliability. Maintenance also includes adaptation and improvement.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="471" y="470" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Engineering approach&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="82" y="628" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Scope of the disciplines&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Computer science studies the foundations of computation. Software engineering addresses software development and evolution. Systems engineering also considers hardware and other parts of the wider system.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="80" y="668" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-1-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Lifecycle and quality&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Requirements → design → implementation → testing and integration → maintenance. A process model determines how these activities are ordered, repeated, and reviewed.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="471" y="668" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-1-concept-2" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Ethics and responsibility&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Public interest, professional competence, confidentiality, and safety affect software decisions. Tie discrepancies in units, interfaces, and assumptions to specific verification checks.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="80" y="837" width="770" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Brooks · No Silver Bullet&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="82" y="953" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Essential difficulties&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Complexity, conformity, changeability, and invisibility arise from the nature of software. Resolving conflicting business rules is an example.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="80" y="993" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-family-2-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Accidental difficulties&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Tools and implementation choices can introduce additional difficulties. Better tools can reduce implementation effort. Prototyping can clarify needs by making them concrete.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="471" y="993" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="foundations-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#24598A;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A new tool generates code automatically. The team still has to resolve conflicting refund rules. Classify both difficulties using Brooks’s distinction and suggest a way to address each.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#EAF3FB;strokeColor=#D9E3EF;">
+          <mxGeometry x="80" y="1149" width="770" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="case-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;ChargeShare · Connecting the Models&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;How can you trace one requirement across different models?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#EEF3F9;strokeColor=#344963;">
+          <mxGeometry x="80" y="1295" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="case-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Need and interaction&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="82" y="1398" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="case-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Requirement and acceptance check&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Candidate behaviour: the system confirms the reservation after rechecking availability and obtaining successful preauthorisation. Test when both conditions hold and when each one fails.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="80" y="1438" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="case-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Use case and alternative flow&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;The Driver is the primary actor and the payment provider is a supporting actor. The goal is to reserve a slot. Show the alternative path when the final check finds the slot unavailable.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="471" y="1438" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="case-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Data and structure&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="82" y="1596" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="case-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Functional view · DFD&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;The request, availability data, and preauthorisation result are inputs to the process. Show the accepted reservation record and the outcome returned to the driver as data flows.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="80" y="1636" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="case-family-1-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Structural view · UML&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Driver, ChargingSlot, and Reservation are persistent domain concepts. Assume each Reservation refers to exactly one Driver and one ChargingSlot. Test the rule with concrete object links.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="471" y="1636" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="case-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Time and control&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="82" y="1815" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="case-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Behavioural view · state&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Use Pending and Confirmed for a Reservation. Draw a transition with a confirmation event and an [available and authorised] guard.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="80" y="1855" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="case-family-2-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Cross-check&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;The unsuccessful use-case path should produce an outcome in the DFD. The state transition should respect the confirmation conditions. Show the rule on overlapping active reservations in the class model.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="471" y="1855" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="case-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#344963;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Closed-book practice: a slot is available when the request arrives but unavailable at the final check. Do the use-case extension, DFD outcome flow, object snapshot, and state transition describe that case consistently?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#EEF3F9;strokeColor=#D9E3EF;">
+          <mxGeometry x="80" y="2032" width="770" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="process" value="&lt;div style=&quot;font-size:32px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Development Processes&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;Lifecycle, delivery, and change&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=13;fontFamily=Arial;fillColor=#F0EDFE;strokeColor=#4F45A0;">
+          <mxGeometry x="884" y="201" width="806" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="models-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Software Process Models&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;How do uncertainty, risk, and delivery conditions affect model choice?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#F0EDFE;strokeColor=#4F45A0;">
+          <mxGeometry x="920" y="327" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Planning and verification&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="922" y="430" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Waterfall&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Sequential phases produce documented deliverables and review points. Consider it when requirements are well understood up front and a single formal handover is expected.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="470" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;V-Model&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Pairs levels of requirements and design with corresponding levels of testing. It helps teams plan verification early, from unit tests through acceptance testing.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1311" y="470" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Learning and staged delivery&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="922" y="628" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Throwaway prototyping&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Make a workflow or interface concrete and try it with users to clarify requirements. Discard the experimental prototype and develop the production system separately.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="668" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-1-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Incremental development&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Deliver a usable core and add capabilities in later releases. Each increment can include its own verification and acceptance work.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1311" y="668" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-1-concept-2" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Evolutionary development&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Show an initial working version to users and refine the product’s behaviour and scope through repeated feedback.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="816" width="770" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Risk and defect prevention&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="922" y="932" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Spiral&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Each cycle sets objectives and alternatives, assesses and reduces risk, develops and verifies the next deliverable, and plans the next cycle. Test the largest uncertainty early.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="972" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-2-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Cleanroom&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Uses formal specification and verification to prevent defects. Statistical tests based on representative usage provide evidence about reliability.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1311" y="972" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-3" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Process discipline and tailoring&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="922" y="1130" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-3-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Code-and-fix&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Start coding and fix issues as they appear. As scope grows, unmanaged requirements and architecture decisions can increase rework and maintenance costs.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="1170" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-3-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Hybrid&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Deliberately combines practices from different models. For example, an incremental approach can include traceability and a formal acceptance review for each release.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1311" y="1170" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-4" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Choosing a model in the exam&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="922" y="1328" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-4-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Decision criteria&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Consider requirements stability, technical and project risk, documentation and approvals, deadlines and budget, customer access, and the type of delivery. Identify the decisive condition.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="1368" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-family-4-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Answer structure&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Name one model first. Explain how one of its mechanisms addresses the decisive condition. If needed, explain how it handles a competing condition. Avoid repeating the scenario.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1311" y="1368" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="models-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Formal acceptance records are required and the first delivery date is fixed. A usable core can ship early, but its capacity depends on an untested component. Choose a model and explain how its mechanism addresses the decisive risk or delivery condition.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#F0EDFE;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="1524" width="770" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Agile, XP, and Scrum&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;How does frequent feedback change planning and engineering work?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#F0EDFE;strokeColor=#4F45A0;">
+          <mxGeometry x="920" y="1683" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Agile approach&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="922" y="1786" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Manifesto values&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Prioritises individuals and interactions, working software, customer collaboration, and responding to change. Processes, documentation, contracts, and plans still have value.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="1826" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Adaptation cycle&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Work in small increments, learn from working software, and update priorities. Factor stakeholder availability and verification needs into the process.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1311" y="1826" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Extreme Programming&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="922" y="1984" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Values and planning&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Communication, simplicity, feedback, courage, and respect. User stories, acceptance criteria, release and iteration planning, and velocity help the team select work in short cycles.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="2024" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-1-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Design and coding&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Simple design, refactoring, spikes for technical uncertainty, CRC cards, pair programming, collective ownership, and continuous integration.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1311" y="2024" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-1-concept-2" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Testing and sustainable work&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Test-first development checks code behaviour. Acceptance tests check customer expectations. Small releases, an available customer, and a sustainable pace support quick feedback.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="2172" width="770" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Scrum framework&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="922" y="2288" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Accountabilities&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;The Product Owner is accountable for value and Product Backlog management. Developers create a usable Increment and plan the Sprint. The Scrum Master establishes Scrum and supports team effectiveness.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="2328" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-2-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Sprint Planning and Daily Scrum&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A Sprint lasts one month or less. Planning addresses why, what, and how. At the 15-minute Daily Scrum, Developers inspect progress towards the Sprint Goal and adapt their plan.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1311" y="2328" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-2-concept-2" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Sprint Review and Retrospective&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;The Review examines the Sprint outcome and future direction with stakeholders. The Retrospective identifies changes to improve how the team works, its quality, and its effectiveness.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="2497" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-family-2-concept-3" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Artifacts and commitments&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Product Backlog → Product Goal. Sprint Backlog → Sprint Goal. Increment → Definition of Done. Refinement is ongoing. Scrum relies on transparency, inspection, and adaptation.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1311" y="2497" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="agile-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#4F45A0;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A stakeholder changes priorities at the end of the Sprint, and the team is seeing frequent integration failures. Which Scrum event addresses each issue? Which two XP practices would help with the integration failures?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#F0EDFE;strokeColor=#D9E3EF;">
+          <mxGeometry x="920" y="2653" width="770" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="requirements" value="&lt;div style=&quot;font-size:32px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Requirements Engineering&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;From needs to verifiable requirements&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=13;fontFamily=Arial;fillColor=#E5F6F2;strokeColor=#087568;">
+          <mxGeometry x="1724" y="201" width="806" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Requirements Types and the SRS&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;How do we classify a need and make it verifiable?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#E5F6F2;strokeColor=#087568;">
+          <mxGeometry x="1760" y="327" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Requirements types&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1762" y="430" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;User and system requirements&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;User requirements describe high-level expectations that stakeholders can read. System requirements provide the detail needed for development and verification.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="470" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Functional, non-functional, and domain&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Functional requirements describe system behaviour. Non-functional requirements specify a quality or constraint. Domain requirements originate in the application domain and can take either form.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2151" y="470" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Measurable quality&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1762" y="649" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Reliability and efficiency&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Specify operating conditions, failure intervals, or observation periods for reliability. For efficiency, define response time, capacity, resource use, and behaviour when capacity is exceeded.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="689" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-1-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Usability, maintainability, and portability&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Measure usability with specified users and tasks. State the scope and measure for maintenance changes. Define target platforms and conditions for portability.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2151" y="689" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-1-concept-2" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Lecture example · fault seeding&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Insert a known number of faults and use their detection rate to estimate existing faults. The estimate depends on the seeded and existing faults having comparable detectability.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="837" width="770" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Software Requirements Specification&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1762" y="953" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Content and quality&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Cover purpose and scope, an overall description, interfaces, functions, quality needs, and design constraints. Check correctness, clarity, completeness, consistency, verifiability, modifiability, traceability, and ranking.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="993" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-family-2-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Writing and verifying&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;State the system, expected behaviour, conditions, and observable acceptance criteria. Assign a requirement ID so it can be traced to its source, design, and test.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2151" y="993" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="spec-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Rewrite “The system should display the reservation outcome quickly” to include workload, when the measurement starts and ends, and a threshold. Mark the threshold as an assumption to validate with stakeholders.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#E5F6F2;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="1170" width="770" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Requirements Elicitation and Management&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;How do stakeholder needs become approved, traceable requirements?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#E5F6F2;strokeColor=#087568;">
+          <mxGeometry x="1760" y="1329" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Elicitation techniques&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1762" y="1432" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Interviews and FAST&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Use interviews to learn about tasks, exceptions, and differing needs. FAST uses a facilitated workshop to combine lists of objects, services, and constraints and discuss short specifications.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="1472" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Story cards, story mapping, and QFD&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A user story states role, need, and value. A story map orders activities and groups work into release slices. QFD helps relate customer needs to technical characteristics.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2151" y="1472" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Analysis and validation&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1762" y="1630" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Context, viewpoints, and partitioning&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A context diagram shows the system boundary and its environment. Viewpoint analysis gathers stakeholder or domain perspectives. Partitioning divides a complex problem into manageable parts.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="1670" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-1-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Conflicts and validation&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Consolidate needs and negotiate conflicting priorities. Use stakeholder reviews, prototypes, or test scenarios to check validity, consistency, completeness, feasibility, and testability.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2151" y="1670" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Management and AI support&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1762" y="1849" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Baselines, changes, and traceability&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Establish an approved requirements baseline. Assess the cost, scope, and testing impact of a change. After approval, update the baseline and its links from source to requirement to test.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="1889" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-2-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;AI output and stakeholder authority&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;AI can summarise interviews and suggest candidate requirements or follow-up questions. Keep the source and assumptions, validate with authorised stakeholders, and define access and approval boundaries.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2151" y="1889" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-family-2-concept-2" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Probabilistic behaviour&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Specify the task and context, evaluation dataset, metrics, thresholds, and limits for critical failures. Define operational monitoring, human review, and rollback where needed.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="2058" width="770" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="elicitation-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;An operator says, “We might need exceptions at peak hours.” Write one interview question, draft a candidate requirement, and show what evidence to keep from approval through testing.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#E5F6F2;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="2172" width="770" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Use Case Modelling&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;What observable goal does an actor achieve by interacting with the system?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#E5F6F2;strokeColor=#087568;">
+          <mxGeometry x="1760" y="2310" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Boundary, actor, and goal&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1762" y="2413" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Actor roles&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A primary actor starts the interaction to achieve a goal. A supporting actor provides a service. An offstage stakeholder has an interest in the result. Draw the boundary before assigning roles.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="2453" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;User goal and scenario&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A use case groups scenarios for one goal. A scenario is one specific path to success or failure. Check that the goal delivers observable value and leaves a consistent outcome.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2151" y="2453" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Textual use case&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1762" y="2611" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Template&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Name and scope, primary actor, stakeholders and interests, preconditions, success guarantee, numbered main success scenario, extensions, and special requirements.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="2651" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-family-1-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Extensions and conditions&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Start each extension with a condition and refer to the relevant step. Example: 3a. If the slot becomes unavailable, the system reports the outcome and offers another slot.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2151" y="2651" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;UML relationships&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="1762" y="2809" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Association and «include»&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Draw a solid association line between the actor and the use case. An «include» arrow points from the base use case to the required shared behaviour.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="2849" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-family-2-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;«extend» and generalisation&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;An «extend» arrow points from conditional behaviour to the independently complete base use case. In generalisation, the hollow triangle points to the more general element.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2151" y="2849" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="usecases-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#087568;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Write the ChargeShare “Reserve a Slot” use case. Assign roles to the driver and the payment provider, state a success guarantee, and add an extension tied to the availability check.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#E5F6F2;strokeColor=#D9E3EF;">
+          <mxGeometry x="1760" y="3005" width="770" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="modelling" value="&lt;div style=&quot;font-size:32px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;System Modelling&lt;/div&gt;&lt;div style=&quot;font-size:20px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;Function, structure, and behaviour&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=13;fontFamily=Arial;fillColor=#FCF0E3;strokeColor=#944A19;">
+          <mxGeometry x="2564" y="201" width="806" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Functional Modelling and DFDs&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;Where does data come from, how is it transformed, and where does it go?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#FCF0E3;strokeColor=#944A19;">
+          <mxGeometry x="2600" y="327" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Four DFD elements&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="2602" y="430" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Process and data flow&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A process transforms data and has a verb-phrase name. A data flow carries information, has a noun-phrase name and a single direction, and connects to a process at one end or both.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="470" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;External entity and data store&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;An external entity is a data source or recipient outside the system boundary. A store holds data. A flow entering a store is a write. A flow leaving it is a read.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2991" y="470" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Levels and balancing&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="2602" y="628" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Context → Level 1 → Level 2&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;The context diagram, called Level 0 in this course, shows the whole system as one process. Level 1 shows its main transformations. Level 2 expands one Level 1 process.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="668" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-family-1-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Balancing and error checks&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Keep the inputs and outputs that cross the parent process boundary when drawing its child diagram. Each process needs meaningful inputs and outputs. Its outputs should be derivable from its inputs.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2991" y="668" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Companion information&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="2602" y="847" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Logical and physical DFD&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A logical DFD shows what happens to data. A physical DFD shows how people, tools, or locations perform the work. DFD arrows carry data. Use behavioural models for decisions, ordering, and timing.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="887" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-family-2-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Data dictionary and ERD&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A data dictionary defines the contents, components, and constraints of flows and data items. An ERD provides a complementary structural view of persistent entities and their relationships.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2991" y="887" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="dfd-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A “Record Reservation” process receives a request and availability data, then returns an outcome. Decompose it to Level 2, preserve its boundary flows, and write a dictionary entry for a composite flow.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#FCF0E3;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="1064" width="770" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Structural UML · Class and Object Diagrams&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;Which concepts and relationship rules exist in the domain?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#FCF0E3;strokeColor=#944A19;">
+          <mxGeometry x="2600" y="1202" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Class and instance&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="2602" y="1305" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Class, object, operation, and method&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;A class describes common features and behaviour. An object is an instance with identity. An operation describes what can be done. A method implements it. A snapshot shows underlined name:Class labels and concrete values.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="1345" width="379" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;OO analysis and design&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Analysis models domain concepts and rules. Design assigns implementation responsibilities. Abstraction selects detail, encapsulation hides state behind an interface, and polymorphism allows different implementations of an operation.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2991" y="1345" width="379" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Associations and rules&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="2602" y="1545" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Association, link, and multiplicity&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;An association relates classes. A link connects instances. The multiplicity at one end counts instances there for a single instance at the opposite end. Justify 1, 0..1, 0..*, or 1..* from the rule.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="1585" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-1-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Association class and qualifier&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Consider an association class when a relationship has its own data. Consider an event class when the same pair can have multiple distinct events. A qualifier narrows a source’s targets by a key value.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2991" y="1585" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-1-concept-2" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Constraints and collections&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Use braces for additional business constraints. A many-valued end defaults to unordered and unique. {ordered} adds order, {sequence} permits order and repetition, and a bag permits unordered repetition.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="1754" width="770" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Special relationship types&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="2602" y="1870" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Generalisation&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;An is-a relationship. A hollow triangle points to the superclass. Subclasses inherit common features and can add specialised behaviour.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="1910" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-family-2-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Aggregation and composition&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Place the diamond at the whole end. A hollow diamond indicates shared aggregation. A filled diamond indicates lifecycle responsibility and exclusive composite ownership at a given time.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2991" y="1910" width="379" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="structure-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Model Driver, ChargingSlot, and Reservation. Read each association in both directions. Draw an object snapshot with two reservations, then decide whether multiplicity or an additional constraint expresses the rule about overlapping active reservations.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#FCF0E3;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="2066" width="770" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="behavior-heading" value="&lt;div style=&quot;font-size:27px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Behavioural UML&lt;/div&gt;&lt;div style=&quot;font-size:19px;line-height:1.27;color:#435970;font-weight:normal;margin:5px 0 0;&quot;&gt;How do we model object state, messages in a scenario, and workflow?&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=14;fontFamily=Arial;fillColor=#FCF0E3;strokeColor=#944A19;">
+          <mxGeometry x="2600" y="2225" width="770" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="behavior-family-0" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;State machine diagram&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="2602" y="2328" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="behavior-family-0-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;State and transition&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Follow the lifecycle of one object. A state is a meaningful condition. Initial and final nodes mark the boundaries. A transition label can use event [guard] / effect.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="2368" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="behavior-family-0-concept-1" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Internal behaviour and complexity&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Entry behaviour runs on arrival, exit behaviour on departure, and do behaviour while in the state. Group common behaviour under a superstate. Use orthogonal regions for concurrent state dimensions.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2991" y="2368" width="379" height="161" as="geometry" />
+        </mxCell>
+        <mxCell id="behavior-family-1" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Sequence diagram · scope pending&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="2602" y="2547" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="behavior-family-1-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Participants and messages&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Show the participants in one scenario as lifelines. Time runs down the page. Show calls and relevant returns. Use alt, opt, and loop for alternatives, optional behaviour, and repetition.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="2587" width="770" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="behavior-family-2" value="&lt;div style=&quot;font-size:20px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Activity diagram · scope pending&lt;/div&gt;" parent="1" vertex="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=5;fontFamily=Arial;fillColor=none;strokeColor=none;">
+          <mxGeometry x="2602" y="2703" width="768" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="behavior-family-2-concept-0" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Workflow and control flow&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Show actions and their flow. A decision splits alternative paths using guards. A merge brings alternatives together. A fork starts parallel paths and a join synchronises the required paths.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=11;fontFamily=Arial;fillColor=#F8FAFC;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="2743" width="770" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="behavior-practice" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Closed-book practice&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;Draw the Pending → Confirmed → Cancelled lifecycle for a Reservation. Use the final availability check and successful payment preauthorisation as the guard for confirmation. If sequence and activity diagrams are confirmed, draw the messages and workflow for the same example.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#FCF0E3;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="2857" width="770" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" value="&lt;div style=&quot;font-size:18px;line-height:1.27;color:#944A19;font-weight:bold;margin:0px 0 0;&quot;&gt;Exam scope&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.27;color:#182D43;font-weight:normal;margin:5px 0 0;&quot;&gt;State diagrams are in the lecture slides. Sequence and activity diagrams are pending confirmation for the midterm.&lt;/div&gt;" parent="1" vertex="1" style="rounded=1;absoluteArcSize=1;arcSize=18;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=13;fontFamily=Arial;fillColor=#FCF0E3;strokeColor=#D9E3EF;">
+          <mxGeometry x="2600" y="2992" width="770" height="96" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

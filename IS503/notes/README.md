@@ -81,6 +81,12 @@ This directory serves as the centralized repository for all lecture summaries, s
 
 ---
 
+### Chapter 10: Functional Dependencies and Normalization
+* 🎥 **Lecture 7, Part 1 Transcript:** [ch10_part1_lecture_transcript.md](ch10_part1_lecture_transcript.md) — Informal relational design guidelines, functional dependencies, Armstrong’s axioms, and finding candidate keys using attribute closure.
+* 🎥 **Lecture 7, Part 2 Transcript:** [ch10_part2_lecture_transcript.md](ch10_part2_lecture_transcript.md) — First through third normal forms, Boyce–Codd normal form, and an introduction to lossless decomposition.
+
+---
+
 ## 🖼️ Extracted Visual Figures & Diagrams
 
 All slide diagrams have been extracted and optimized in the [slides/figures/](../slides/figures/) directory:

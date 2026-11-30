@@ -15,3 +15,9 @@ For future quiz preparation, practice questions, mastery sessions, and midterm p
 - Treat generated scenarios and marking suggestions as practice material, not past exam questions or an official marking scheme.
 
 See [the scenario guide](exams/midterm_scenario_questions_guide.md) and [the practice set](quizzes/process_model_scenario_practice.md). Apply these requirements alongside the relevant preparation skill.
+
+## Lecturer's non-functional requirements questions
+
+The student reported on 2026-11-29 that non-functional requirements (NFRs) appeared frequently on the midterm. Example questions ask which NFRs are violated in each sentence or ask the student to identify the type of NFR described by each sentence.
+
+For future quiz preparation, practice questions, mastery sessions, and exam preparation when requirements are in scope, include sentence-by-sentence NFR identification and violation questions. Ask for the NFR type and a brief justification; use the course's terminology where available. Treat these as student-reported question formats, not verbatim past questions or an official marking scheme.

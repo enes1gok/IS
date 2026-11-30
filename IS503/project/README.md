@@ -1,5 +1,7 @@
 # IS 503 - Term Project
 
+> The actual 2026–2027 project instructions, scanned submission, and initial review are in [term_project](../term_project/README.md). The lifecycle below is a general overview; use the official project PDFs for submission requirements.
+
 > **Weight:** 20% of Course Grade  
 > **Course:** IS 503 Database Concepts and Applications  
 > **Instructor:** Prof. Dr. Tuğba Taşkaya Temizel  

@@ -1,6 +1,6 @@
 # Week 8 mastery blueprint: Class and object diagrams
 
-Source: Week 8 OO Analysis and Design lecture, class and object diagrams section. Quiz scope supplied by student: class and object diagrams, 23 November 2026.
+Sources: [Week 8 lecture](Week%208%20-%20OO%20Analysis%20and%20Design-Modelling-Class-ObjectDiagrams_revised.pdf), class and object diagrams section; [Assignment 4](../assignments/Assignment%204.pdf). Quiz scope supplied by student: class and object diagrams, 23 November 2026. See [lecture notes](week_08_class_object_diagrams.md) and [assignment brief](../assignments/assignment_04_class_diagram_brief.md).
 
 ## Core idea and prerequisites
 Structural models describe classes, their properties and relationships; object diagrams show particular instances and links at a moment. Prerequisites: system boundaries, requirements, use cases and DFDs. Contrast the questions each model answers.
@@ -28,3 +28,9 @@ Structural models describe classes, their properties and relationships; object d
 - Assuming missing requirements or inventing constraints without stating assumptions.
 
 Expected practice: extract a class diagram from a scenario or sample objects; interpret multiplicities and inheritance; construct a consistent object snapshot; select and justify relationship types; critique an incorrect diagram. The lecture includes object-to-class, class-to-object, air-transport and filesystem exercises.
+
+## Diagnostic record
+- Strong starting intuitions: class as template and object as particular instance; association as a connection between particular objects; identify relevant entities in a scenario.
+- Developing: distinguish a class diagram's descriptions of attributes and possible operations from a DFD's movement/transformation of data; distinguish an attribute from its value.
+- Review: the driver/reservation answer correctly identifies one driver per reservation; the scenario said a driver *can* make many, so do not assume the minimum is one. Practice expressing both ends with explicit minimum and maximum.
+- Next: Unit 1, comparing the structural view with use cases and DFDs using ChargeShare, then verify with a concrete classification question.

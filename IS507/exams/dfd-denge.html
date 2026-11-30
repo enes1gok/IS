@@ -1,0 +1,118 @@
+<section id="dfd-denge" lang="tr" data-matches="false">
+  <style>
+    #dfd-denge {
+      --ink: var(--foreground, #202936);
+      --paper: var(--background, #fff);
+      --line: var(--muted-foreground, #526174);
+      --match: var(--green, #16714e);
+      --extra: var(--red, #a63138);
+      color: var(--ink);
+      font-family: system-ui, sans-serif;
+    }
+    #dfd-denge .dfd-toolbar { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; }
+    #dfd-denge .dfd-switch { display: inline-flex; gap: .45rem; align-items: center; }
+    #dfd-denge .dfd-diagrams { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+    #dfd-denge figure { margin: 0; min-width: 0; }
+    #dfd-denge figcaption { font-weight: 500; text-align: center; }
+    #dfd-denge svg { display: block; width: 100%; height: auto; max-width: 420px; margin-inline: auto; }
+    #dfd-denge svg text { fill: var(--ink); font: 16px system-ui, sans-serif; }
+    #dfd-denge .dfd-boundary, #dfd-denge .dfd-node { fill: var(--paper); stroke: var(--line); stroke-width: 1.3; }
+    #dfd-denge .dfd-node { fill: color-mix(in srgb, var(--line) 9%, var(--paper)); }
+    #dfd-denge .dfd-arrow { fill: none; stroke: var(--line); stroke-width: 1.7; }
+    #dfd-denge .dfd-office .dfd-arrow { stroke: var(--extra); stroke-width: 2.3; }
+    #dfd-denge [data-result] { font-weight: 500; color: var(--extra); }
+    #dfd-denge[data-matches="true"] [data-result] { color: var(--match); }
+    #dfd-denge[data-matches="true"] .dfd-office .dfd-arrow { stroke: var(--match); }
+    #dfd-denge[data-matches="false"] .dfd-parent-office,
+    #dfd-denge[data-matches="true"] .dfd-missing { display: none; }
+    @media (max-width: 680px) {
+      #dfd-denge .dfd-diagrams { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+
+  <div class="dfd-toolbar">
+    <label class="dfd-switch form-check form-switch">
+      <input class="form-check-input" type="checkbox" id="dfd-office-output">
+      Ofise giden oku üst çizime de ekle
+    </label>
+    <span data-result role="status">✕ Dengesiz · Ofise giden ok yalnızca alt çizimde var.</span>
+  </div>
+
+  <div class="dfd-diagrams">
+    <figure>
+      <figcaption>Üst çizim · İşlemin bütünü</figcaption>
+      <svg viewBox="0 0 400 274" role="img" aria-labelledby="dfd-parent-title dfd-parent-desc">
+        <title id="dfd-parent-title">Üst çizim</title>
+        <desc id="dfd-parent-desc">Öğrenci durak seçimini gönderir ve varış tahminini alır. Ulaşım Ofisi’ne giden ok kapalı.</desc>
+        <rect class="dfd-node" x="148" y="8" width="104" height="32" rx="4"/>
+        <text x="200" y="30" text-anchor="middle">Öğrenci</text>
+        <rect class="dfd-boundary" x="21" y="88" width="358" height="88" rx="10"/>
+        <text x="200" y="138" text-anchor="middle">Varış Tahmini Üret</text>
+        <path class="dfd-arrow" d="M200 40V88m-5-7 5 7 5-7"/>
+        <text x="213" y="66">Durak seçimi</text>
+        <path class="dfd-arrow" d="M103 176V192m0 20V230m-5-7 5 7 5-7"/>
+        <text x="103" y="207" text-anchor="middle">Varış tahmini</text>
+        <rect class="dfd-node" x="47" y="230" width="112" height="33" rx="4"/>
+        <text x="103" y="252" text-anchor="middle">Öğrenci</text>
+        <g class="dfd-office dfd-parent-office">
+          <path class="dfd-arrow" d="M295 176V192m0 20V230m-5-7 5 7 5-7"/>
+          <text x="295" y="207" text-anchor="middle">Varış tahmini</text>
+          <rect class="dfd-node" x="228" y="230" width="134" height="33" rx="4"/>
+          <text x="295" y="252" text-anchor="middle">Ulaşım Ofisi</text>
+        </g>
+        <text class="dfd-missing" x="295" y="252" text-anchor="middle">Ofise ok yok</text>
+      </svg>
+    </figure>
+
+    <figure>
+      <figcaption>Alt çizim · Aynı işlemin içi</figcaption>
+      <svg viewBox="0 0 400 274" role="img" aria-labelledby="dfd-child-title dfd-child-desc">
+        <title id="dfd-child-title">Alt çizim</title>
+        <desc id="dfd-child-desc">Durağı bulma ve tahmini hesaplama aynı kutunun içindedir. Öğrenci ve Ulaşım Ofisi varış tahminini alır.</desc>
+        <rect class="dfd-node" x="148" y="8" width="104" height="32" rx="4"/>
+        <text x="200" y="30" text-anchor="middle">Öğrenci</text>
+        <rect class="dfd-boundary" x="21" y="88" width="358" height="88" rx="10"/>
+        <rect class="dfd-node" x="44" y="115" width="111" height="34" rx="4"/>
+        <text x="99.5" y="137" text-anchor="middle">Durağı bul</text>
+        <path class="dfd-arrow" d="M155 132H222m-7-5 7 5-7 5"/>
+        <text x="188" y="124" text-anchor="middle">Durak</text>
+        <rect class="dfd-node" x="222" y="115" width="134" height="34" rx="4"/>
+        <text x="289" y="137" text-anchor="middle">Tahmini hesapla</text>
+        <path class="dfd-arrow" d="M200 40V88m-5-7 5 7 5-7"/>
+        <path class="dfd-arrow" d="M200 88V100H100V115m-5-7 5 7 5-7"/>
+        <path class="dfd-arrow" d="M289 149V162H103V176M289 162H295V176"/>
+        <text x="213" y="66">Durak seçimi</text>
+        <path class="dfd-arrow" d="M103 176V192m0 20V230m-5-7 5 7 5-7"/>
+        <text x="103" y="207" text-anchor="middle">Varış tahmini</text>
+        <rect class="dfd-node" x="47" y="230" width="112" height="33" rx="4"/>
+        <text x="103" y="252" text-anchor="middle">Öğrenci</text>
+        <g class="dfd-office">
+          <path class="dfd-arrow" d="M295 176V192m0 20V230m-5-7 5 7 5-7"/>
+          <text x="295" y="207" text-anchor="middle">Varış tahmini</text>
+          <rect class="dfd-node" x="228" y="230" width="134" height="33" rx="4"/>
+          <text x="295" y="252" text-anchor="middle">Ulaşım Ofisi</text>
+        </g>
+      </svg>
+    </figure>
+  </div>
+
+  <script>
+    {
+      const diagram = document.getElementById('dfd-denge');
+      const toggle = diagram.querySelector('#dfd-office-output');
+      const result = diagram.querySelector('[data-result]');
+      const parentDescription = diagram.querySelector('#dfd-parent-desc');
+      const updateDiagram = () => {
+        diagram.dataset.matches = String(toggle.checked);
+        result.textContent = toggle.checked
+          ? '✓ Dengeli · Ofise giden ok iki çizimde de var.'
+          : '✕ Dengesiz · Ofise giden ok yalnızca alt çizimde var.';
+        parentDescription.textContent = toggle.checked
+          ? 'Öğrenci durak seçimini gönderir. Öğrenci ve Ulaşım Ofisi varış tahminini alır.'
+          : 'Öğrenci durak seçimini gönderir ve varış tahminini alır. Ulaşım Ofisi’ne giden ok kapalı.';
+      };
+      toggle.addEventListener('change', updateDiagram);
+      updateDiagram();
+    }
+  </script>
+</section>

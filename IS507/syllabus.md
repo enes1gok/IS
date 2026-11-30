@@ -59,7 +59,7 @@ At the end of this course, the student will be able to:
 | **5** | **Software Requirements** | • Requirements preliminaries<br>• Classification of requirements<br>• Non-behavioural requirements<br>• Software Requirements Specification (SRS) | — |
 | **6** | **Requirements Elicitation & Analysis** | • **Elicitation Techniques:** FAST, QFD, Interviews, Story cards<br>• **Analysis Techniques:** Context diagrams, Use cases & templates, View-point oriented analysis, Partitioning<br>• Requirements validation & management | **Quiz & Assignment** |
 | **7** | **Requirements Analysis & Design Modelling** | • Functional, behavioral, and structural modelling<br>• Functional modelling with Data Flow Diagrams (DFD)<br>• Object-oriented modelling with UML diagrams<br>• Class and object diagrams | **Quiz & Assignment** |
-| **8** | **Requirements Analysis & Design Modelling (Cont.)** | • Object-oriented modelling with UML diagrams<br>• Class and object diagrams | **Quiz & Assignment** |
+| **8** | **Requirements Analysis & Design Modelling (Cont.)** | • Object-oriented modelling with UML diagrams<br>• Class and object diagrams | **Quiz 4:** 23 November 2026, class and object diagrams (student-reported)<br>[**Assignment 4:** ChargeShare analysis class diagram](assignments/assignment_04_class_diagram_brief.md) |
 | **9** | **Requirements Analysis & Design Modelling (Cont.)** | • State diagrams<br>• Sequence diagrams<br>• Activity diagrams | **Assignment** |
 | **—** | 🗓️ **Midterm Exam** | **28th November (Weekend)** | **Midterm (30%)** |
 | **10** | **Project Management** | • Software metrics (LOC and function points)<br>• COCOMO<br>• Project scheduling<br>• Risk analysis | **Quiz** |

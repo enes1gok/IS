@@ -27,9 +27,13 @@ See the complete, detailed syllabus in [syllabus.md](file:///Users/enesgok/Githu
 - [Week 5: Software Requirements (v2.0)](notes/week_05_software_requirements_v2.0.pdf)
 - [Week 6: Requirements Elicitation and Analysis (major revision)](notes/week_06_requirements_elicitation_and_analysis_major_revision.pdf)
 - [Week 7: Functional Analysis and Design Modelling (revised)](notes/Week%207%20-%20Functional%20Analysis%20and%20Design%20Modelling-(DFDs)_revised.pdf)
+- [Week 8: OO analysis and design, class and object diagrams (revised)](notes/Week%208%20-%20OO%20Analysis%20and%20Design-Modelling-Class-ObjectDiagrams_revised.pdf), [lecture notes](notes/week_08_class_object_diagrams.md), and [mastery roadmap](notes/mastery_week_08_class_object_diagrams.md)
 - [Scrum Guide (2020)](notes/scrum_guide_2020.pdf)
 - [Assignment 2: Use Case](assignments/assignment_02_use_case.pdf)
 - [Assignment 3: DFD](assignments/assignment_03_dfd.pdf) and [DFD mastery notes](notes/mastery_week_07_dfd_assignment.md)
+- [Assignment 4: ChargeShare analysis class diagram](assignments/Assignment%204.pdf) and [assignment brief](assignments/assignment_04_class_diagram_brief.md)
+
+**Quiz 4:** Monday, 23 November 2026; class and object diagrams (student-reported scope).
 
 ---
 
