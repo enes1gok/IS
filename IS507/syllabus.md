@@ -62,7 +62,7 @@ At the end of this course, the student will be able to:
 | **8** | **Requirements Analysis & Design Modelling (Cont.)** | • Object-oriented modelling with UML diagrams<br>• Class and object diagrams | **Quiz 4:** 23 November 2026, class and object diagrams (student-reported)<br>[**Assignment 4:** ChargeShare analysis class diagram](assignments/assignment_04_class_diagram_brief.md) |
 | **9** | **Requirements Analysis & Design Modelling (Cont.)** | • State diagrams<br>• Sequence diagrams<br>• Activity diagrams | **Assignment** |
 | **—** | 🗓️ **Midterm Exam** | **28th November (Weekend)** | **Midterm (30%)** |
-| **10** | **Project Management** | • Software metrics (LOC and function points)<br>• COCOMO<br>• Project scheduling<br>• Risk analysis | **Quiz** |
+| **10** | **Project Management**<br>[Part 1 slides](notes/Week%2010%20-%20Project%20Management_Part1.pdf) · [Study guide](notes/week_10_project_management.md) | • Software metrics (LOC and function points)<br>• COCOMO<br>• Project scheduling<br>• Risk analysis | **Quiz** |
 | **11** | **Project Management (Cont.)** | • Software metrics (LOC and function points)<br>• COCOMO<br>• Project scheduling<br>• Risk analysis | **Assignment** |
 | **12** | **Software Design** | • Design principles and concepts<br>• Modularization, cohesion, and coupling<br>• Design architectures<br>• Transaction flow mapping<br>• Transform mapping | — |
 | **13** | **AI in Software Engineering** | • Generative AI and AI agents in Software Engineering | **Quiz** |
